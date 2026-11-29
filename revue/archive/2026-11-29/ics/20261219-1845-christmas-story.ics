@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Revue Cinema Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261219T1845-christmas-story@revue-calendar
+DTSTAMP:20261129T052533Z
+DTSTART;TZID=America/Toronto:20261219T184500
+DTEND;TZID=America/Toronto:20261219T201900
+SUMMARY:A Christmas Story at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Bob Clark\n1983 · 94 min\nChristmas Classics\nRa
+ lphie’s campaign for a Red Ryder BB gun\, in a new 4K restoration.\nTic
+ kets: https://revuecinema.ca/films/christmas-classics-a-christmas-story-1
+ 983/
+URL:https://revuecinema.ca/films/christmas-classics-a-christmas-story-198
+ 3/
+END:VEVENT
+END:VCALENDAR

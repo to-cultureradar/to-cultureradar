@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Revue Cinema Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261218T1845-family-stone@revue-calendar
+DTSTAMP:20261129T052533Z
+DTSTART;TZID=America/Toronto:20261218T184500
+DTEND;TZID=America/Toronto:20261218T202800
+SUMMARY:The Family Stone at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Thomas Bezucha\n2005 · 103 min\nAll I Want for C
+ hristmas Is You\nA tense family Christmas in New England.\nTickets: https
+ ://revuecinema.ca/films/all-i-want-for-christmas-is-you-the-family-stone-
+ 2005-presented-on-35mm/
+URL:https://revuecinema.ca/films/all-i-want-for-christmas-is-you-the-fami
+ ly-stone-2005-presented-on-35mm/
+END:VEVENT
+END:VCALENDAR

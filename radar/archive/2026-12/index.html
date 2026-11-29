@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Culture Radar Toronto, December 2026</title>
+<meta name="description" content="A monthly guide to film, art, music, theatre, and other upcoming events in Toronto.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Culture Radar T.O.">
+<meta property="og:title" content="Culture Radar Toronto">
+<meta property="og:description" content="A monthly guide to film, art, music, theatre, and other upcoming events in Toronto.">
+<meta property="og:image" content="https://cultureradar.to/assets/social/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/fonts.css">
+<style>
+/* Layout: a listings broadsheet for one month — masthead, a picks strip, then one ledger per discipline with a date column on the left */
+:root{
+  --paper:#fafaf7; --ink:#15171a; --soft:#5d6168; --rule:#dcdcd5; --rule-strong:#15171a;
+  --accent:#2340c8; --accent-ink:#ffffff; --tint:#eef0fb;
+  --f-display:"Archivo","Arial Narrow",Arial,sans-serif;
+  --f-text:"Newsreader",Georgia,"Times New Roman",serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#111214; --ink:#ecebe6; --soft:#9a9ca1; --rule:#2c2e32; --rule-strong:#ecebe6;
+  --accent:#9cb0ff; --accent-ink:#111214; --tint:#1b2033; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#111214; --ink:#ecebe6; --soft:#9a9ca1; --rule:#2c2e32; --rule-strong:#ecebe6;
+  --accent:#9cb0ff; --accent-ink:#111214; --tint:#1b2033; color-scheme:dark}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-text);font-size:18px;line-height:1.45;
+  padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));padding-block:0 72px}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto}
+.topbar{display:flex;justify-content:space-between;gap:16px;padding-block:14px;border-bottom:1px solid var(--rule);font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--soft)}
+.topbar a{text-decoration:none}
+.topbar a:hover{color:var(--ink)}
+.tb-r{display:inline-flex;align-items:center;gap:14px;margin-left:auto}
+.ig{display:inline-flex;align-items:center;gap:7px;color:var(--soft);margin:-6px;padding:6px;border-left:1px solid var(--rule);padding-left:14px}
+.ig-t{text-decoration:underline;text-decoration-color:var(--rule-strong);text-underline-offset:3px;text-decoration-thickness:1px}
+@media (max-width:640px){.ig-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.ig{border-left:0;padding-left:6px}}
+.ig:hover,.ig:focus-visible{color:var(--accent)}
+.mast{padding-block:44px 28px;border-bottom:3px solid var(--rule-strong);display:grid;grid-template-columns:1fr auto;gap:24px;align-items:end}
+.mast h1{margin:0;font-family:var(--f-display);font-stretch:62%;font-weight:900;font-size:clamp(3.4rem,12vw,7.4rem);line-height:.86;letter-spacing:-.01em;text-transform:uppercase}
+.mast h1 span{display:block;color:var(--accent)}
+.issue{font-family:var(--f-mono);font-size:13px;text-align:right;color:var(--soft);line-height:1.6}
+.issue strong{display:block;font-family:var(--f-display);font-stretch:100%;font-weight:800;font-size:22px;color:var(--ink);letter-spacing:0;text-transform:none}
+.intro{max-width:56ch;margin:20px 0 0;font-size:19px}
+.intro a{color:var(--accent);text-underline-offset:3px}
+.picks{margin-top:36px}
+.label{font-family:var(--f-mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);margin:0 0 12px}
+.pickgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));border-top:1px solid var(--rule);border-left:1px solid var(--rule)}
+.pickcard{display:flex;flex-direction:column;gap:6px;background:var(--paper);padding:16px 16px 18px;text-decoration:none;min-width:0;border-right:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.pickcard:hover{background:var(--tint)}
+.pickcard .d{font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--accent)}
+.pickcard .t{font-family:var(--f-display);font-stretch:85%;font-weight:750;font-size:20px;line-height:1.1;text-wrap:balance}
+.pickcard .v{font-size:15px;color:var(--soft)}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);display:flex;flex-wrap:wrap;gap:4px 22px;align-items:baseline;margin-top:40px;padding-block:12px;border-bottom:1px solid var(--rule)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--paper)}
+.tab{font:inherit;font-family:var(--f-display);font-stretch:85%;font-weight:700;font-size:17px;background:none;border:0;padding:4px 0;color:var(--soft);cursor:pointer;border-bottom:2px solid transparent}
+.tab sup{font-family:var(--f-mono);font-weight:400;font-size:11px;margin-left:3px}
+.tab[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--ink)}
+.tab:hover{color:var(--ink)}
+.toggles{margin-left:auto;display:flex;flex-wrap:wrap;gap:8px}
+.seg{display:inline-flex}
+.seg .toggle+.toggle{border-left:0}
+.toggle{font-family:var(--f-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:none;border:1px solid var(--rule);color:var(--soft);padding:5px 10px;cursor:pointer}
+.toggle[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+section.cat{margin-top:44px}
+.cat h2{display:flex;align-items:baseline;gap:12px;margin:0;padding-bottom:10px;border-bottom:2px solid var(--rule-strong);font-family:var(--f-display);font-stretch:62%;font-weight:900;font-size:clamp(2.2rem,6vw,3.2rem);line-height:1;text-transform:uppercase}
+.cat h2 small{font-family:var(--f-mono);font-stretch:100%;font-weight:400;font-size:13px;color:var(--soft);text-transform:none}
+.row{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;padding-block:18px;border-bottom:1px solid var(--rule)}
+.date{font-variant-numeric:tabular-nums;padding-top:2px}
+.date .m{display:block;font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.date .n{display:block;font-family:var(--f-display);font-stretch:75%;font-weight:800;font-size:26px;line-height:1.05}
+.date .n.sm{font-size:19px}
+.body h3{margin:0;font-family:var(--f-display);font-stretch:90%;font-weight:700;font-size:21px;line-height:1.2;text-wrap:balance}
+.body h3 a{text-decoration:none}
+.body h3 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+.body h3 .arrow{font-family:var(--f-mono);font-weight:400;font-size:14px;color:var(--soft);margin-left:4px}
+.meta{display:flex;flex-wrap:wrap;gap:4px 12px;align-items:center;margin-top:4px;font-family:var(--f-mono);font-size:12.5px;color:var(--soft)}
+.flag{font-family:var(--f-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:1px 6px;border:1px solid currentColor}
+.flag.pick{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.flag.free,.flag.tour{color:var(--ink)}
+.flag.sold{background:var(--soft);border-color:var(--soft);color:var(--paper)}
+.row.is-sold .body h3,.row.is-sold .body p{color:var(--soft)}
+.body p{margin:8px 0 0;max-width:62ch;font-size:17px}
+.empty{padding-block:24px;color:var(--soft)}
+footer{margin-top:56px;padding-top:14px;border-top:3px solid var(--rule-strong);font-family:var(--f-mono);font-size:12.5px;color:var(--soft);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+footer a{text-underline-offset:3px}
+@media (max-width:640px){
+  body{font-size:17px}
+  .mast{grid-template-columns:1fr;padding-top:32px}
+  .issue{text-align:left}
+  .row{grid-template-columns:64px minmax(0,1fr);gap:14px}
+  .date .n{font-size:22px}.date .n.sm{font-size:16px}
+  .toggles{margin-left:0}
+  .tabs{position:static}
+}
+@media (prefers-reduced-motion:no-preference){.pickcard,.tab{transition:background .15s,color .15s}}
+.archived{margin:0;padding-block:10px;border-bottom:1px solid var(--rule);font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--soft)}.archived a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="topbar"><a href="/links/">Index</a><span class="tb-r">Est. November 2026<a class="ig" href="https://www.instagram.com/cultureradar.to/" target="_blank" rel="noopener" title="@cultureradar.to on Instagram"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M8 7l1.5-2.5h5L16 7"/><rect x="3" y="7" width="18" height="13" rx="2"/><circle cx="12" cy="13.5" r="3.5"/></svg><span class="ig-t">Follow us on Instagram</span></a></span></div>
+<p class="archived">Archived edition · December 2026 · <a href="/">Current edition →</a> · <a href="/radar/archive/">All editions</a></p>
+<header class="mast">
+  <h1>Culture Radar <span>Toronto</span></h1>
+  <div class="issue eyebrow"><strong>December 2026</strong>Edition updated Nov 29</div>
+</header>
+<p class="intro">A monthly guide to film, art, music, theatre, and other upcoming events.</p>
+
+<section class="picks" aria-labelledby="picks-label">
+  <p class="label" id="picks-label">Picks this month</p>
+  <div class="pickgrid" id="picks"></div>
+</section>
+
+<nav class="tabs" aria-label="Filter listings" id="tabs"></nav>
+<main id="list"></main>
+
+<footer><span>Compiled from online sources on Nov 29, 2026. A new edition replaces this one at the start of each month.</span><span><a href="/radar/archive/">Archive</a> · <a href="/links/">Index</a> · <a href="https://www.instagram.com/cultureradar.to/" target="_blank" rel="noopener">Instagram</a></span></footer>
+</div>
+<script>
+const SRC={
+ seventh:"https://theseventhart.org/whats-on/",tiff:"https://tiff.net/",pp:"https://www.thepowerplant.org/",
+ moca:"https://moca.ca/",ago:"https://ago.ca/exhibitions",rom:"https://www.rom.on.ca/",fox:"/fox/",
+ efosa:"https://efosa.ca/toronto-concerts-november-2026/",exclaim:"https://exclaim.ca/music/article/toronto-s-4-can-t-miss-concerts-including-geese-and-angine-de-poitrine-november-2-8-2026",
+ ra:"https://ra.co/events/ca/toronto",gotl:"https://www.getonthelist.ca/toronto-house-music-events",
+ theatre:"https://thetorontotheatreguide.substack.com/p/the-toronto-theatre-guide-november",ss:"https://myscena.org/newswire/newswire-soundstreams-announces-2026-27-season/"
+};
+// [category, when, title, where, why, link, tags]
+const E=[
+ ["film","Dec 7","Ad Hoc #100: The Body in Film III","Innis College · Room 222E · 7 pm","Ad Hoc’s fall–winter season closes with a 16mm programme of avant-garde shorts by Ian Hugo, Izabella Pruska-Oldenhof, Ed Emshwiller, Scott and Freude Bartlett, and others, introduced by Stephen Broomer. First come, first served.","https://www.cinema.utoronto.ca/",["free"]],
+ ["film","Dec 7","Pop-Up Cinematheque: Atom Egoyan","U of T Cinema Studies Institute","Rare prints from the U of T film archive: Egoyan’s A Portrait of Arshile and Donation. Free, registration required.","https://www.cinema.utoronto.ca/",["free"]],
+ ["film","Jan 9","2001: A Space Odyssey (70mm)","Revue Cinema · To 70 and Beyond · 12:30 & 8 pm","Kubrick on a 70mm print. Tickets for the January run go early.","https://revuecinema.ca/films/2001/",[]],
+ ["film","Dec 23, 26 & 31","2001: A Space Odyssey (70mm)","TIFF Lightbox","Kubrick’s 1968 film on a 70mm print, three holiday-week screenings. Free for TIFF members.","https://tiff.net/events/2001-a-space-odyssey",["pick"]],
+ ["film","Dec 27 & 30","Aliens (70mm)","TIFF Lightbox","James Cameron’s 1986 sequel on 70mm. Free for TIFF members.","https://tiff.net/events/aliens",["pick"]],
+ ["film","Dec 9","Wavelengths: Crossings: Kaleh Ziyarat","TIFF Lightbox · artist in person","Moving-image work by Rouzbeh Akhbari, presented with Mercer Union. Free for TIFF members.","https://tiff.net/events/crossings-kaleh-ziyarat-with-rouzbeh-akhbari",[]],
+ ["film","Dec 4","The Triplets of Belleville (35mm)","TIFF Lightbox · recorded intro by Masaaki Yuasa","Sylvain Chomet’s near-wordless 2003 animated caper. Drawn Universes series. Free for TIFF members.","https://tiff.net/events/the-triplets-of-belleville-with-recorded-intro-by-masaaki-yuasa",[]],
+ ["film","Dec 2","Lupin the 3rd: The Castle of Cagliostro","TIFF Lightbox","Hayao Miyazaki’s first feature (1979), a caper in a tiny European duchy. Drawn Universes. Free for TIFF members.","https://tiff.net/events/lupin-iii-the-castle-of-cagliostro",[]],
+ ["film","Dec 13","The Thief and the Cobbler: A Moment in Time","TIFF Lightbox","Richard Williams’s own cut of the hand-drawn epic he worked on for nearly 30 years. Drawn Universes. Free for TIFF members.","https://tiff.net/events/the-thief-and-the-cobbler-a-moment-in-time",[]],
+ ["film","Dec 13","Long Way North","TIFF Lightbox","Rémi Chayé’s flat-colour animated voyage to the Arctic (2015). Drawn Universes. Free for TIFF members.","https://tiff.net/events/long-way-north",[]],
+ ["film","Dec 18 & 24","Ghost in the Shell","TIFF Lightbox · recorded intro by Masaaki Yuasa","Mamoru Oshii’s 1995 cyberpunk anime. Drawn Universes. Free for TIFF members.","https://tiff.net/events/ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa",[]],
+ ["film","Dec 22","Short films curated by Masaaki Yuasa","TIFF Lightbox · recorded intro","Animated shorts chosen by the director of Mind Game. Drawn Universes. Free for TIFF members.","https://tiff.net/events/short-films-curated-by-masaaki-yuasa-with-recorded-intro",[]],
+ ["film","Dec 5","The Promised Land","TIFF Lightbox · intro by Piers Handling","Wajda’s 1975 epic of industrial Łódź. Part of Andrzej Wajda: Against Oblivion. Free for TIFF members.","https://tiff.net/events/the-promised-land-with-piers-handling",[]],
+ ["film","Dec 6 & 11","Man of Marble · Man of Iron","TIFF Lightbox","Wajda’s two films on Polish labour heroes and the Gdańsk strikes, Dec 6 and Dec 11. Free for TIFF members.","https://tiff.net/events/man-of-marble",[]],
+ ["film","Dec 8","Elsewhere at Night","TIFF Lightbox · director in person","Marianne Métivier in person. See the North series. Free for TIFF members.","https://tiff.net/events/elsewhere-at-night-with-marianne-metivier",[]],
+ ["film","Dec 17","Gavagai","TIFF Lightbox","Ulrich Köhler’s new feature, Canadian premiere. MDFF Selects. Free for TIFF members.","https://tiff.net/events/gavagai",[]],
+ ["film","Dec 25–26","It’s a Wonderful Life (35mm)","TIFF Lightbox","Capra’s 1946 film on its 80th anniversary, on Christmas night and Boxing Day. Free for TIFF members. Also at the Revue on Christmas Eve (4 pm) and at the Fox on Dec 12 (1 pm, a pay-what-you-can fundraiser).","https://tiff.net/events/its-a-wonderful-life",["pick"]],
+ ["film","Dec 13","Silent Revue: The Student of Prague","Revue Cinema · 4 pm","Henrik Galeen’s 1926 Faustian thriller with Conrad Veidt, on its 100th anniversary.","https://revuecinema.ca/films/silent-revue-the-student-of-prague-100th-anniversary-screening/",[]],
+ ["film","Dec 7","Welcome Space Brothers","Revue Cinema · 9:30 pm","Jodi Wille’s documentary on the Unarius Academy of Science and its homemade public-access space epics.","https://revuecinema.ca/films/stompbox-welcome-space-brothers-toronto-theatrical-premiere-2/",[]],
+ ["film","Dec 7–8","Tokyo Godfathers","Revue Cinema","Satoshi Kon’s 2003 Christmas Eve odyssey across snowy Tokyo.","https://revuecinema.ca/films/anime-at-the-revue-tokyo-godfathers-2003/",[]],
+ ["film","Dec 2, 5 & 6","Black Christmas (35mm)","Revue Cinema","Bob Clark’s 1974 Toronto-shot holiday horror on a new 35mm print.","https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-presented-on-35mm/",[]],
+ ["film","Dec 5","Black Christmas + Q&A","Fox Theatre · 9 pm","Actors Art Hindle and Lynne Griffin in conversation after the film. Northern Frights series.","https://www.foxtheatre.ca/movies/northern-frights-black-christmas-w-art-hindle-lynne-griffin/",[]],
+ ["film","Dec 17","The Day of the Beast (4K)","Revue Cinema · 9:30 pm","Álex de la Iglesia’s 1995 Madrid apocalypse comedy, restored.","https://revuecinema.ca/films/nightmare-alley-the-day-of-the-beast-1995-4k-restoration/",[]],
+ ["film","Dec 10","Blast of Silence","Fox Theatre · 7 pm","Allen Baron’s 1961 New York noir: a hitman works a Manhattan contract over Christmas.","https://www.foxtheatre.ca/movies/blast-of-silence/",[]],
+ ["film","Dec 9","Restoration: The Devils","Fox Theatre · 9:40 pm","Ken Russell’s uncut 1971 film in 4K, from the original negative.","https://www.foxtheatre.ca/movies/the-devils/",[]],
+ ["film","Dec 1","The Rapture (35mm)","Revue Cinema · 9:30 pm","Michael Tolkin’s 1991 apocalyptic drama with Mimi Rogers.","https://revuecinema.ca/films/35-on-35-the-rapture-1991-presented-on-35mm/",[]],
+ ["art","To Dec 13","Toronto Biennial: Things Fall Apart","Gallery TPW","Work by Nani Chacon, Regina de Miguel, Brendan Fernandes, and Skawennati. The Biennial closes Dec 20.","https://www.gallerytpw.ca/tba-2026",["free"]],
+ ["art","To Mar 21","Sharon Lockhart: Fogo","The Power Plant","New work from Lockhart’s time on Fogo Island, off Newfoundland. Her films hold still and let time do the work.","https://www.thepowerplant.org/whats-on/exhibitions/fogo",[]],
+ ["art","To Feb 14","Beverly Glenn-Copeland: Light of the Heavens","MOCA Toronto · South Stairwell","Sound and light in the stairwell from the composer of Keyboard Fantasies.","https://moca.ca/programmes/south-stairwell/beverly-glenn-copeland",[]],
+ ["art","To Feb 14","Delcy Morelos: Ombligo · Bharti Kher: Bones","MOCA Toronto","Morelos builds rooms out of soil and spices; Kher shows new sculpture alongside.","https://moca.ca/exhibitions/delcy-morelos/",[]],
+ ["art","To spring 2027","Dawoud Bey","Art Gallery of Ontario","Landscape photographs and a video that retraces the Richmond Slave Trail.","https://ago.ca/exhibitions/dawoud-bey-material-histories-living-landscapes",[]],
+ ["art","To Mar 21","Zadie Xa with Benito Mayor Vallejo","The Power Plant","A room-sized installation about ancestry, whales, and the memory of the sea.","https://www.thepowerplant.org/whats-on/exhibitions/moonlit-confessions-across-deep-sea-echoes-your-ancestors-are-whales-and-earth-remembers-everything",[]],
+ ["art","To Dec 20","Toronto Biennial of Art: Things Fall Apart","13+ sites across the city","The fourth Biennial, curated by Allison Glenn, on rupture and the Great Lakes waterways. Free. Final weeks.","https://torontobiennial.org/",["pick","free"]],
+ ["art","To Jan 3","Psychedelics: Art. Culture. Science.","Royal Ontario Museum","Psychedelics through art, culture, and medicine. Closes Jan 3.","https://www.rom.on.ca/whats-on/exhibitions/psychedelics-art-culture-science",["pick","tour"]],
+ ["art","To Feb 2027","Sunday Best","Art Gallery of Ontario","Black style and self-presentation from the 1880s to now. Opens here before moving to Philadelphia.","https://ago.ca/exhibitions/sunday-best-power-glory-black-style",["tour"]],
+ ["art","To Jan 3","Camille Turner: Hometown Queen","Art Gallery of Hamilton","The first full survey of Turner’s 30-year practice, including Worthy, a new installation about her father’s childhood on a former Jamaican plantation.","https://www.artgalleryofhamilton.com/exhibition/camille-turner/",["tour"]],
+ ["art","To Feb 14","Zoe Ann Cardinal Cire: In Plains Air","Robert McLaughlin Gallery · Oshawa","New paintings from the artist’s ancestral territories in Treaty 6 that rework plein-air painting through Cree worldviews.","https://rmg.on.ca/exhibitions/zoe-ann-cardinal-cire-in-plains-air/",["free"]],
+ ["music","Dec 4","Paranoid London (live) + Tony Price","Standard Time","The London duo’s raw, machine-driven acid house, played live. Presented with Ferias.","https://ra.co/events/2583321",[]],
+ ["music","Dec 4","Hypnotic Mindscapes: Masayuki Tomita (live)","Bambi’s","Vinyl-only minimal and a new hardware live set from one of the city’s longest-running underground parties.","https://ra.co/events/2580468",[]],
+ ["music","Dec 4","IOU: Tammy Lakkis + Moon King + Rabzi","Bambi’s","Detroit’s Tammy Lakkis with two Toronto selectors. House till 4 am.","https://ra.co/events/2584282",[]],
+ ["music","Dec 5","DJ Marcelle + Destiny","Standard Time","Three-turntable collage of dub, techno, and found sound from the Another Nice Mess selector.","https://ra.co/events/2566996",[]],
+ ["music","Dec 5","FORMAT x Eerste Communie","Secret location","Amsterdam’s Eerste Communie crew (MARRØN, AMORAL, Hitam) with FORMAT’s Measure Divide.","https://ra.co/events/2549094",[]],
+ ["music","Dec 12","Devin DiSanto, Anne-F Jacques, Shadow Pattern","The Music Gallery · 7:30 pm","Experimental sound performance co-presented with the Ministry of Phonic Services, plus an installation by Tümmler Studio.","https://musicgallery.org/events/devin-disanto-anne-f-jacques-shadow-pattern-installation-by-tummler-studio/",[]],
+ ["music","Jan 1","Architextures New Year’s Day Marathon","Wiggle Room · 12 pm–5 am","The New Year’s Day after-party run by Architextures, once Toronto’s longest-running underground electronic weekly, now a local label. 19+.","https://facebook.com/events/s/architextures-new-years-day-ma/29045335735089678/",["pick"]],
+ ["music","Dec 13","Mark Farina: Mushroom Jazz to house","Wiggle Room","An extended Sunday set moving from Farina’s downtempo Mushroom Jazz into house.","https://ra.co/events/2584232",["pick"]],
+ ["music","Dec 19","Darwin + Gremlinz + Rhythmo","Standard Time","The Berlin REEF founder plays breaks, bass, and dub-weighted techno, with jungle veteran Gremlinz.","https://ra.co/events/2558403",[]],
+ ["music","Dec 26","Peach b2b Ciel, open to close","Standard Time","Boxing Day back-to-back from two Toronto-raised DJs.","https://ra.co/events/2583322",[]],
+ ["theatre","To Dec 27","All’s Well","Crow’s Theatre · Soulpepper co-production","Erin Shields adapts Mona Awad’s novel; Maev Beaty plays a director in chronic pain staging Shakespeare.","https://soulpepper.ca/whats-on/alls-well-at-crows-theatre/",[]],
+ ["theatre","To Dec 13","Rogers v. Rogers","Berkeley Street · Crow’s with Canadian Stage","Tom Rooney in a drama drawn from the Rogers family boardroom fight.","https://www.crowstheatre.com/shows-events/rogers-v-rogers-2026",[]],
+ ["theatre","To Dec 6","Macbeth (solo)","Crow’s Theatre · Studio","Ninety minutes, one performer, and Macbeth reset in the tech industry.","https://www.crowstheatre.com/shows-events/macbeth",[]],
+ ["theatre","To Dec 13","The Night Logan Woke Up","Tarragon Theatre","Michel Marc Bouchard’s family drama, in its Tarragon run.","https://tarragontheatre.com/plays/tarragon-season-26-27/the-night-logan-woke-up/",[]],
+ ["theatre","Dec 15–Jan 3","The Thrill of Hope","Soulpepper","Soulpepper’s new holiday concert, a world premiere.","https://soulpepper.ca/whats-on/the-thrill-of-hope-a-holiday-concert/",[]],
+ ["talks","Dec 15","Sven Beckert: A Global History of Capitalism","Appel Salon · Toronto Reference Library · 7 pm","The Harvard historian on his history of capitalism as a world system from the start.","https://www.eventbrite.ca/e/sven-beckert-a-global-history-of-capitalism-registration-2003425888764",["free"]],
+ ["talks","Dec 10","Joanna Zylinska","BMO Lab · University College · U of T","Media philosopher Joanna Zylinska gives the BMO Lab’s fall lecture.","https://www.cdtps.utoronto.ca/events/bmo-lab-fall-2026-lectures-joanna-zylinska",["free"]],
+ ["talks","Dec 8","Rouzbeh Akhbari with Shahram Khosravi","Daniels Faculty · U of T","Artist Akhbari and anthropologist of borders Khosravi in conversation, the night before Akhbari’s Wavelengths screening.","https://www.daniels.utoronto.ca/events/1796772600/forum-rouzbeh-akhbari-shahram-khosravi",["free"]],
+ ["outdoors","To Jan 3","Distillery Winter Village","Distillery District","Toronto’s big Christmas market on the car-free Victorian lanes. Free before 4 pm on most days; timed tickets after.","https://www.thedistillerydistrict.com/",[]],
+ ["outdoors","Sundays to Dec 20","Evergreen Winter Market","Evergreen Brick Works · 11 am–5 pm","Vintage and artisan vendors, fireside s’mores, workshops and, weather permitting, skating on Dec 20. Pay what you can.","https://www.evergreen.ca/?p=35968",["pwyc"]],
+ ["outdoors","To Dec 22","St. Lawrence Market Winter Market","Market Street · Thu–Sun","An outdoor holiday market with local makers and seasonal food.","https://www.stlawrencemarket.com/",["free"]],
+ ["outdoors","To Jan 7","Cavalcade of Lights","Nathan Phillips Square","The city’s tree and 300,000 lights, with free skating; DJ Skate Nights on Saturdays from Dec 19.","https://www.toronto.ca/explore-enjoy/festivals-events/cavalcade-of-lights",["free"]],
+ ["outdoors","Fri–Sun to Dec 20","HarbourFrost","Harbourfront Centre","Fire shows, music, a makers market, fire pits and lights on the waterfront.","https://harbourfrontcentre.com/",["free"]],
+ ["outdoors","To Dec 15","Riverside Window Wonderland","Queen St. E., Davies to De Grassi","Holiday window art by local artists on 25+ storefronts. Vote for your favourites and enter the local raffle.","https://riverside-to.com/window-wonderland-contest/",["free"]],
+ ["outdoors","Dec 5","Fall into Winter nature walk","High Park Nature Centre · 10 am","Who migrates, who hibernates and who stays put: a guided walk on how High Park gets ready for winter. $10, ages 16+.","https://highparknaturecentre.com/event/fall-into-winter-nature-walk-in-torontos-high-park-fa26/",[]],
+ ["outdoors","Dec 19","December birding walk","High Park Nature Centre · 10 am","A beginner-friendly winter birding walk; binoculars to borrow.","https://events.humanitix.com/december-birding-walk-high-park-fa26",[]],
+ ["outdoors","Dec 20","Christmas Bird Count for kids","High Park Nature Centre","A family Christmas Bird Count: storytime, a 45-minute walk, then snacks and bird crafts.","https://events.humanitix.com/christmas-bird-count-crafting-kids-high-park-fa26",[]],
+ ["outdoors","Dec 15","Harbourfront walk","Toronto Field Naturalists · 1 pm","Winter waterfront walk led by Martin Chen.","https://torontofieldnaturalists.org/TFN-events/public-walk-harbourfront/",["free"]],
+ ["outdoors","Dec 18","Honest Ed’s and two City Halls","Toronto Field Naturalists · 10 am","A downtown walk led by Richard Longley.","https://torontofieldnaturalists.org/TFN-events/public-walk-honest-eds-two-city-halls/",["free"]],
+ ["outdoors","Dec 12–21","Kensington Market Winter Solstice","Kensington Market · parade Dec 21, 6 pm","Lantern parade, giant puppets, stilt-walkers, and fire performance on the longest night, after a week of events.","http://www.redpepperspectacle.com/kensington-market-winter-solstice.html",["pick","free"]]
+];
+const CATS=[["film","Film"],["art","Art"],["music","Music"],["theatre","Theatre"],["talks","Talks"],["outdoors","Outdoors"]];
+const CATNAME=Object.fromEntries(CATS);
+const MON={Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
+let cat="all", freeOnly=false, when="any";
+try{cat=localStorage.getItem("radar-arch-cat")||"all";freeOnly=localStorage.getItem("radar-arch-free")==="1"}catch(e){}
+if(cat!=="all"&&!CATNAME[cat])cat="all";
+try{when=sessionStorage.getItem("radar-when")||"any"}catch(e){}
+if(!["any","week","weekend"].includes(when))when="any";
+// Date windows for the This week / This weekend filters. Year is inferred from the edition month.
+const ED=(()=>{const t=document.querySelector(".issue strong").textContent.split(" ");return {m:MON[t[0].slice(0,3)],y:+t[1]}})();
+const day0=d=>new Date(d.getFullYear(),d.getMonth(),d.getDate());
+const mkd=(mo,d)=>new Date(ED.y+(mo<ED.m-6?1:0),mo-1,d);
+function span(w){
+  let wk=w.match(/^(Sun|Mon|Tues|Wednes|Thurs|Fri|Satur)days/);if(wk)return {weekly:["Sun","Mon","Tues","Wednes","Thurs","Fri","Satur"].indexOf(wk[1])};
+  let m=w.match(/^To ([A-Z][a-z]{2}) (\d+)/);if(m)return {a:new Date(0),b:mkd(MON[m[1]],+m[2])};
+  m=w.match(/^([A-Z][a-z]{2}) (\d+) & (\d+)$/);if(m)return {days:[mkd(MON[m[1]],+m[2]),mkd(MON[m[1]],+m[3])]};
+  m=w.match(/^([A-Z][a-z]{2}) (\d+)(?:–(?:([A-Z][a-z]{2}) )?(\d+))?/);if(!m)return null;
+  const a=mkd(MON[m[1]],+m[2]);return {a,b:m[4]?mkd(MON[m[3]||m[1]],+m[4]):a};
+}
+function windowFor(k){const t=day0(new Date());if(k==="week"){const e=new Date(t);e.setDate(t.getDate()+6);return [t,e]}
+  const dow=t.getDay(),f=new Date(t);f.setDate(t.getDate()+(dow===0?-2:(5-dow+7)%7));if(dow===6)f.setDate(t.getDate()-1);const e=new Date(f);e.setDate(f.getDate()+2);return [f<t?t:f,e]}
+function inWhen(w){if(when==="any")return true;const sp=span(w);if(!sp)return false;const [a,b]=windowFor(when);
+  if(sp.weekly!=null){for(let d=new Date(a);d<=b;d.setDate(d.getDate()+1))if(d.getDay()===sp.weekly)return true;return false}
+  if(sp.days)return sp.days.some(d=>d>=a&&d<=b);
+  return sp.a<=b&&sp.b>=a}
+const keep=e=>(!freeOnly||e[6].includes("free")||e[6].includes("pwyc"))&&inWhen(e[1]);
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+function parts(w){
+  let m=w.match(/^To (.+)$/); if(m) return {m:"Until",n:m[1],sm:true};
+  m=w.match(/^(Mon|Tues|Wednes|Thurs|Fri|Satur|Sun)days/); if(m) return {m:"Weekly",n:m[1].slice(0,3),sm:false};
+  m=w.match(/^([A-Z][a-z]{2}) (.+)$/); if(m) return {m:m[1],n:m[2],sm:m[2].length>3};
+  return {m:"",n:w,sm:true};
+}
+function key(w){const m=w.match(/^([A-Z][a-z]{2}) (\d+)/);if(!m)return 0;const mo=MON[m[1]]||0;return (mo<6?mo+12:mo)*100+(+m[2]);}
+const ext=u=>/^https?:/.test(u);
+function flags(t){return (t.includes("pick")?'<span class="flag pick">Pick</span>':"")+(t.includes("free")?'<span class="flag free">Free</span>':"")+(t.includes("pwyc")?'<span class="flag free">PWYC</span>':"")+(t.includes("tour")?'<span class="flag tour">Touring</span>':"")+(t.includes("sold")?'<span class="flag sold">Sold out</span>':"");}
+function renderPicks(){
+  const P=E.filter(e=>e[6].includes("pick")).sort((a,b)=>key(a[1])-key(b[1]));
+  document.querySelector(".picks").hidden=!P.length;
+  document.getElementById("picks").innerHTML=P.map(([c,w,t,where,,link,tags])=>`<a class="pickcard" href="${esc(link)}"${ext(link)?' target="_blank" rel="noopener"':''}><span class="d">${esc(w)} · ${esc(CATNAME[c]||c)}${tags.includes("sold")?(/tiff\.net/.test(link)?' <span class="flag sold">Rush only</span>':' <span class="flag sold">Sold out</span>'):''}</span><span class="t">${esc(t)}</span><span class="v">${esc(where.split(" · ")[0])}</span></a>`).join("");
+}
+function renderTabs(){
+  const n=k=>E.filter(e=>(k==="all"||e[0]===k)&&keep(e)).length;
+  const T=[["all","Everything"],...CATS];
+  document.getElementById("tabs").innerHTML=T.map(([k,l])=>`<button class="tab" type="button" data-c="${k}" aria-pressed="${cat===k}">${l}<sup>${n(k)}</sup></button>`).join("")+`<span class="toggles"><span class="seg" role="group" aria-label="When">${[["any","Any time"],["week","This week"],["weekend","This weekend"]].map(([k,l])=>`<button class="toggle" type="button" data-w="${k}" aria-pressed="${when===k}">${l}</button>`).join("")}</span><button class="toggle" type="button" id="free" aria-pressed="${freeOnly}">Free &amp; PWYC</button></span>`;
+  document.querySelectorAll(".tab").forEach(b=>b.addEventListener("click",()=>{cat=b.dataset.c;try{localStorage.setItem("radar-arch-cat",cat)}catch(e){}render()}));
+  document.querySelectorAll("[data-w]").forEach(b=>b.addEventListener("click",()=>{when=b.dataset.w;try{sessionStorage.setItem("radar-when",when)}catch(e){}render()}));
+  document.getElementById("free").addEventListener("click",()=>{freeOnly=!freeOnly;try{localStorage.setItem("radar-arch-free",freeOnly?"1":"0")}catch(e){}render()});
+}
+function render(){
+  renderTabs();
+  const L=document.getElementById("list");L.innerHTML="";
+  let shown=0;
+  CATS.forEach(([k,label])=>{
+    if(cat!=="all"&&cat!==k)return;
+    const rows=E.filter(e=>e[0]===k&&keep(e)).sort((a,b)=>key(a[1])-key(b[1]));
+    if(!rows.length)return;
+    shown+=rows.length;
+    const s=document.createElement("section");s.className="cat";s.id=k;
+    s.innerHTML=`<h2>${label}<small>${rows.length} listings</small></h2>`+rows.map(([c,w,t,where,why,link,tags])=>{const d=parts(w);return `<article class="row${tags.includes("sold")?" is-sold":""}"><div class="date"><span class="m">${esc(d.m)}</span><span class="n${d.sm?" sm":""}">${esc(d.n)}</span></div><div class="body"><h3><a href="${esc(link)}"${ext(link)?' target="_blank" rel="noopener"':''}>${esc(t)}</a>${ext(link)?'<span class="arrow" aria-hidden="true">↗</span>':''}</h3><div class="meta"><span>${esc(where)}</span>${flags(tags)}</div><p>${esc(why)}</p></div></article>`}).join("");
+    L.appendChild(s);
+  });
+  if(!shown)L.innerHTML='<p class="empty">Nothing matches these filters.</p>';
+}
+renderPicks();render();
+</script>
+</body>
+</html>

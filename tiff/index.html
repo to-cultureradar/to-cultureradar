@@ -97,8 +97,8 @@ footer a{color:inherit}
 <div class="wrap">
 <header>
   <p class="home"><a href="/links/">← Culture Index Toronto</a></p>
-  <h1>TIFF Lightbox <span>Nov 16 – Dec 13</span></h1>
-  <p class="sub">Every screening at TIFF Lightbox, 350 King St. W, for the next four weeks: Cinematheque series, new releases, special events, and partner festivals. Titles link to the page for tickets. Listings as of Nov 16, 2026; check <a href="https://tiff.net/calendar">tiff.net</a> for changes.</p>
+  <h1>TIFF Lightbox <span>Nov 29 – Dec 26</span></h1>
+  <p class="sub">Every screening at TIFF Lightbox, 350 King St. W, for the next four weeks: Cinematheque series, new releases, special events, and partner festivals. Titles link to the page for tickets. Listings as of Nov 29, 2026; check <a href="https://tiff.net/calendar">tiff.net</a> for changes.</p>
   <p class="subscribe"><a href="webcal://cultureradar.to/tiff/tiff.ics">Subscribe to every screening</a> in Apple Calendar; it updates itself each week. Or <a href="tiff.ics">download the .ics</a>.</p>
 </header>
 
@@ -130,45 +130,82 @@ footer a{color:inherit}
 <script>
 // F: slug → [title, year, runtime, kind (new|cin|special|partner), blurb, director, series, url, format]
 const F={
- "fatherland":["Fatherland", 2026, 82, "new", "Thomas Mann and his daughter Erika travel through a ruined, divided Germany.", "Pawel Pawlikowski", "", "https://tiff.net/events/fatherland", ""],
- "fjord":["Fjord", 2026, 146, "new", "Mungiu’s Palme d’Or winner: a courtroom drama built on a moral dilemma, with Renate Reinsve and Sebastian Stan.", "Cristian Mungiu", "", "https://tiff.net/events/fjord", ""],
+ "advance-screening-priyanka-what-s-my-name":["Advance Screening: Priyanka! What’s My Name?", 2026, 44, "special", "World premiere of Simon Paluck’s documentary on drag star Priyanka, with a Q&A with both after.", "Simon Paluck", "Special Programming", "https://tiff.net/events/advance-screening-priyanka-what-s-my-name", ""],
+ "bitter-christmas":["Bitter Christmas", 2026, null, "new", "Pedro Almodóvar’s new feature.", "Pedro Almodóvar", "", "https://tiff.net/events/bitter-christmas", ""],
  "club-kid":["Club Kid", 2026, 122, "new", "Jordan Firstman’s debut: a New York club promoter suddenly raising a 10-year-old son he didn’t know he had.", "Jordan Firstman", "", "https://tiff.net/events/club-kid", ""],
- "small-slow-but-steady":["Small, Slow but Steady with Sho Miyake", 2022, 99, "cin", "Miyake’s drama about a deaf boxer, with the director in person.", "Sho Miyake", "Special Screenings", "https://tiff.net/events/small-slow-but-steady-with-sho-miyake", "16mm"],
- "the-king-and-the-mockingbird":["The King and the Mockingbird", 1980, 87, "cin", "Paul Grimault’s hand-drawn French classic, with a recorded introduction by Masaaki Yuasa.", "Paul Grimault", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-king-and-the-mockingbird-with-recorded-intro-by-masaaki-yuasa", ""],
- "akira":["AKIRA", 1988, 124, "cin", "Otomo’s hand-drawn Neo-Tokyo landmark.", "Katsuhiro Otomo", "Drawn Universes: Visions in Animation", "https://tiff.net/events/akira", ""],
+ "fantastic-planet":["Fantastic Planet", 1973, 72, "cin", "Laloux and Topor’s cut-out animation of the Draags and the tiny Oms, introduced by Mark Jones.", "René Laloux", "Drawn Universes: Visions in Animation", "https://tiff.net/events/fantastic-planet", "35mm"],
+ "josephine":["Josephine", 2026, 119, "new", "Sundance Grand Jury and Audience Prize winner about a girl who witnesses a violent crime.", "Beth de Araújo", "", "https://tiff.net/events/josephine", ""],
+ "kanal":["Kanal", 1957, 96, "cin", "Wajda’s Warsaw Uprising film, set in the city’s sewers.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/kanal", ""],
+ "la-bola-negra":["La Bola Negra", 2026, null, "new", "", "Javier Ambrossi & Javier Calvo", "", "https://tiff.net/events/la-bola-negra", ""],
+ "minotaur":["Minotaur", 2026, 135, "new", "Andrey Zvyagintsev’s Cannes Grand Prix winner about a Russian executive in 2022.", "Andrey Zvyagintsev", "", "https://tiff.net/events/minotaur", ""],
  "paper-tiger":["Paper Tiger", 2026, 114, "new", "Two brothers get caught up with the Russian mob, with Adam Driver, Miles Teller, and Scarlett Johansson.", "James Gray", "", "https://tiff.net/events/paper-tiger", ""],
- "pinocchio":["Pinocchio", 1940, 87, "cin", "Disney’s second animated feature.", "Ben Sharpsteen, Hamilton Luske & others", "Drawn Universes: Visions in Animation", "https://tiff.net/events/pinocchio", ""],
- "night-on-the-galactic-railroad":["Night on the Galactic Railroad", 1985, 113, "cin", "Sugii’s adaptation of Kenji Miyazawa, with boys drawn as cats; recorded intro by Masaaki Yuasa.", "Gisaburō Sugii", "Drawn Universes: Visions in Animation", "https://tiff.net/events/night-on-the-galactic-railroad-with-recorded-intro-by-masaaki-yuasa", "35mm"],
- "fantastic-planet":["Fantastic Planet with Mark Jones", 1973, 72, "cin", "Laloux and Topor’s cut-out animation of the Draags and the tiny Oms, introduced by Mark Jones.", "René Laloux", "Drawn Universes: Visions in Animation", "https://tiff.net/events/fantastic-planet-with-mark-jones", "35mm"],
- "masaaki-yuasa":["In Conversation With… Masaaki Yuasa", null, null, "special", "The director of Mind Game and Devilman Crybaby on his work.", "", "Drawn Universes: Visions in Animation", "https://tiff.net/events/in-conversation-with-masaaki-yuasa", ""],
- "going-global":["Going Global: Inside Canadian Series’ Success on the World Stage", null, null, "special", "Creators of recent Canadian TV hits on developing, financing, and selling their series abroad.", "", "Special Programming", "https://tiff.net/events/going-global-inside-canadian-series-success-on-the-world-stage", ""],
- "priyanka":["Advance Screening: Priyanka! What’s My Name?", 2026, 44, "special", "World premiere of Simon Paluck’s documentary on drag star Priyanka, with a Q&A with both after.", "Simon Paluck", "Special Programming", "https://tiff.net/events/advance-screening-priyanka-what-s-my-name", ""],
- "cameron-winter":["Cameron Winter at Carnegie Hall", null, 72, "new", "The Geese frontman’s one-night solo show at Carnegie Hall, filmed by Paul Thomas Anderson.", "Paul Thomas Anderson", "", "https://tiff.net/events/cameron-winter-at-carnegie-hall", "35mm"],
+ "share-her-journey-dinner-with-friends-with-sasha-leigh-henry":["Share Her Journey: Dinner with Friends", null, null, "special", "Screening with filmmaker Sasha Leigh Henry.", "Sasha Leigh Henry", "Special Programming", "https://tiff.net/events/share-her-journey-dinner-with-friends-with-sasha-leigh-henry", ""],
+ "will-it-snow-for-christmas-with-cameron-bailey":["Will It Snow for Christmas?", 1996, 90, "cin", "Sandrine Veysset’s debut about a farm family over a year, introduced by Cameron Bailey.", "Sandrine Veysset", "From the Collection", "https://tiff.net/events/will-it-snow-for-christmas-with-cameron-bailey", ""],
+ "cameron-winter-at-carnegie-hall":["Cameron Winter at Carnegie Hall", null, 72, "new", "The Geese frontman’s one-night solo show at Carnegie Hall, filmed by Paul Thomas Anderson.", "Paul Thomas Anderson", "", "https://tiff.net/events/cameron-winter-at-carnegie-hall", "35mm"],
+ "lupin-iii-the-castle-of-cagliostro":["Lupin the 3rd: The Castle of Cagliostro", 1979, 100, "cin", "Hayao Miyazaki’s first feature, a caper in a tiny European duchy.", "Hayao Miyazaki", "Drawn Universes: Visions in Animation", "https://tiff.net/events/lupin-iii-the-castle-of-cagliostro", ""],
+ "a-generation":["A Generation", 1955, 87, "cin", "Wajda’s first feature, about young resistance fighters in occupied Warsaw.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/a-generation", ""],
+ "open-screen":["Open Screen", null, null, "special", "Open screening of short films by young filmmakers; submit through TIFF Next Wave.", "", "TIFF Next Wave", "https://tiff.net/events/open-screen", ""],
+ "baghdad-toronto-film-exchange-2026-short-films":["Baghdad/Toronto Film Exchange: Short Films", 2026, null, "special", "Short films from an exchange between filmmakers in Baghdad and Toronto.", "", "Special Programming", "https://tiff.net/events/baghdad-toronto-film-exchange-2026-short-films", ""],
+ "nuisance-bear":["Nuisance Bear", 2026, 89, "new", "Documentary following a polar bear through tourists, wildlife officers, and hunters around Churchill, Manitoba.", "Jack Weisman & Gabriela Osio Vanden", "", "https://tiff.net/events/nuisance-bear", ""],
  "ray-gunn":["Ray Gunn", 2026, 119, "new", "Brad Bird’s animated noir about a private eye taking an odd case in a retro-futuristic city.", "Brad Bird", "", "https://tiff.net/events/ray-gunn", "70mm"],
- "minotaur":["Minotaur", 2026, 135, "new", "A Russian-language dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.", "Andrey Zvyagintsev", "", "https://tiff.net/calendar", ""],
- "secret-movie-club":["Secret Movie Club", null, null, "special", "", "", "", "https://tiff.net/calendar", ""]
+ "the-odyssey":["The Odyssey", 2026, null, "new", "Christopher Nolan’s adaptation of Homer.", "Christopher Nolan", "", "https://tiff.net/events/the-odyssey", ""],
+ "the-triplets-of-belleville-with-recorded-intro-by-masaaki-yuasa":["The Triplets of Belleville", 2003, 80, "cin", "Sylvain Chomet’s near-wordless animated caper, with a recorded intro by Masaaki Yuasa.", "Sylvain Chomet", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-triplets-of-belleville-with-recorded-intro-by-masaaki-yuasa", ""],
+ "the-girl-who-leapt-through-time":["The Girl Who Leapt Through Time", 2006, 98, "cin", "Mamoru Hosoda’s time-travel story of a Tokyo high-school student.", "Mamoru Hosoda", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-girl-who-leapt-through-time", ""],
+ "the-promised-land-with-piers-handling":["The Promised Land", 1975, 179, "cin", "Wajda’s epic of three partners building a factory in industrial Łódź, introduced by Piers Handling.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/the-promised-land-with-piers-handling", ""],
+ "ghost-cat-anzu":["Ghost Cat Anzu", 2024, 97, "cin", "Rotoscoped Japanese animation about a girl and a giant, lazy cat spirit.", "Nobuhiro Yamashita & Yôko Kuno", "Drawn Universes: Visions in Animation", "https://tiff.net/events/ghost-cat-anzu", ""],
+ "man-of-marble":["Man of Marble", 1977, 165, "cin", "A young filmmaker investigates a fallen 1950s labour hero.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/man-of-marble", ""],
+ "elsewhere-at-night-with-marianne-metivier":["Elsewhere at Night", 2025, null, "special", "Marianne Métivier’s feature, with the director in person.", "Marianne Métivier", "See the North", "https://tiff.net/events/elsewhere-at-night-with-marianne-metivier", ""],
+ "crossings-kaleh-ziyarat-with-rouzbeh-akhbari":["Crossings: Kaleh Ziyarat", null, null, "cin", "Wavelengths programme with artist Rouzbeh Akhbari in person.", "Rouzbeh Akhbari", "Wavelengths", "https://tiff.net/events/crossings-kaleh-ziyarat-with-rouzbeh-akhbari", ""],
+ "the-nightmare-before-christmas":["The Nightmare Before Christmas", 1993, 76, "cin", "Henry Selick’s stop-motion musical about Halloween Town’s king hijacking Christmas.", "Henry Selick", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-nightmare-before-christmas", ""],
+ "man-of-iron":["Man of Iron", 1981, 153, "cin", "Wajda’s Palme d’Or winner set during the Gdańsk shipyard strikes.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/man-of-iron", ""],
+ "rough-treatment-aka-without-anesthesia-with-recorded-intro-by-agnieszka-holland":["Rough Treatment (Without Anesthesia)", 1978, 131, "cin", "A celebrated journalist’s life comes apart; recorded intro by Agnieszka Holland.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/rough-treatment-aka-without-anesthesia-with-recorded-intro-by-agnieszka-holland", ""],
+ "sing-along-the-sound-of-music":["Sing Along: The Sound of Music", 1965, 174, "special", "Lyrics on screen.", "Robert Wise", "Special Programming", "https://tiff.net/events/sing-along-the-sound-of-music", ""],
+ "the-king-and-the-mockingbird-with-recorded-intro-by-masaaki-yuasa":["The King and the Mockingbird", 1980, 87, "cin", "Paul Grimault’s hand-drawn French classic, with a recorded introduction by Masaaki Yuasa.", "Paul Grimault", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-king-and-the-mockingbird-with-recorded-intro-by-masaaki-yuasa", ""],
+ "long-way-north":["Long Way North", 2015, 81, "cin", "Rémi Chayé’s animated story of a Russian aristocrat’s daughter sailing to the Arctic.", "Rémi Chayé", "Drawn Universes: Visions in Animation", "https://tiff.net/events/long-way-north", ""],
+ "the-thief-and-the-cobbler-a-moment-in-time":["The Thief and the Cobbler: A Moment in Time", null, null, "cin", "Richard Williams’s own version of his decades-long, never-finished animated epic.", "Richard Williams", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-thief-and-the-cobbler-a-moment-in-time", ""],
+ "afterimage":["Afterimage", 2016, 98, "cin", "Wajda’s last film, about painter Władysław Strzemiński under Stalinism.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/afterimage", ""],
+ "dead-poets-society":["Dead Poets Society", 1989, 128, "cin", "Robin Williams as an unorthodox prep-school English teacher.", "Peter Weir", "TIFF Next Wave", "https://tiff.net/events/dead-poets-society", ""],
+ "gavagai":["Gavagai", null, null, "cin", "Ulrich Köhler’s new feature, from the MDFF Selects series.", "Ulrich Köhler", "MDFF Selects", "https://tiff.net/events/gavagai", ""],
+ "ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa":["Ghost in the Shell", 1995, 82, "cin", "Mamoru Oshii’s cyberpunk anime, with a recorded intro by Masaaki Yuasa.", "Mamoru Oshii", "Drawn Universes: Visions in Animation", "https://tiff.net/events/ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa", ""],
+ "inside":["Inside", 2007, 82, "cin", "French home-invasion horror set on Christmas Eve.", "Alexandre Bustillo & Julien Maury", "Midnight Madness Presents", "https://tiff.net/events/inside", ""],
+ "sing-along-the-greatest-showman":["Sing Along: The Greatest Showman", 2017, 105, "special", "Lyrics on screen.", "Michael Gracey", "Special Programming", "https://tiff.net/events/sing-along-the-greatest-showman", ""],
+ "toy-story-3":["Toy Story 3", 2010, 103, "cin", "Woody, Buzz, and the toys face life after Andy.", "Lee Unkrich", "Drawn Universes: Visions in Animation", "https://tiff.net/events/toy-story-3", ""],
+ "anne-of-green-gables-road-to-green-gables":["Anne of Green Gables: Road to Green Gables", 2010, 100, "cin", "Feature edit of Isao Takahata’s 1979 anime series.", "Isao Takahata", "Drawn Universes: Visions in Animation", "https://tiff.net/events/anne-of-green-gables-road-to-green-gables", ""],
+ "relaxed-screening-the-nightmare-before-christmas":["Relaxed Screening: The Nightmare Before Christmas", 1993, 76, "cin", "Lights up, sound down, and freedom to move around.", "Henry Selick", "Drawn Universes: Visions in Animation", "https://tiff.net/events/relaxed-screening-the-nightmare-before-christmas", ""],
+ "short-films-curated-by-masaaki-yuasa-with-recorded-intro":["Short Films Curated by Masaaki Yuasa", null, null, "cin", "Animated shorts chosen by Masaaki Yuasa, with a recorded intro.", "", "Drawn Universes: Visions in Animation", "https://tiff.net/events/short-films-curated-by-masaaki-yuasa-with-recorded-intro", ""],
+ "2001-a-space-odyssey":["2001: A Space Odyssey", 1968, 149, "cin", "Kubrick’s space epic on a 70mm print.", "Stanley Kubrick", "TIFF Cinematheque Special Screenings", "https://tiff.net/events/2001-a-space-odyssey", "70mm"],
+ "coward":["Coward", 2026, null, "new", "Lukas Dhont’s new feature, about young soldiers.", "Lukas Dhont", "", "https://tiff.net/events/coward", ""],
+ "its-a-wonderful-life":["It’s a Wonderful Life", 1946, 131, "cin", "Capra’s Christmas Eve fable on its 80th anniversary.", "Frank Capra", "TIFF Cinematheque Special Screenings", "https://tiff.net/events/its-a-wonderful-life", ""]
 };
 // S: "YYYY-MM-DD" → ["HH:MM slug", …] (" !" after the slug marks sold out)
 // WEEK0: the Monday that starts the four-week window (update it with the listings date)
 const S={
-"2026-11-17":["18:15 fatherland", "18:30 small-slow-but-steady", "19:00 secret-movie-club", "20:30 fjord"],
-"2026-11-18":["16:00 fjord", "19:15 fatherland", "19:45 fjord", "21:30 fatherland"],
-"2026-11-19":["15:45 fjord", "16:30 fatherland", "19:10 fatherland", "19:30 the-king-and-the-mockingbird", "21:15 fjord", "22:00 fatherland"],
-"2026-11-20":["12:15 minotaur", "12:30 paper-tiger", "15:15 paper-tiger", "15:30 minotaur", "18:00 akira !", "19:00 paper-tiger", "20:45 minotaur", "21:45 paper-tiger"],
-"2026-11-21":["13:15 paper-tiger", "14:00 pinocchio", "14:45 minotaur", "16:00 paper-tiger", "18:30 minotaur", "19:00 paper-tiger", "21:40 minotaur", "21:45 paper-tiger"],
-"2026-11-22":["12:00 paper-tiger", "12:15 minotaur", "14:00 night-on-the-galactic-railroad !", "14:45 paper-tiger", "15:30 minotaur", "18:30 minotaur", "19:30 paper-tiger", "21:45 paper-tiger"],
-"2026-11-24":["18:00 paper-tiger", "18:30 akira", "20:40 minotaur"],
-"2026-11-25":["16:30 paper-tiger", "16:45 minotaur", "19:15 paper-tiger", "20:00 minotaur"],
-"2026-11-26":["16:00 club-kid", "16:15 paper-tiger", "18:00 going-global", "18:30 fantastic-planet !", "18:45 club-kid", "19:00 paper-tiger", "21:30 club-kid", "21:45 paper-tiger"],
-"2026-11-28":["14:00 masaaki-yuasa"],
-"2026-11-29":["18:00 priyanka"],
-"2026-12-02":["18:45 cameron-winter", "21:00 cameron-winter"],
-"2026-12-03":["19:00 cameron-winter", "21:15 cameron-winter"],
-"2026-12-04":["19:30 ray-gunn"],
-"2026-12-05":["13:30 cameron-winter", "15:30 ray-gunn", "19:00 cameron-winter", "21:15 cameron-winter"],
-"2026-12-06":["19:30 ray-gunn"]
+"2026-11-29":["11:30 club-kid", "11:45 minotaur", "12:00 paper-tiger", "12:15 josephine", "13:30 bitter-christmas", "14:15 josephine", "14:45 la-bola-negra", "15:15 club-kid", "16:00 fantastic-planet", "16:15 paper-tiger", "18:00 advance-screening-priyanka-what-s-my-name", "18:10 minotaur", "18:30 kanal", "18:45 josephine", "19:00 paper-tiger", "20:45 club-kid", "20:50 la-bola-negra", "21:15 minotaur", "21:30 josephine", "21:45 paper-tiger"],
+"2026-12-01":["17:40 share-her-journey-dinner-with-friends-with-sasha-leigh-henry", "18:00 josephine", "18:05 paper-tiger", "18:30 will-it-snow-for-christmas-with-cameron-bailey", "19:30 club-kid", "20:30 la-bola-negra", "20:45 bitter-christmas", "20:50 minotaur"],
+"2026-12-02":["15:45 josephine", "15:50 la-bola-negra", "16:00 club-kid", "16:15 bitter-christmas", "18:30 lupin-iii-the-castle-of-cagliostro", "18:45 cameron-winter-at-carnegie-hall", "18:50 paper-tiger", "19:00 josephine", "19:15 minotaur", "21:00 cameron-winter-at-carnegie-hall", "21:15 club-kid", "21:30 paper-tiger", "21:45 josephine"],
+"2026-12-03":["15:45 paper-tiger", "16:00 josephine", "16:15 minotaur", "18:15 open-screen", "18:30 a-generation", "18:45 paper-tiger", "19:00 cameron-winter-at-carnegie-hall", "19:30 la-bola-negra", "20:30 josephine", "20:45 bitter-christmas", "21:15 cameron-winter-at-carnegie-hall", "21:30 club-kid"],
+"2026-12-04":["14:30 the-odyssey", "18:30 baghdad-toronto-film-exchange-2026-short-films", "18:30 the-triplets-of-belleville-with-recorded-intro-by-masaaki-yuasa", "19:00 nuisance-bear", "19:30 ray-gunn", "22:30 ray-gunn"],
+"2026-12-05":["12:15 ray-gunn", "13:30 cameron-winter-at-carnegie-hall", "15:30 ray-gunn", "16:00 the-girl-who-leapt-through-time", "18:30 the-promised-land-with-piers-handling", "19:00 cameron-winter-at-carnegie-hall", "19:15 the-odyssey", "21:15 cameron-winter-at-carnegie-hall"],
+"2026-12-06":["14:30 the-odyssey", "16:00 ghost-cat-anzu", "18:15 nuisance-bear", "18:30 man-of-marble", "19:30 ray-gunn", "22:30 ray-gunn"],
+"2026-12-08":["18:30 elsewhere-at-night-with-marianne-metivier", "19:00 ray-gunn", "22:00 ray-gunn"],
+"2026-12-09":["15:45 nuisance-bear", "18:30 crossings-kaleh-ziyarat-with-rouzbeh-akhbari"],
+"2026-12-10":["18:30 the-nightmare-before-christmas", "19:30 the-odyssey"],
+"2026-12-11":["18:30 man-of-iron"],
+"2026-12-12":["13:00 sing-along-the-sound-of-music", "16:45 the-king-and-the-mockingbird-with-recorded-intro-by-masaaki-yuasa", "18:45 rough-treatment-aka-without-anesthesia-with-recorded-intro-by-agnieszka-holland"],
+"2026-12-13":["14:00 the-thief-and-the-cobbler-a-moment-in-time", "16:30 long-way-north"],
+"2026-12-15":["18:30 afterimage"],
+"2026-12-16":["18:30 dead-poets-society"],
+"2026-12-17":["18:00 sing-along-the-sound-of-music", "18:30 gavagai"],
+"2026-12-18":["18:30 ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa"],
+"2026-12-19":["13:00 sing-along-the-greatest-showman", "15:30 toy-story-3", "18:30 inside"],
+"2026-12-20":["14:00 relaxed-screening-the-nightmare-before-christmas", "16:00 anne-of-green-gables-road-to-green-gables"],
+"2026-12-22":["18:30 short-films-curated-by-masaaki-yuasa-with-recorded-intro"],
+"2026-12-23":["18:30 2001-a-space-odyssey"],
+"2026-12-24":["18:30 ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa"],
+"2026-12-25":["18:30 its-a-wonderful-life", "18:40 coward", "21:30 coward"],
+"2026-12-26":["13:00 coward", "15:30 its-a-wonderful-life", "18:30 2001-a-space-odyssey", "18:45 coward"]
 };
-const WEEK0="2026-11-16";
+const WEEK0="2026-11-23";
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const dOf=k=>{const[y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d)};
 const kOf=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
@@ -198,7 +235,7 @@ function render(){
   document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filter));
   document.querySelectorAll(".seg").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===calApp));
   const cal=document.getElementById("cal");cal.innerHTML="";
-  for(let wk=0;wk<4;wk++){
+  for(let wk=0;wk<5;wk++){
     const w0=dOf(WEEK0);w0.setDate(w0.getDate()+7*wk);
     const w=document.createElement("section");w.className="week";
     w.innerHTML=`<h2>Week of ${label(w0)}</h2>`;

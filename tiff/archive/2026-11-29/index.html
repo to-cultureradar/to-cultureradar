@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TIFF Lightbox Calendar, week of November 29, 2026</title>
+<meta name="description" content="Every screening at TIFF Lightbox for the next four weeks, with directors, series, and calendar links.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Culture Radar Toronto">
+<meta property="og:title" content="TIFF Lightbox: Culture Radar Toronto">
+<meta property="og:description" content="Every screening at TIFF Lightbox for the next four weeks, with directors, series, and calendar links.">
+<meta property="og:image" content="https://cultureradar.to/assets/social/og-tiff.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/assets/fonts.css">
+<style>
+/* Layout: same agenda as the Fox page — week bands, day rows with a date stub, the day's bill on the right */
+:root{
+  --bg:#f3f4f1; --surface:#fdfdfb; --ink:#191c1c; --muted:#5f6866; --line:#d9dedb;
+  --accent:#0b6b63; --accent-soft:#dcefeb; --gold:#a8771f;
+  --f-display:"Archivo","Arial Narrow",Impact,sans-serif;
+  --f-body:"Newsreader",Georgia,"Times New Roman",serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#111615; --surface:#1a201f; --ink:#e9eeec; --muted:#97a3a0; --line:#2d3634;
+  --accent:#5fcabd; --accent-soft:#163430; --gold:#d6a654; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111615; --surface:#1a201f; --ink:#e9eeec; --muted:#97a3a0; --line:#2d3634;
+  --accent:#5fcabd; --accent-soft:#163430; --gold:#d6a654; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.45;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+.wrap{max-width:760px;margin:0 auto}
+header h1{font-family:var(--f-display);font-stretch:62%;font-weight:800;font-size:clamp(2.4rem,9vw,3.6rem);line-height:.92;letter-spacing:.01em;text-transform:uppercase;margin:0;text-wrap:balance}
+header h1 span{color:var(--accent)}
+.sub{color:var(--muted);margin:.5rem 0 0;font-size:.95rem}
+.sub a{color:inherit}
+.controls{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:12px;margin-top:14px;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.chip{font-family:var(--f-display);font-stretch:75%;font-weight:600;font-size:1rem;letter-spacing:.06em;text-transform:uppercase;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);border-radius:3px;padding:5px 12px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.chip:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.week h2{font-family:var(--f-display);font-stretch:75%;font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:.95rem;color:var(--muted);margin:28px 0 8px}
+.day{display:grid;grid-template-columns:64px 1fr;gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.day.today .stub{background:var(--accent);color:var(--surface);border-color:var(--accent)}
+.stub{border:1.5px solid var(--ink);border-radius:6px;text-align:center;padding:4px 0 6px;align-self:start;background:var(--surface)}
+.stub .dow{font-family:var(--f-display);font-stretch:75%;font-weight:600;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase}
+.stub .num{font-family:var(--f-display);font-stretch:62%;font-weight:800;font-size:2rem;line-height:1}
+.bill{display:flex;flex-direction:column;gap:12px;min-width:0}
+.show{display:grid;grid-template-columns:70px 1fr;gap:10px;min-width:0}
+.time{font-family:var(--f-mono);font-size:.85rem;color:var(--muted);padding-top:3px;font-variant-numeric:tabular-nums}
+.title{font-weight:600;color:var(--ink);text-decoration:none;font-size:1.05rem}
+.title:hover{color:var(--accent);text-decoration:underline}
+.meta{font-size:.85rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin-top:2px}
+.calpick{display:flex;align-items:center;gap:0;margin-left:auto;font-size:.85rem;color:var(--muted)}
+.calpick span{margin-right:8px}
+.seg{font:inherit;font-size:.85rem;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);padding:4px 10px;cursor:pointer}
+.seg:first-of-type{border-radius:6px 0 0 6px}.seg:last-of-type{border-radius:0 6px 6px 0;border-left:0}
+.seg[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.dir{color:var(--ink)}
+@media (max-width:520px){.calpick{margin-left:0;width:100%}}
+.calpick{display:flex;align-items:center;margin-left:auto;font-size:.85rem;color:var(--muted)}
+.calpick span{margin-right:8px}
+.seg{font:inherit;font-size:.85rem;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);padding:4px 10px;cursor:pointer}
+.seg:first-of-type{border-radius:6px 0 0 6px}.seg:last-of-type{border-radius:0 6px 6px 0;border-left:0}
+.seg[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.seg:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.subscribe{margin-top:.6rem;font-size:.95rem}
+.subscribe a{color:var(--accent);font-weight:600}
+.home{font-size:.9rem;color:var(--muted);margin:0 0 8px}
+.home a{color:inherit}
+@media (max-width:520px){.calpick{margin-left:0;width:100%}}
+.tag{font-family:var(--f-display);font-stretch:75%;font-weight:600;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);background:var(--accent-soft);padding:1px 8px;border-radius:3px}
+.sold{font-family:var(--f-display);font-stretch:75%;font-weight:600;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--surface);background:var(--muted);padding:1px 8px;border-radius:3px}
+.meta a{color:var(--muted)}
+.empty{color:var(--muted);font-style:italic}
+.films h2{font-family:var(--f-display);font-stretch:62%;font-weight:800;text-transform:uppercase;font-size:1.8rem;margin:44px 0 6px}
+.films p.lead{color:var(--muted);margin:0 0 12px;font-size:.95rem}
+.film{padding:12px 0;border-top:1px solid var(--line)}
+.film h3{margin:0;font-size:1.05rem}
+.film h3 a{color:var(--ink)}
+.film p{margin:4px 0 0;font-size:.92rem;max-width:65ch}
+.film .runs{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);margin-top:4px}
+footer{color:var(--muted);font-size:.85rem;margin-top:36px;border-top:1px solid var(--line);padding-top:12px}
+footer a{color:inherit}
+.fnav{display:block;margin-top:8px}
+@media (max-width:420px){.day{grid-template-columns:52px 1fr;gap:10px}.stub .num{font-size:1.6rem}.show{grid-template-columns:62px 1fr}}
+.fmt{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.04em;color:var(--ink);border:1px solid var(--line);padding:0 6px;border-radius:3px}
+.series{font-size:.85rem;color:var(--muted)}
+.archived{margin:0 0 10px;font-family:var(--f-mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}.archived a{color:var(--accent)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <p class="home"><a href="/links/">← Culture Index Toronto</a></p>
+  <p class="archived">Archived week · listings as of November 29, 2026 · <a href="/tiff/">Current week →</a> · <a href="/tiff/archive/">All weeks</a></p>
+  <h1>TIFF Lightbox <span>Nov 29 – Dec 26</span></h1>
+  <p class="sub">Every screening at TIFF Lightbox, 350 King St. W, for the next four weeks: Cinematheque series, new releases, special events, and partner festivals. Titles link to the page for tickets. Listings as of Nov 29, 2026; check <a href="https://tiff.net/calendar">tiff.net</a> for changes.</p>
+  </header>
+
+<div class="controls" role="group" aria-label="Filter screenings">
+  <button class="chip" data-f="all" aria-pressed="true">Everything</button>
+  <button class="chip" data-f="cin" aria-pressed="false">Cinematheque &amp; series</button>
+  <button class="chip" data-f="new" aria-pressed="false">New releases</button>
+  <button class="chip" data-f="special" aria-pressed="false">Special events</button>
+  <button class="chip" data-f="partner" aria-pressed="false">Reel Asian</button>
+  <button class="chip" data-f="eve" aria-pressed="false">After 6 pm</button>
+  <div class="calpick" role="group" aria-label="Calendar app for Add to calendar">
+    <span>Add to</span>
+    <button class="seg" data-c="ics" aria-pressed="true">iCal</button>
+    <button class="seg" data-c="google" aria-pressed="false">Google</button>
+  </div>
+</div>
+
+<main id="cal"></main>
+
+<section class="films" id="films">
+  <h2>On the bill</h2>
+  <p class="lead">Every film and event in this window, with its dates.</p>
+  <div id="filmlist"></div>
+</section>
+
+<footer>Times are Toronto time. “Add to calendar” gives you an iCal event (Apple Calendar, Outlook) by default, or a Google Calendar event if you switch the toggle. Members-only and subscription screenings are left out. Refreshed every Monday.<span class="fnav"><a href="/links/">Index</a> · <a href="/tiff/archive/">Past weeks</a> · <a href="/fox/">The Fox</a> · <a href="https://www.instagram.com/cultureradar.to/" target="_blank" rel="noopener">Instagram</a></span></footer>
+</div>
+
+<script>
+// F: slug → [title, year, runtime, kind (new|cin|special|partner), blurb, director, series, url, format]
+const F={
+ "advance-screening-priyanka-what-s-my-name":["Advance Screening: Priyanka! What’s My Name?", 2026, 44, "special", "World premiere of Simon Paluck’s documentary on drag star Priyanka, with a Q&A with both after.", "Simon Paluck", "Special Programming", "https://tiff.net/events/advance-screening-priyanka-what-s-my-name", ""],
+ "bitter-christmas":["Bitter Christmas", 2026, null, "new", "Pedro Almodóvar’s new feature.", "Pedro Almodóvar", "", "https://tiff.net/events/bitter-christmas", ""],
+ "club-kid":["Club Kid", 2026, 122, "new", "Jordan Firstman’s debut: a New York club promoter suddenly raising a 10-year-old son he didn’t know he had.", "Jordan Firstman", "", "https://tiff.net/events/club-kid", ""],
+ "fantastic-planet":["Fantastic Planet", 1973, 72, "cin", "Laloux and Topor’s cut-out animation of the Draags and the tiny Oms, introduced by Mark Jones.", "René Laloux", "Drawn Universes: Visions in Animation", "https://tiff.net/events/fantastic-planet", "35mm"],
+ "josephine":["Josephine", 2026, 119, "new", "Sundance Grand Jury and Audience Prize winner about a girl who witnesses a violent crime.", "Beth de Araújo", "", "https://tiff.net/events/josephine", ""],
+ "kanal":["Kanal", 1957, 96, "cin", "Wajda’s Warsaw Uprising film, set in the city’s sewers.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/kanal", ""],
+ "la-bola-negra":["La Bola Negra", 2026, null, "new", "", "Javier Ambrossi & Javier Calvo", "", "https://tiff.net/events/la-bola-negra", ""],
+ "minotaur":["Minotaur", 2026, 135, "new", "Andrey Zvyagintsev’s Cannes Grand Prix winner about a Russian executive in 2022.", "Andrey Zvyagintsev", "", "https://tiff.net/events/minotaur", ""],
+ "paper-tiger":["Paper Tiger", 2026, 114, "new", "Two brothers get caught up with the Russian mob, with Adam Driver, Miles Teller, and Scarlett Johansson.", "James Gray", "", "https://tiff.net/events/paper-tiger", ""],
+ "share-her-journey-dinner-with-friends-with-sasha-leigh-henry":["Share Her Journey: Dinner with Friends", null, null, "special", "Screening with filmmaker Sasha Leigh Henry.", "Sasha Leigh Henry", "Special Programming", "https://tiff.net/events/share-her-journey-dinner-with-friends-with-sasha-leigh-henry", ""],
+ "will-it-snow-for-christmas-with-cameron-bailey":["Will It Snow for Christmas?", 1996, 90, "cin", "Sandrine Veysset’s debut about a farm family over a year, introduced by Cameron Bailey.", "Sandrine Veysset", "From the Collection", "https://tiff.net/events/will-it-snow-for-christmas-with-cameron-bailey", ""],
+ "cameron-winter-at-carnegie-hall":["Cameron Winter at Carnegie Hall", null, 72, "new", "The Geese frontman’s one-night solo show at Carnegie Hall, filmed by Paul Thomas Anderson.", "Paul Thomas Anderson", "", "https://tiff.net/events/cameron-winter-at-carnegie-hall", "35mm"],
+ "lupin-iii-the-castle-of-cagliostro":["Lupin the 3rd: The Castle of Cagliostro", 1979, 100, "cin", "Hayao Miyazaki’s first feature, a caper in a tiny European duchy.", "Hayao Miyazaki", "Drawn Universes: Visions in Animation", "https://tiff.net/events/lupin-iii-the-castle-of-cagliostro", ""],
+ "a-generation":["A Generation", 1955, 87, "cin", "Wajda’s first feature, about young resistance fighters in occupied Warsaw.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/a-generation", ""],
+ "open-screen":["Open Screen", null, null, "special", "Open screening of short films by young filmmakers; submit through TIFF Next Wave.", "", "TIFF Next Wave", "https://tiff.net/events/open-screen", ""],
+ "baghdad-toronto-film-exchange-2026-short-films":["Baghdad/Toronto Film Exchange: Short Films", 2026, null, "special", "Short films from an exchange between filmmakers in Baghdad and Toronto.", "", "Special Programming", "https://tiff.net/events/baghdad-toronto-film-exchange-2026-short-films", ""],
+ "nuisance-bear":["Nuisance Bear", 2026, 89, "new", "Documentary following a polar bear through tourists, wildlife officers, and hunters around Churchill, Manitoba.", "Jack Weisman & Gabriela Osio Vanden", "", "https://tiff.net/events/nuisance-bear", ""],
+ "ray-gunn":["Ray Gunn", 2026, 119, "new", "Brad Bird’s animated noir about a private eye taking an odd case in a retro-futuristic city.", "Brad Bird", "", "https://tiff.net/events/ray-gunn", "70mm"],
+ "the-odyssey":["The Odyssey", 2026, null, "new", "Christopher Nolan’s adaptation of Homer.", "Christopher Nolan", "", "https://tiff.net/events/the-odyssey", ""],
+ "the-triplets-of-belleville-with-recorded-intro-by-masaaki-yuasa":["The Triplets of Belleville", 2003, 80, "cin", "Sylvain Chomet’s near-wordless animated caper, with a recorded intro by Masaaki Yuasa.", "Sylvain Chomet", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-triplets-of-belleville-with-recorded-intro-by-masaaki-yuasa", ""],
+ "the-girl-who-leapt-through-time":["The Girl Who Leapt Through Time", 2006, 98, "cin", "Mamoru Hosoda’s time-travel story of a Tokyo high-school student.", "Mamoru Hosoda", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-girl-who-leapt-through-time", ""],
+ "the-promised-land-with-piers-handling":["The Promised Land", 1975, 179, "cin", "Wajda’s epic of three partners building a factory in industrial Łódź, introduced by Piers Handling.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/the-promised-land-with-piers-handling", ""],
+ "ghost-cat-anzu":["Ghost Cat Anzu", 2024, 97, "cin", "Rotoscoped Japanese animation about a girl and a giant, lazy cat spirit.", "Nobuhiro Yamashita & Yôko Kuno", "Drawn Universes: Visions in Animation", "https://tiff.net/events/ghost-cat-anzu", ""],
+ "man-of-marble":["Man of Marble", 1977, 165, "cin", "A young filmmaker investigates a fallen 1950s labour hero.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/man-of-marble", ""],
+ "elsewhere-at-night-with-marianne-metivier":["Elsewhere at Night", 2025, null, "special", "Marianne Métivier’s feature, with the director in person.", "Marianne Métivier", "See the North", "https://tiff.net/events/elsewhere-at-night-with-marianne-metivier", ""],
+ "crossings-kaleh-ziyarat-with-rouzbeh-akhbari":["Crossings: Kaleh Ziyarat", null, null, "cin", "Wavelengths programme with artist Rouzbeh Akhbari in person.", "Rouzbeh Akhbari", "Wavelengths", "https://tiff.net/events/crossings-kaleh-ziyarat-with-rouzbeh-akhbari", ""],
+ "the-nightmare-before-christmas":["The Nightmare Before Christmas", 1993, 76, "cin", "Henry Selick’s stop-motion musical about Halloween Town’s king hijacking Christmas.", "Henry Selick", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-nightmare-before-christmas", ""],
+ "man-of-iron":["Man of Iron", 1981, 153, "cin", "Wajda’s Palme d’Or winner set during the Gdańsk shipyard strikes.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/man-of-iron", ""],
+ "rough-treatment-aka-without-anesthesia-with-recorded-intro-by-agnieszka-holland":["Rough Treatment (Without Anesthesia)", 1978, 131, "cin", "A celebrated journalist’s life comes apart; recorded intro by Agnieszka Holland.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/rough-treatment-aka-without-anesthesia-with-recorded-intro-by-agnieszka-holland", ""],
+ "sing-along-the-sound-of-music":["Sing Along: The Sound of Music", 1965, 174, "special", "Lyrics on screen.", "Robert Wise", "Special Programming", "https://tiff.net/events/sing-along-the-sound-of-music", ""],
+ "the-king-and-the-mockingbird-with-recorded-intro-by-masaaki-yuasa":["The King and the Mockingbird", 1980, 87, "cin", "Paul Grimault’s hand-drawn French classic, with a recorded introduction by Masaaki Yuasa.", "Paul Grimault", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-king-and-the-mockingbird-with-recorded-intro-by-masaaki-yuasa", ""],
+ "long-way-north":["Long Way North", 2015, 81, "cin", "Rémi Chayé’s animated story of a Russian aristocrat’s daughter sailing to the Arctic.", "Rémi Chayé", "Drawn Universes: Visions in Animation", "https://tiff.net/events/long-way-north", ""],
+ "the-thief-and-the-cobbler-a-moment-in-time":["The Thief and the Cobbler: A Moment in Time", null, null, "cin", "Richard Williams’s own version of his decades-long, never-finished animated epic.", "Richard Williams", "Drawn Universes: Visions in Animation", "https://tiff.net/events/the-thief-and-the-cobbler-a-moment-in-time", ""],
+ "afterimage":["Afterimage", 2016, 98, "cin", "Wajda’s last film, about painter Władysław Strzemiński under Stalinism.", "Andrzej Wajda", "Andrzej Wajda: Against Oblivion", "https://tiff.net/events/afterimage", ""],
+ "dead-poets-society":["Dead Poets Society", 1989, 128, "cin", "Robin Williams as an unorthodox prep-school English teacher.", "Peter Weir", "TIFF Next Wave", "https://tiff.net/events/dead-poets-society", ""],
+ "gavagai":["Gavagai", null, null, "cin", "Ulrich Köhler’s new feature, from the MDFF Selects series.", "Ulrich Köhler", "MDFF Selects", "https://tiff.net/events/gavagai", ""],
+ "ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa":["Ghost in the Shell", 1995, 82, "cin", "Mamoru Oshii’s cyberpunk anime, with a recorded intro by Masaaki Yuasa.", "Mamoru Oshii", "Drawn Universes: Visions in Animation", "https://tiff.net/events/ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa", ""],
+ "inside":["Inside", 2007, 82, "cin", "French home-invasion horror set on Christmas Eve.", "Alexandre Bustillo & Julien Maury", "Midnight Madness Presents", "https://tiff.net/events/inside", ""],
+ "sing-along-the-greatest-showman":["Sing Along: The Greatest Showman", 2017, 105, "special", "Lyrics on screen.", "Michael Gracey", "Special Programming", "https://tiff.net/events/sing-along-the-greatest-showman", ""],
+ "toy-story-3":["Toy Story 3", 2010, 103, "cin", "Woody, Buzz, and the toys face life after Andy.", "Lee Unkrich", "Drawn Universes: Visions in Animation", "https://tiff.net/events/toy-story-3", ""],
+ "anne-of-green-gables-road-to-green-gables":["Anne of Green Gables: Road to Green Gables", 2010, 100, "cin", "Feature edit of Isao Takahata’s 1979 anime series.", "Isao Takahata", "Drawn Universes: Visions in Animation", "https://tiff.net/events/anne-of-green-gables-road-to-green-gables", ""],
+ "relaxed-screening-the-nightmare-before-christmas":["Relaxed Screening: The Nightmare Before Christmas", 1993, 76, "cin", "Lights up, sound down, and freedom to move around.", "Henry Selick", "Drawn Universes: Visions in Animation", "https://tiff.net/events/relaxed-screening-the-nightmare-before-christmas", ""],
+ "short-films-curated-by-masaaki-yuasa-with-recorded-intro":["Short Films Curated by Masaaki Yuasa", null, null, "cin", "Animated shorts chosen by Masaaki Yuasa, with a recorded intro.", "", "Drawn Universes: Visions in Animation", "https://tiff.net/events/short-films-curated-by-masaaki-yuasa-with-recorded-intro", ""],
+ "2001-a-space-odyssey":["2001: A Space Odyssey", 1968, 149, "cin", "Kubrick’s space epic on a 70mm print.", "Stanley Kubrick", "TIFF Cinematheque Special Screenings", "https://tiff.net/events/2001-a-space-odyssey", "70mm"],
+ "coward":["Coward", 2026, null, "new", "Lukas Dhont’s new feature, about young soldiers.", "Lukas Dhont", "", "https://tiff.net/events/coward", ""],
+ "its-a-wonderful-life":["It’s a Wonderful Life", 1946, 131, "cin", "Capra’s Christmas Eve fable on its 80th anniversary.", "Frank Capra", "TIFF Cinematheque Special Screenings", "https://tiff.net/events/its-a-wonderful-life", ""]
+};
+// S: "YYYY-MM-DD" → ["HH:MM slug", …] (" !" after the slug marks sold out)
+// WEEK0: the Monday that starts the four-week window (update it with the listings date)
+const S={
+"2026-11-29":["11:30 club-kid", "11:45 minotaur", "12:00 paper-tiger", "12:15 josephine", "13:30 bitter-christmas", "14:15 josephine", "14:45 la-bola-negra", "15:15 club-kid", "16:00 fantastic-planet", "16:15 paper-tiger", "18:00 advance-screening-priyanka-what-s-my-name", "18:10 minotaur", "18:30 kanal", "18:45 josephine", "19:00 paper-tiger", "20:45 club-kid", "20:50 la-bola-negra", "21:15 minotaur", "21:30 josephine", "21:45 paper-tiger"],
+"2026-12-01":["17:40 share-her-journey-dinner-with-friends-with-sasha-leigh-henry", "18:00 josephine", "18:05 paper-tiger", "18:30 will-it-snow-for-christmas-with-cameron-bailey", "19:30 club-kid", "20:30 la-bola-negra", "20:45 bitter-christmas", "20:50 minotaur"],
+"2026-12-02":["15:45 josephine", "15:50 la-bola-negra", "16:00 club-kid", "16:15 bitter-christmas", "18:30 lupin-iii-the-castle-of-cagliostro", "18:45 cameron-winter-at-carnegie-hall", "18:50 paper-tiger", "19:00 josephine", "19:15 minotaur", "21:00 cameron-winter-at-carnegie-hall", "21:15 club-kid", "21:30 paper-tiger", "21:45 josephine"],
+"2026-12-03":["15:45 paper-tiger", "16:00 josephine", "16:15 minotaur", "18:15 open-screen", "18:30 a-generation", "18:45 paper-tiger", "19:00 cameron-winter-at-carnegie-hall", "19:30 la-bola-negra", "20:30 josephine", "20:45 bitter-christmas", "21:15 cameron-winter-at-carnegie-hall", "21:30 club-kid"],
+"2026-12-04":["14:30 the-odyssey", "18:30 baghdad-toronto-film-exchange-2026-short-films", "18:30 the-triplets-of-belleville-with-recorded-intro-by-masaaki-yuasa", "19:00 nuisance-bear", "19:30 ray-gunn", "22:30 ray-gunn"],
+"2026-12-05":["12:15 ray-gunn", "13:30 cameron-winter-at-carnegie-hall", "15:30 ray-gunn", "16:00 the-girl-who-leapt-through-time", "18:30 the-promised-land-with-piers-handling", "19:00 cameron-winter-at-carnegie-hall", "19:15 the-odyssey", "21:15 cameron-winter-at-carnegie-hall"],
+"2026-12-06":["14:30 the-odyssey", "16:00 ghost-cat-anzu", "18:15 nuisance-bear", "18:30 man-of-marble", "19:30 ray-gunn", "22:30 ray-gunn"],
+"2026-12-08":["18:30 elsewhere-at-night-with-marianne-metivier", "19:00 ray-gunn", "22:00 ray-gunn"],
+"2026-12-09":["15:45 nuisance-bear", "18:30 crossings-kaleh-ziyarat-with-rouzbeh-akhbari"],
+"2026-12-10":["18:30 the-nightmare-before-christmas", "19:30 the-odyssey"],
+"2026-12-11":["18:30 man-of-iron"],
+"2026-12-12":["13:00 sing-along-the-sound-of-music", "16:45 the-king-and-the-mockingbird-with-recorded-intro-by-masaaki-yuasa", "18:45 rough-treatment-aka-without-anesthesia-with-recorded-intro-by-agnieszka-holland"],
+"2026-12-13":["14:00 the-thief-and-the-cobbler-a-moment-in-time", "16:30 long-way-north"],
+"2026-12-15":["18:30 afterimage"],
+"2026-12-16":["18:30 dead-poets-society"],
+"2026-12-17":["18:00 sing-along-the-sound-of-music", "18:30 gavagai"],
+"2026-12-18":["18:30 ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa"],
+"2026-12-19":["13:00 sing-along-the-greatest-showman", "15:30 toy-story-3", "18:30 inside"],
+"2026-12-20":["14:00 relaxed-screening-the-nightmare-before-christmas", "16:00 anne-of-green-gables-road-to-green-gables"],
+"2026-12-22":["18:30 short-films-curated-by-masaaki-yuasa-with-recorded-intro"],
+"2026-12-23":["18:30 2001-a-space-odyssey"],
+"2026-12-24":["18:30 ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa"],
+"2026-12-25":["18:30 its-a-wonderful-life", "18:40 coward", "21:30 coward"],
+"2026-12-26":["13:00 coward", "15:30 its-a-wonderful-life", "18:30 2001-a-space-odyssey", "18:45 coward"]
+};
+const WEEK0="2026-11-23";
+const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+const dOf=k=>{const[y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d)};
+const kOf=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const label=d=>`${MON[d.getMonth()]} ${d.getDate()}`;
+const DOW=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const pad=n=>String(n).padStart(2,"0");
+const fmt12=t=>{let[h,m]=t.split(":").map(Number);const ap=h>=12?"pm":"am";h=h%12||12;return `${h}:${pad(m)} ${ap}`};
+const esc=s=>String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+const LOC="TIFF Lightbox, 350 King St W, Toronto, ON M5V 3X5";
+function gcal(key,t,slug){
+  const f=F[slug];const[h,m]=t.split(":").map(Number);const mins=(f[2]||120);
+  const s=dOf(key);s.setHours(h,m);const e=new Date(s.getTime()+mins*60000);
+  const st=d=>`${d.getFullYear()}${pad(d.getMonth()+1)}${pad(d.getDate())}T${pad(d.getHours())}${pad(d.getMinutes())}00`;
+  const q=new URLSearchParams({action:"TEMPLATE",text:f[0]+" at TIFF Lightbox",dates:st(s)+"/"+st(e),ctz:"America/Toronto",location:LOC,details:f[7]});
+  return "https://calendar.google.com/calendar/render?"+q.toString();
+}
+let calApp="ics";
+try{calApp=localStorage.getItem("tiff-cal")||"ics"}catch(e){}
+function icsHref(key,t,slug){return `ics/${key.replace(/-/g,"")}-${t.replace(":","")}-${slug}.ics`}
+let filter="all";
+try{filter=localStorage.getItem("tiff-arch-filter")||"all"}catch(e){}
+const now=new Date();
+const todayKey="0000-00-00";
+function keepFilm(slug){return filter==="all"||filter==="eve"||F[slug][3]===filter}
+function keep(slug,t){if(filter==="eve")return Number(t.split(":")[0])>=18;return keepFilm(slug)}
+function render(){
+  document.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filter));
+  document.querySelectorAll(".seg").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===calApp));
+  const cal=document.getElementById("cal");cal.innerHTML="";
+  for(let wk=0;wk<5;wk++){
+    const w0=dOf(WEEK0);w0.setDate(w0.getDate()+7*wk);
+    const w=document.createElement("section");w.className="week";
+    w.innerHTML=`<h2>Week of ${label(w0)}</h2>`;
+    for(let i=0;i<7;i++){
+      const dd=new Date(w0);dd.setDate(w0.getDate()+i);const key=kOf(dd);
+      if(key<todayKey||!S[key])continue;
+      const shows=S[key].map(x=>x.split(" ")).filter(([t,s])=>keep(s,t));
+      const row=document.createElement("div");row.className="day"+(key===todayKey?" today":"");
+      row.innerHTML=`<div class="stub"><div class="dow">${DOW[dd.getDay()]}</div><div class="num">${dd.getDate()}</div></div>`;
+      const bill=document.createElement("div");bill.className="bill";
+      if(!shows.length)bill.innerHTML=`<div class="empty">Nothing in this filter</div>`;
+      shows.forEach(([t,slug,flag])=>{
+        const f=F[slug];const bits=[];
+        if(f[5])bits.push(`<span class="dir">dir. ${esc(f[5])}</span>`);
+        if(f[1])bits.push(f[1]);if(f[2])bits.push(f[2]+" min");
+        if(f[8])bits.push(`<span class="fmt">${f[8]}</span>`);
+        const tag=f[6]?`<span class="tag">${esc(f[6].split(":")[0])}</span>`:(f[3]==="new"?'<span class="tag">New release</span>':"");
+        const add=calApp==="ics"?`<a href="${icsHref(key,t,slug)}">Add to calendar</a>`:`<a href="${gcal(key,t,slug)}" target="_blank" rel="noopener">Add to calendar</a>`;
+        bill.insertAdjacentHTML("beforeend",`<div class="show"><div class="time">${fmt12(t)}</div><div><a class="title" href="${esc(f[7])}" target="_blank" rel="noopener">${esc(f[0])}</a><div class="meta">${tag}${flag==="!"?'<span class="sold">Sold out · rush may be available</span>':""}${bits.join(" · ")} · ${add}</div></div></div>`);
+      });
+      row.appendChild(bill);w.appendChild(row);
+    }
+    if(w.querySelectorAll(".day").length)cal.appendChild(w);
+  }
+  const fl=document.getElementById("filmlist");fl.innerHTML="";
+  const runs={};Object.entries(S).forEach(([k,arr])=>{if(k<todayKey)return;arr.forEach(x=>{const s=x.split(" ")[1];(runs[s]=runs[s]||new Set()).add(k)})});
+  Object.keys(F).filter(s=>runs[s]&&keepFilm(s)).forEach(s=>{
+    const f=F[s];const ds=[...runs[s]].sort().map(k=>label(dOf(k)));
+    const by=[f[5]?`Directed by ${esc(f[5])}`:"",f[1]||"",f[2]?f[2]+" min":"",f[8]||""].filter(Boolean).join(" · ");
+    fl.insertAdjacentHTML("beforeend",`<div class="film"><h3><a href="${esc(f[7])}" target="_blank" rel="noopener">${esc(f[0])}</a></h3>${f[6]?`<div class="series">${esc(f[6])}</div>`:""}${by?`<div class="runs">${by}</div>`:""}${f[4]?`<p>${esc(f[4])}</p>`:""}<div class="runs">${ds.join(", ")}</div></div>`);
+  });
+}
+document.querySelectorAll(".seg").forEach(b=>b.addEventListener("click",()=>{calApp=b.dataset.c;try{localStorage.setItem("tiff-cal",calApp)}catch(e){}render()}));
+document.querySelectorAll(".chip").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;try{localStorage.setItem("tiff-arch-filter",filter)}catch(e){}render()}));
+render();
+</script>
+</body>
+</html>

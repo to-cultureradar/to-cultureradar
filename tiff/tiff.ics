@@ -25,553 +25,10 @@ TZNAME:EDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261117T1815-fatherland@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261117T181500
-DTEND;TZID=America/Toronto:20261117T193700
-SUMMARY:Fatherland at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Pawel Pawlikowski\n2026 · 82 min\nThomas Mann an
- d his daughter Erika travel through a ruined\, divided Germany.\nTickets:
-  https://tiff.net/events/fatherland
-URL:https://tiff.net/events/fatherland
-END:VEVENT
-BEGIN:VEVENT
-UID:20261117T1830-small-slow-but-steady@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261117T183000
-DTEND;TZID=America/Toronto:20261117T200900
-SUMMARY:Small\, Slow but Steady with Sho Miyake at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Sho Miyake\n2022 · 99 min\nSpecial Screenings\nM
- iyake’s drama about a deaf boxer\, with the director in person.\nTicket
- s: https://tiff.net/events/small-slow-but-steady-with-sho-miyake
-URL:https://tiff.net/events/small-slow-but-steady-with-sho-miyake
-END:VEVENT
-BEGIN:VEVENT
-UID:20261117T1900-secret-movie-club@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261117T190000
-DTEND;TZID=America/Toronto:20261117T210000
-SUMMARY:Secret Movie Club at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Tickets: https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261117T2030-fjord@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261117T203000
-DTEND;TZID=America/Toronto:20261117T225600
-SUMMARY:Fjord at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Cristian Mungiu\n2026 · 146 min\nMungiu’s Palm
- e d’Or winner: a courtroom drama built on a moral dilemma\, with Renate
-  Reinsve and Sebastian Stan.\nTickets: https://tiff.net/events/fjord
-URL:https://tiff.net/events/fjord
-END:VEVENT
-BEGIN:VEVENT
-UID:20261118T1600-fjord@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261118T160000
-DTEND;TZID=America/Toronto:20261118T182600
-SUMMARY:Fjord at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Cristian Mungiu\n2026 · 146 min\nMungiu’s Palm
- e d’Or winner: a courtroom drama built on a moral dilemma\, with Renate
-  Reinsve and Sebastian Stan.\nTickets: https://tiff.net/events/fjord
-URL:https://tiff.net/events/fjord
-END:VEVENT
-BEGIN:VEVENT
-UID:20261118T1915-fatherland@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261118T191500
-DTEND;TZID=America/Toronto:20261118T203700
-SUMMARY:Fatherland at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Pawel Pawlikowski\n2026 · 82 min\nThomas Mann an
- d his daughter Erika travel through a ruined\, divided Germany.\nTickets:
-  https://tiff.net/events/fatherland
-URL:https://tiff.net/events/fatherland
-END:VEVENT
-BEGIN:VEVENT
-UID:20261118T1945-fjord@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261118T194500
-DTEND;TZID=America/Toronto:20261118T221100
-SUMMARY:Fjord at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Cristian Mungiu\n2026 · 146 min\nMungiu’s Palm
- e d’Or winner: a courtroom drama built on a moral dilemma\, with Renate
-  Reinsve and Sebastian Stan.\nTickets: https://tiff.net/events/fjord
-URL:https://tiff.net/events/fjord
-END:VEVENT
-BEGIN:VEVENT
-UID:20261118T2130-fatherland@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261118T213000
-DTEND;TZID=America/Toronto:20261118T225200
-SUMMARY:Fatherland at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Pawel Pawlikowski\n2026 · 82 min\nThomas Mann an
- d his daughter Erika travel through a ruined\, divided Germany.\nTickets:
-  https://tiff.net/events/fatherland
-URL:https://tiff.net/events/fatherland
-END:VEVENT
-BEGIN:VEVENT
-UID:20261119T1545-fjord@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261119T154500
-DTEND;TZID=America/Toronto:20261119T181100
-SUMMARY:Fjord at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Cristian Mungiu\n2026 · 146 min\nMungiu’s Palm
- e d’Or winner: a courtroom drama built on a moral dilemma\, with Renate
-  Reinsve and Sebastian Stan.\nTickets: https://tiff.net/events/fjord
-URL:https://tiff.net/events/fjord
-END:VEVENT
-BEGIN:VEVENT
-UID:20261119T1630-fatherland@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261119T163000
-DTEND;TZID=America/Toronto:20261119T175200
-SUMMARY:Fatherland at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Pawel Pawlikowski\n2026 · 82 min\nThomas Mann an
- d his daughter Erika travel through a ruined\, divided Germany.\nTickets:
-  https://tiff.net/events/fatherland
-URL:https://tiff.net/events/fatherland
-END:VEVENT
-BEGIN:VEVENT
-UID:20261119T1910-fatherland@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261119T191000
-DTEND;TZID=America/Toronto:20261119T203200
-SUMMARY:Fatherland at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Pawel Pawlikowski\n2026 · 82 min\nThomas Mann an
- d his daughter Erika travel through a ruined\, divided Germany.\nTickets:
-  https://tiff.net/events/fatherland
-URL:https://tiff.net/events/fatherland
-END:VEVENT
-BEGIN:VEVENT
-UID:20261119T1930-the-king-and-the-mockingbird@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261119T193000
-DTEND;TZID=America/Toronto:20261119T205700
-SUMMARY:The King and the Mockingbird at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Paul Grimault\n1980 · 87 min\nDrawn Universes: V
- isions in Animation\nPaul Grimault’s hand-drawn French classic\, with a
-  recorded introduction by Masaaki Yuasa.\nTickets: https://tiff.net/event
- s/the-king-and-the-mockingbird-with-recorded-intro-by-masaaki-yuasa
-URL:https://tiff.net/events/the-king-and-the-mockingbird-with-recorded-in
- tro-by-masaaki-yuasa
-END:VEVENT
-BEGIN:VEVENT
-UID:20261119T2115-fjord@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261119T211500
-DTEND;TZID=America/Toronto:20261119T234100
-SUMMARY:Fjord at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Cristian Mungiu\n2026 · 146 min\nMungiu’s Palm
- e d’Or winner: a courtroom drama built on a moral dilemma\, with Renate
-  Reinsve and Sebastian Stan.\nTickets: https://tiff.net/events/fjord
-URL:https://tiff.net/events/fjord
-END:VEVENT
-BEGIN:VEVENT
-UID:20261119T2200-fatherland@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261119T220000
-DTEND;TZID=America/Toronto:20261119T232200
-SUMMARY:Fatherland at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Pawel Pawlikowski\n2026 · 82 min\nThomas Mann an
- d his daughter Erika travel through a ruined\, divided Germany.\nTickets:
-  https://tiff.net/events/fatherland
-URL:https://tiff.net/events/fatherland
-END:VEVENT
-BEGIN:VEVENT
-UID:20261120T1215-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261120T121500
-DTEND;TZID=America/Toronto:20261120T143000
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261120T1230-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261120T123000
-DTEND;TZID=America/Toronto:20261120T142400
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261120T1515-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261120T151500
-DTEND;TZID=America/Toronto:20261120T170900
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261120T1530-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261120T153000
-DTEND;TZID=America/Toronto:20261120T174500
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261120T1800-akira@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261120T180000
-DTEND;TZID=America/Toronto:20261120T200400
-SUMMARY:AKIRA at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Katsuhiro Otomo\n1988 · 124 min\nDrawn Universes
- : Visions in Animation\nOtomo’s hand-drawn Neo-Tokyo landmark.\nTickets
- : https://tiff.net/events/akira
-URL:https://tiff.net/events/akira
-END:VEVENT
-BEGIN:VEVENT
-UID:20261120T1900-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261120T190000
-DTEND;TZID=America/Toronto:20261120T205400
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261120T2045-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261120T204500
-DTEND;TZID=America/Toronto:20261120T230000
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261120T2145-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261120T214500
-DTEND;TZID=America/Toronto:20261120T233900
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121T1315-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261121T131500
-DTEND;TZID=America/Toronto:20261121T150900
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121T1400-pinocchio@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261121T140000
-DTEND;TZID=America/Toronto:20261121T152700
-SUMMARY:Pinocchio at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Ben Sharpsteen\, Hamilton Luske & others\n1940 ·
-  87 min\nDrawn Universes: Visions in Animation\nDisney’s second animate
- d feature.\nTickets: https://tiff.net/events/pinocchio
-URL:https://tiff.net/events/pinocchio
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121T1445-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261121T144500
-DTEND;TZID=America/Toronto:20261121T170000
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121T1600-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261121T160000
-DTEND;TZID=America/Toronto:20261121T175400
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121T1830-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261121T183000
-DTEND;TZID=America/Toronto:20261121T204500
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121T1900-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261121T190000
-DTEND;TZID=America/Toronto:20261121T205400
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121T2140-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261121T214000
-DTEND;TZID=America/Toronto:20261121T235500
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261121T2145-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261121T214500
-DTEND;TZID=America/Toronto:20261121T233900
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122T1200-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261122T120000
-DTEND;TZID=America/Toronto:20261122T135400
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122T1215-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261122T121500
-DTEND;TZID=America/Toronto:20261122T143000
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122T1400-night-on-the-galactic-railroad@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261122T140000
-DTEND;TZID=America/Toronto:20261122T155300
-SUMMARY:Night on the Galactic Railroad at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Gisaburō Sugii\n1985 · 113 min\nDrawn Universes
- : Visions in Animation\nSugii’s adaptation of Kenji Miyazawa\, with boy
- s drawn as cats\; recorded intro by Masaaki Yuasa.\nTickets: https://tiff
- .net/events/night-on-the-galactic-railroad-with-recorded-intro-by-masaaki
- -yuasa
-URL:https://tiff.net/events/night-on-the-galactic-railroad-with-recorded-
- intro-by-masaaki-yuasa
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122T1445-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261122T144500
-DTEND;TZID=America/Toronto:20261122T163900
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122T1530-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261122T153000
-DTEND;TZID=America/Toronto:20261122T174500
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122T1830-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261122T183000
-DTEND;TZID=America/Toronto:20261122T204500
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122T1930-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261122T193000
-DTEND;TZID=America/Toronto:20261122T212400
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261122T2145-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261122T214500
-DTEND;TZID=America/Toronto:20261122T233900
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261124T1800-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261124T180000
-DTEND;TZID=America/Toronto:20261124T195400
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261124T1830-akira@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261124T183000
-DTEND;TZID=America/Toronto:20261124T203400
-SUMMARY:AKIRA at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Katsuhiro Otomo\n1988 · 124 min\nDrawn Universes
- : Visions in Animation\nOtomo’s hand-drawn Neo-Tokyo landmark.\nTickets
- : https://tiff.net/events/akira
-URL:https://tiff.net/events/akira
-END:VEVENT
-BEGIN:VEVENT
-UID:20261124T2040-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261124T204000
-DTEND;TZID=America/Toronto:20261124T225500
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261125T1630-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261125T163000
-DTEND;TZID=America/Toronto:20261125T182400
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261125T1645-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261125T164500
-DTEND;TZID=America/Toronto:20261125T190000
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261125T1915-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261125T191500
-DTEND;TZID=America/Toronto:20261125T210900
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261125T2000-minotaur@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261125T200000
-DTEND;TZID=America/Toronto:20261125T221500
-SUMMARY:Minotaur at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nA Russian-la
- nguage dramatic thriller with Dmitriy Mazurov and Iris Lebedeva.\nTickets
- : https://tiff.net/calendar
-URL:https://tiff.net/calendar
-END:VEVENT
-BEGIN:VEVENT
-UID:20261126T1600-club-kid@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261126T160000
-DTEND;TZID=America/Toronto:20261126T180200
+UID:20261129T1130-club-kid@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T113000
+DTEND;TZID=America/Toronto:20261129T133200
 SUMMARY:Club Kid at TIFF Lightbox
 LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
 DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nJordan Firstman
@@ -580,10 +37,22 @@ DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nJordan Firstman
 URL:https://tiff.net/events/club-kid
 END:VEVENT
 BEGIN:VEVENT
-UID:20261126T1615-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261126T161500
-DTEND;TZID=America/Toronto:20261126T180900
+UID:20261129T1145-minotaur@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T114500
+DTEND;TZID=America/Toronto:20261129T140000
+SUMMARY:Minotaur at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nAndrey Zvyag
+ intsev’s Cannes Grand Prix winner about a Russian executive in 2022.\nT
+ ickets: https://tiff.net/events/minotaur
+URL:https://tiff.net/events/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T1200-paper-tiger@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T120000
+DTEND;TZID=America/Toronto:20261129T135400
 SUMMARY:Paper Tiger at TIFF Lightbox
 LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
 DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
@@ -592,50 +61,81 @@ DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
 URL:https://tiff.net/events/paper-tiger
 END:VEVENT
 BEGIN:VEVENT
-UID:20261126T1800-going-global@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261126T180000
-DTEND;TZID=America/Toronto:20261126T200000
-SUMMARY:Going Global: Inside Canadian Series’ Success on the World Stag
- e at TIFF Lightbox
+UID:20261129T1215-josephine@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T121500
+DTEND;TZID=America/Toronto:20261129T141400
+SUMMARY:Josephine at TIFF Lightbox
 LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Special Programming\nCreators of recent Canadian TV hits on d
- eveloping\, financing\, and selling their series abroad.\nTickets: https:
- //tiff.net/events/going-global-inside-canadian-series-success-on-the-worl
- d-stage
-URL:https://tiff.net/events/going-global-inside-canadian-series-success-o
- n-the-world-stage
+DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
+ Jury and Audience Prize winner about a girl who witnesses a violent crime
+ .\nTickets: https://tiff.net/events/josephine
+URL:https://tiff.net/events/josephine
 END:VEVENT
 BEGIN:VEVENT
-UID:20261126T1830-fantastic-planet@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261126T183000
-DTEND;TZID=America/Toronto:20261126T194200
-SUMMARY:Fantastic Planet with Mark Jones at TIFF Lightbox
+UID:20261129T1330-bitter-christmas@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T133000
+DTEND;TZID=America/Toronto:20261129T153000
+SUMMARY:Bitter Christmas at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Pedro Almodóvar\n2026\nPedro Almodóvar’s new 
+ feature.\nTickets: https://tiff.net/events/bitter-christmas
+URL:https://tiff.net/events/bitter-christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T1415-josephine@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T141500
+DTEND;TZID=America/Toronto:20261129T161400
+SUMMARY:Josephine at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
+ Jury and Audience Prize winner about a girl who witnesses a violent crime
+ .\nTickets: https://tiff.net/events/josephine
+URL:https://tiff.net/events/josephine
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T1445-la-bola-negra@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T144500
+DTEND;TZID=America/Toronto:20261129T164500
+SUMMARY:La Bola Negra at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Javier Ambrossi & Javier Calvo\n2026\nTickets: ht
+ tps://tiff.net/events/la-bola-negra
+URL:https://tiff.net/events/la-bola-negra
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T1515-club-kid@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T151500
+DTEND;TZID=America/Toronto:20261129T171700
+SUMMARY:Club Kid at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nJordan Firstman
+ ’s debut: a New York club promoter suddenly raising a 10-year-old son h
+ e didn’t know he had.\nTickets: https://tiff.net/events/club-kid
+URL:https://tiff.net/events/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T1600-fantastic-planet@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T160000
+DTEND;TZID=America/Toronto:20261129T171200
+SUMMARY:Fantastic Planet at TIFF Lightbox
 LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
 DESCRIPTION:Directed by René Laloux\n1973 · 72 min\nDrawn Universes: Vi
  sions in Animation\nLaloux and Topor’s cut-out animation of the Draags 
  and the tiny Oms\, introduced by Mark Jones.\nTickets: https://tiff.net/e
- vents/fantastic-planet-with-mark-jones
-URL:https://tiff.net/events/fantastic-planet-with-mark-jones
+ vents/fantastic-planet
+URL:https://tiff.net/events/fantastic-planet
 END:VEVENT
 BEGIN:VEVENT
-UID:20261126T1845-club-kid@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261126T184500
-DTEND;TZID=America/Toronto:20261126T204700
-SUMMARY:Club Kid at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nJordan Firstman
- ’s debut: a New York club promoter suddenly raising a 10-year-old son h
- e didn’t know he had.\nTickets: https://tiff.net/events/club-kid
-URL:https://tiff.net/events/club-kid
-END:VEVENT
-BEGIN:VEVENT
-UID:20261126T1900-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261126T190000
-DTEND;TZID=America/Toronto:20261126T205400
+UID:20261129T1615-paper-tiger@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T161500
+DTEND;TZID=America/Toronto:20261129T180900
 SUMMARY:Paper Tiger at TIFF Lightbox
 LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
 DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
@@ -644,44 +144,8 @@ DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
 URL:https://tiff.net/events/paper-tiger
 END:VEVENT
 BEGIN:VEVENT
-UID:20261126T2130-club-kid@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261126T213000
-DTEND;TZID=America/Toronto:20261126T233200
-SUMMARY:Club Kid at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nJordan Firstman
- ’s debut: a New York club promoter suddenly raising a 10-year-old son h
- e didn’t know he had.\nTickets: https://tiff.net/events/club-kid
-URL:https://tiff.net/events/club-kid
-END:VEVENT
-BEGIN:VEVENT
-UID:20261126T2145-paper-tiger@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261126T214500
-DTEND;TZID=America/Toronto:20261126T233900
-SUMMARY:Paper Tiger at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
- ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
- ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
-URL:https://tiff.net/events/paper-tiger
-END:VEVENT
-BEGIN:VEVENT
-UID:20261128T1400-masaaki-yuasa@tiff-calendar
-DTSTAMP:20261116T184504Z
-DTSTART;TZID=America/Toronto:20261128T140000
-DTEND;TZID=America/Toronto:20261128T160000
-SUMMARY:In Conversation With… Masaaki Yuasa at TIFF Lightbox
-LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Drawn Universes: Visions in Animation\nThe director of Mind G
- ame and Devilman Crybaby on his work.\nTickets: https://tiff.net/events/i
- n-conversation-with-masaaki-yuasa
-URL:https://tiff.net/events/in-conversation-with-masaaki-yuasa
-END:VEVENT
-BEGIN:VEVENT
-UID:20261129T1800-priyanka@tiff-calendar
-DTSTAMP:20261116T184504Z
+UID:20261129T1800-advance-screening-priyanka-what-s-my-name@tiff-calendar
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261129T180000
 DTEND;TZID=America/Toronto:20261129T184400
 SUMMARY:Advance Screening: Priyanka! What’s My Name? at TIFF Lightbox
@@ -693,8 +157,273 @@ DESCRIPTION:Directed by Simon Paluck\n2026 · 44 min\nSpecial Programming
 URL:https://tiff.net/events/advance-screening-priyanka-what-s-my-name
 END:VEVENT
 BEGIN:VEVENT
-UID:20261202T1845-cameron-winter@tiff-calendar
-DTSTAMP:20261116T184504Z
+UID:20261129T1810-minotaur@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T181000
+DTEND;TZID=America/Toronto:20261129T202500
+SUMMARY:Minotaur at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nAndrey Zvyag
+ intsev’s Cannes Grand Prix winner about a Russian executive in 2022.\nT
+ ickets: https://tiff.net/events/minotaur
+URL:https://tiff.net/events/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T1830-kanal@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T183000
+DTEND;TZID=America/Toronto:20261129T200600
+SUMMARY:Kanal at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrzej Wajda\n1957 · 96 min\nAndrzej Wajda: Aga
+ inst Oblivion\nWajda’s Warsaw Uprising film\, set in the city’s sewer
+ s.\nTickets: https://tiff.net/events/kanal
+URL:https://tiff.net/events/kanal
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T1845-josephine@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T184500
+DTEND;TZID=America/Toronto:20261129T204400
+SUMMARY:Josephine at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
+ Jury and Audience Prize winner about a girl who witnesses a violent crime
+ .\nTickets: https://tiff.net/events/josephine
+URL:https://tiff.net/events/josephine
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T1900-paper-tiger@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T190000
+DTEND;TZID=America/Toronto:20261129T205400
+SUMMARY:Paper Tiger at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
+ ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
+ ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
+URL:https://tiff.net/events/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T2045-club-kid@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T204500
+DTEND;TZID=America/Toronto:20261129T224700
+SUMMARY:Club Kid at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nJordan Firstman
+ ’s debut: a New York club promoter suddenly raising a 10-year-old son h
+ e didn’t know he had.\nTickets: https://tiff.net/events/club-kid
+URL:https://tiff.net/events/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T2050-la-bola-negra@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T205000
+DTEND;TZID=America/Toronto:20261129T225000
+SUMMARY:La Bola Negra at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Javier Ambrossi & Javier Calvo\n2026\nTickets: ht
+ tps://tiff.net/events/la-bola-negra
+URL:https://tiff.net/events/la-bola-negra
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T2115-minotaur@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T211500
+DTEND;TZID=America/Toronto:20261129T233000
+SUMMARY:Minotaur at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nAndrey Zvyag
+ intsev’s Cannes Grand Prix winner about a Russian executive in 2022.\nT
+ ickets: https://tiff.net/events/minotaur
+URL:https://tiff.net/events/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T2130-josephine@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T213000
+DTEND;TZID=America/Toronto:20261129T232900
+SUMMARY:Josephine at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
+ Jury and Audience Prize winner about a girl who witnesses a violent crime
+ .\nTickets: https://tiff.net/events/josephine
+URL:https://tiff.net/events/josephine
+END:VEVENT
+BEGIN:VEVENT
+UID:20261129T2145-paper-tiger@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261129T214500
+DTEND;TZID=America/Toronto:20261129T233900
+SUMMARY:Paper Tiger at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
+ ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
+ ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
+URL:https://tiff.net/events/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201T1740-share-her-journey-dinner-with-friends-with-sasha-leigh-
+ henry@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261201T174000
+DTEND;TZID=America/Toronto:20261201T194000
+SUMMARY:Share Her Journey: Dinner with Friends at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Sasha Leigh Henry\nSpecial Programming\nScreening
+  with filmmaker Sasha Leigh Henry.\nTickets: https://tiff.net/events/shar
+ e-her-journey-dinner-with-friends-with-sasha-leigh-henry
+URL:https://tiff.net/events/share-her-journey-dinner-with-friends-with-sa
+ sha-leigh-henry
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201T1800-josephine@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261201T180000
+DTEND;TZID=America/Toronto:20261201T195900
+SUMMARY:Josephine at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
+ Jury and Audience Prize winner about a girl who witnesses a violent crime
+ .\nTickets: https://tiff.net/events/josephine
+URL:https://tiff.net/events/josephine
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201T1805-paper-tiger@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261201T180500
+DTEND;TZID=America/Toronto:20261201T195900
+SUMMARY:Paper Tiger at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
+ ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
+ ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
+URL:https://tiff.net/events/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201T1830-will-it-snow-for-christmas-with-cameron-bailey@tiff-cal
+ endar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261201T183000
+DTEND;TZID=America/Toronto:20261201T200000
+SUMMARY:Will It Snow for Christmas? at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Sandrine Veysset\n1996 · 90 min\nFrom the Collec
+ tion\nSandrine Veysset’s debut about a farm family over a year\, introd
+ uced by Cameron Bailey.\nTickets: https://tiff.net/events/will-it-snow-fo
+ r-christmas-with-cameron-bailey
+URL:https://tiff.net/events/will-it-snow-for-christmas-with-cameron-baile
+ y
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201T1930-club-kid@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261201T193000
+DTEND;TZID=America/Toronto:20261201T213200
+SUMMARY:Club Kid at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nJordan Firstman
+ ’s debut: a New York club promoter suddenly raising a 10-year-old son h
+ e didn’t know he had.\nTickets: https://tiff.net/events/club-kid
+URL:https://tiff.net/events/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201T2030-la-bola-negra@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261201T203000
+DTEND;TZID=America/Toronto:20261201T223000
+SUMMARY:La Bola Negra at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Javier Ambrossi & Javier Calvo\n2026\nTickets: ht
+ tps://tiff.net/events/la-bola-negra
+URL:https://tiff.net/events/la-bola-negra
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201T2045-bitter-christmas@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261201T204500
+DTEND;TZID=America/Toronto:20261201T224500
+SUMMARY:Bitter Christmas at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Pedro Almodóvar\n2026\nPedro Almodóvar’s new 
+ feature.\nTickets: https://tiff.net/events/bitter-christmas
+URL:https://tiff.net/events/bitter-christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:20261201T2050-minotaur@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261201T205000
+DTEND;TZID=America/Toronto:20261201T230500
+SUMMARY:Minotaur at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nAndrey Zvyag
+ intsev’s Cannes Grand Prix winner about a Russian executive in 2022.\nT
+ ickets: https://tiff.net/events/minotaur
+URL:https://tiff.net/events/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T1545-josephine@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T154500
+DTEND;TZID=America/Toronto:20261202T174400
+SUMMARY:Josephine at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
+ Jury and Audience Prize winner about a girl who witnesses a violent crime
+ .\nTickets: https://tiff.net/events/josephine
+URL:https://tiff.net/events/josephine
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T1550-la-bola-negra@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T155000
+DTEND;TZID=America/Toronto:20261202T175000
+SUMMARY:La Bola Negra at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Javier Ambrossi & Javier Calvo\n2026\nTickets: ht
+ tps://tiff.net/events/la-bola-negra
+URL:https://tiff.net/events/la-bola-negra
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T1600-club-kid@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T160000
+DTEND;TZID=America/Toronto:20261202T180200
+SUMMARY:Club Kid at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nJordan Firstman
+ ’s debut: a New York club promoter suddenly raising a 10-year-old son h
+ e didn’t know he had.\nTickets: https://tiff.net/events/club-kid
+URL:https://tiff.net/events/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T1615-bitter-christmas@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T161500
+DTEND;TZID=America/Toronto:20261202T181500
+SUMMARY:Bitter Christmas at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Pedro Almodóvar\n2026\nPedro Almodóvar’s new 
+ feature.\nTickets: https://tiff.net/events/bitter-christmas
+URL:https://tiff.net/events/bitter-christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T1830-lupin-iii-the-castle-of-cagliostro@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T183000
+DTEND;TZID=America/Toronto:20261202T201000
+SUMMARY:Lupin the 3rd: The Castle of Cagliostro at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Hayao Miyazaki\n1979 · 100 min\nDrawn Universes:
+  Visions in Animation\nHayao Miyazaki’s first feature\, a caper in a ti
+ ny European duchy.\nTickets: https://tiff.net/events/lupin-iii-the-castle
+ -of-cagliostro
+URL:https://tiff.net/events/lupin-iii-the-castle-of-cagliostro
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T1845-cameron-winter-at-carnegie-hall@tiff-calendar
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261202T184500
 DTEND;TZID=America/Toronto:20261202T195700
 SUMMARY:Cameron Winter at Carnegie Hall at TIFF Lightbox
@@ -705,8 +434,44 @@ DESCRIPTION:Directed by Paul Thomas Anderson\n72 min\nThe Geese frontman
 URL:https://tiff.net/events/cameron-winter-at-carnegie-hall
 END:VEVENT
 BEGIN:VEVENT
-UID:20261202T2100-cameron-winter@tiff-calendar
-DTSTAMP:20261116T184504Z
+UID:20261202T1850-paper-tiger@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T185000
+DTEND;TZID=America/Toronto:20261202T204400
+SUMMARY:Paper Tiger at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
+ ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
+ ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
+URL:https://tiff.net/events/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T1900-josephine@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T190000
+DTEND;TZID=America/Toronto:20261202T205900
+SUMMARY:Josephine at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
+ Jury and Audience Prize winner about a girl who witnesses a violent crime
+ .\nTickets: https://tiff.net/events/josephine
+URL:https://tiff.net/events/josephine
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T1915-minotaur@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T191500
+DTEND;TZID=America/Toronto:20261202T213000
+SUMMARY:Minotaur at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nAndrey Zvyag
+ intsev’s Cannes Grand Prix winner about a Russian executive in 2022.\nT
+ ickets: https://tiff.net/events/minotaur
+URL:https://tiff.net/events/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T2100-cameron-winter-at-carnegie-hall@tiff-calendar
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261202T210000
 DTEND;TZID=America/Toronto:20261202T221200
 SUMMARY:Cameron Winter at Carnegie Hall at TIFF Lightbox
@@ -717,8 +482,116 @@ DESCRIPTION:Directed by Paul Thomas Anderson\n72 min\nThe Geese frontman
 URL:https://tiff.net/events/cameron-winter-at-carnegie-hall
 END:VEVENT
 BEGIN:VEVENT
-UID:20261203T1900-cameron-winter@tiff-calendar
-DTSTAMP:20261116T184504Z
+UID:20261202T2115-club-kid@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T211500
+DTEND;TZID=America/Toronto:20261202T231700
+SUMMARY:Club Kid at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nJordan Firstman
+ ’s debut: a New York club promoter suddenly raising a 10-year-old son h
+ e didn’t know he had.\nTickets: https://tiff.net/events/club-kid
+URL:https://tiff.net/events/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T2130-paper-tiger@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T213000
+DTEND;TZID=America/Toronto:20261202T232400
+SUMMARY:Paper Tiger at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
+ ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
+ ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
+URL:https://tiff.net/events/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:20261202T2145-josephine@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261202T214500
+DTEND;TZID=America/Toronto:20261202T234400
+SUMMARY:Josephine at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
+ Jury and Audience Prize winner about a girl who witnesses a violent crime
+ .\nTickets: https://tiff.net/events/josephine
+URL:https://tiff.net/events/josephine
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203T1545-paper-tiger@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261203T154500
+DTEND;TZID=America/Toronto:20261203T173900
+SUMMARY:Paper Tiger at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
+ ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
+ ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
+URL:https://tiff.net/events/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203T1600-josephine@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261203T160000
+DTEND;TZID=America/Toronto:20261203T175900
+SUMMARY:Josephine at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
+ Jury and Audience Prize winner about a girl who witnesses a violent crime
+ .\nTickets: https://tiff.net/events/josephine
+URL:https://tiff.net/events/josephine
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203T1615-minotaur@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261203T161500
+DTEND;TZID=America/Toronto:20261203T183000
+SUMMARY:Minotaur at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nAndrey Zvyag
+ intsev’s Cannes Grand Prix winner about a Russian executive in 2022.\nT
+ ickets: https://tiff.net/events/minotaur
+URL:https://tiff.net/events/minotaur
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203T1815-open-screen@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261203T181500
+DTEND;TZID=America/Toronto:20261203T201500
+SUMMARY:Open Screen at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:TIFF Next Wave\nOpen screening of short films by young filmma
+ kers\; submit through TIFF Next Wave.\nTickets: https://tiff.net/events/o
+ pen-screen
+URL:https://tiff.net/events/open-screen
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203T1830-a-generation@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261203T183000
+DTEND;TZID=America/Toronto:20261203T195700
+SUMMARY:A Generation at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrzej Wajda\n1955 · 87 min\nAndrzej Wajda: Aga
+ inst Oblivion\nWajda’s first feature\, about young resistance fighters 
+ in occupied Warsaw.\nTickets: https://tiff.net/events/a-generation
+URL:https://tiff.net/events/a-generation
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203T1845-paper-tiger@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261203T184500
+DTEND;TZID=America/Toronto:20261203T203900
+SUMMARY:Paper Tiger at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by James Gray\n2026 · 114 min\nTwo brothers get cau
+ ght up with the Russian mob\, with Adam Driver\, Miles Teller\, and Scarl
+ ett Johansson.\nTickets: https://tiff.net/events/paper-tiger
+URL:https://tiff.net/events/paper-tiger
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203T1900-cameron-winter-at-carnegie-hall@tiff-calendar
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261203T190000
 DTEND;TZID=America/Toronto:20261203T201200
 SUMMARY:Cameron Winter at Carnegie Hall at TIFF Lightbox
@@ -729,8 +602,42 @@ DESCRIPTION:Directed by Paul Thomas Anderson\n72 min\nThe Geese frontman
 URL:https://tiff.net/events/cameron-winter-at-carnegie-hall
 END:VEVENT
 BEGIN:VEVENT
-UID:20261203T2115-cameron-winter@tiff-calendar
-DTSTAMP:20261116T184504Z
+UID:20261203T1930-la-bola-negra@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261203T193000
+DTEND;TZID=America/Toronto:20261203T213000
+SUMMARY:La Bola Negra at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Javier Ambrossi & Javier Calvo\n2026\nTickets: ht
+ tps://tiff.net/events/la-bola-negra
+URL:https://tiff.net/events/la-bola-negra
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203T2030-josephine@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261203T203000
+DTEND;TZID=America/Toronto:20261203T222900
+SUMMARY:Josephine at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
+ Jury and Audience Prize winner about a girl who witnesses a violent crime
+ .\nTickets: https://tiff.net/events/josephine
+URL:https://tiff.net/events/josephine
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203T2045-bitter-christmas@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261203T204500
+DTEND;TZID=America/Toronto:20261203T224500
+SUMMARY:Bitter Christmas at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Pedro Almodóvar\n2026\nPedro Almodóvar’s new 
+ feature.\nTickets: https://tiff.net/events/bitter-christmas
+URL:https://tiff.net/events/bitter-christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:20261203T2115-cameron-winter-at-carnegie-hall@tiff-calendar
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261203T211500
 DTEND;TZID=America/Toronto:20261203T222700
 SUMMARY:Cameron Winter at Carnegie Hall at TIFF Lightbox
@@ -741,8 +648,73 @@ DESCRIPTION:Directed by Paul Thomas Anderson\n72 min\nThe Geese frontman
 URL:https://tiff.net/events/cameron-winter-at-carnegie-hall
 END:VEVENT
 BEGIN:VEVENT
+UID:20261203T2130-club-kid@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261203T213000
+DTEND;TZID=America/Toronto:20261203T233200
+SUMMARY:Club Kid at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nJordan Firstman
+ ’s debut: a New York club promoter suddenly raising a 10-year-old son h
+ e didn’t know he had.\nTickets: https://tiff.net/events/club-kid
+URL:https://tiff.net/events/club-kid
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204T1430-the-odyssey@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261204T143000
+DTEND;TZID=America/Toronto:20261204T163000
+SUMMARY:The Odyssey at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Christopher Nolan\n2026\nChristopher Nolan’s ad
+ aptation of Homer.\nTickets: https://tiff.net/events/the-odyssey
+URL:https://tiff.net/events/the-odyssey
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204T1830-baghdad-toronto-film-exchange-2026-short-films@tiff-cal
+ endar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261204T183000
+DTEND;TZID=America/Toronto:20261204T203000
+SUMMARY:Baghdad/Toronto Film Exchange: Short Films at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:2026\nSpecial Programming\nShort films from an exchange betwe
+ en filmmakers in Baghdad and Toronto.\nTickets: https://tiff.net/events/b
+ aghdad-toronto-film-exchange-2026-short-films
+URL:https://tiff.net/events/baghdad-toronto-film-exchange-2026-short-film
+ s
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204T1830-the-triplets-of-belleville-with-recorded-intro-by-masaa
+ ki-yuasa@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261204T183000
+DTEND;TZID=America/Toronto:20261204T195000
+SUMMARY:The Triplets of Belleville at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Sylvain Chomet\n2003 · 80 min\nDrawn Universes: 
+ Visions in Animation\nSylvain Chomet’s near-wordless animated caper\, w
+ ith a recorded intro by Masaaki Yuasa.\nTickets: https://tiff.net/events/
+ the-triplets-of-belleville-with-recorded-intro-by-masaaki-yuasa
+URL:https://tiff.net/events/the-triplets-of-belleville-with-recorded-intr
+ o-by-masaaki-yuasa
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204T1900-nuisance-bear@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261204T190000
+DTEND;TZID=America/Toronto:20261204T202900
+SUMMARY:Nuisance Bear at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Jack Weisman & Gabriela Osio Vanden\n2026 · 89 m
+ in\nDocumentary following a polar bear through tourists\, wildlife office
+ rs\, and hunters around Churchill\, Manitoba.\nTickets: https://tiff.net/
+ events/nuisance-bear
+URL:https://tiff.net/events/nuisance-bear
+END:VEVENT
+BEGIN:VEVENT
 UID:20261204T1930-ray-gunn@tiff-calendar
-DTSTAMP:20261116T184504Z
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261204T193000
 DTEND;TZID=America/Toronto:20261204T212900
 SUMMARY:Ray Gunn at TIFF Lightbox
@@ -753,8 +725,32 @@ DESCRIPTION:Directed by Brad Bird\n2026 · 119 min\nBrad Bird’s animate
 URL:https://tiff.net/events/ray-gunn
 END:VEVENT
 BEGIN:VEVENT
-UID:20261205T1330-cameron-winter@tiff-calendar
-DTSTAMP:20261116T184504Z
+UID:20261204T2230-ray-gunn@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261204T223000
+DTEND;TZID=America/Toronto:20261205T002900
+SUMMARY:Ray Gunn at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Brad Bird\n2026 · 119 min\nBrad Bird’s animate
+ d noir about a private eye taking an odd case in a retro-futuristic city.
+ \nTickets: https://tiff.net/events/ray-gunn
+URL:https://tiff.net/events/ray-gunn
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205T1215-ray-gunn@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261205T121500
+DTEND;TZID=America/Toronto:20261205T141400
+SUMMARY:Ray Gunn at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Brad Bird\n2026 · 119 min\nBrad Bird’s animate
+ d noir about a private eye taking an odd case in a retro-futuristic city.
+ \nTickets: https://tiff.net/events/ray-gunn
+URL:https://tiff.net/events/ray-gunn
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205T1330-cameron-winter-at-carnegie-hall@tiff-calendar
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261205T133000
 DTEND;TZID=America/Toronto:20261205T144200
 SUMMARY:Cameron Winter at Carnegie Hall at TIFF Lightbox
@@ -766,7 +762,7 @@ URL:https://tiff.net/events/cameron-winter-at-carnegie-hall
 END:VEVENT
 BEGIN:VEVENT
 UID:20261205T1530-ray-gunn@tiff-calendar
-DTSTAMP:20261116T184504Z
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261205T153000
 DTEND;TZID=America/Toronto:20261205T172900
 SUMMARY:Ray Gunn at TIFF Lightbox
@@ -777,8 +773,34 @@ DESCRIPTION:Directed by Brad Bird\n2026 · 119 min\nBrad Bird’s animate
 URL:https://tiff.net/events/ray-gunn
 END:VEVENT
 BEGIN:VEVENT
-UID:20261205T1900-cameron-winter@tiff-calendar
-DTSTAMP:20261116T184504Z
+UID:20261205T1600-the-girl-who-leapt-through-time@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261205T160000
+DTEND;TZID=America/Toronto:20261205T173800
+SUMMARY:The Girl Who Leapt Through Time at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Mamoru Hosoda\n2006 · 98 min\nDrawn Universes: V
+ isions in Animation\nMamoru Hosoda’s time-travel story of a Tokyo high-
+ school student.\nTickets: https://tiff.net/events/the-girl-who-leapt-thro
+ ugh-time
+URL:https://tiff.net/events/the-girl-who-leapt-through-time
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205T1830-the-promised-land-with-piers-handling@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261205T183000
+DTEND;TZID=America/Toronto:20261205T212900
+SUMMARY:The Promised Land at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrzej Wajda\n1975 · 179 min\nAndrzej Wajda: Ag
+ ainst Oblivion\nWajda’s epic of three partners building a factory in in
+ dustrial Łódź\, introduced by Piers Handling.\nTickets: https://tiff.n
+ et/events/the-promised-land-with-piers-handling
+URL:https://tiff.net/events/the-promised-land-with-piers-handling
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205T1900-cameron-winter-at-carnegie-hall@tiff-calendar
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261205T190000
 DTEND;TZID=America/Toronto:20261205T201200
 SUMMARY:Cameron Winter at Carnegie Hall at TIFF Lightbox
@@ -789,8 +811,19 @@ DESCRIPTION:Directed by Paul Thomas Anderson\n72 min\nThe Geese frontman
 URL:https://tiff.net/events/cameron-winter-at-carnegie-hall
 END:VEVENT
 BEGIN:VEVENT
-UID:20261205T2115-cameron-winter@tiff-calendar
-DTSTAMP:20261116T184504Z
+UID:20261205T1915-the-odyssey@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261205T191500
+DTEND;TZID=America/Toronto:20261205T211500
+SUMMARY:The Odyssey at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Christopher Nolan\n2026\nChristopher Nolan’s ad
+ aptation of Homer.\nTickets: https://tiff.net/events/the-odyssey
+URL:https://tiff.net/events/the-odyssey
+END:VEVENT
+BEGIN:VEVENT
+UID:20261205T2115-cameron-winter-at-carnegie-hall@tiff-calendar
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261205T211500
 DTEND;TZID=America/Toronto:20261205T222700
 SUMMARY:Cameron Winter at Carnegie Hall at TIFF Lightbox
@@ -801,8 +834,57 @@ DESCRIPTION:Directed by Paul Thomas Anderson\n72 min\nThe Geese frontman
 URL:https://tiff.net/events/cameron-winter-at-carnegie-hall
 END:VEVENT
 BEGIN:VEVENT
+UID:20261206T1430-the-odyssey@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261206T143000
+DTEND;TZID=America/Toronto:20261206T163000
+SUMMARY:The Odyssey at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Christopher Nolan\n2026\nChristopher Nolan’s ad
+ aptation of Homer.\nTickets: https://tiff.net/events/the-odyssey
+URL:https://tiff.net/events/the-odyssey
+END:VEVENT
+BEGIN:VEVENT
+UID:20261206T1600-ghost-cat-anzu@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261206T160000
+DTEND;TZID=America/Toronto:20261206T173700
+SUMMARY:Ghost Cat Anzu at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Nobuhiro Yamashita & Yôko Kuno\n2024 · 97 min\n
+ Drawn Universes: Visions in Animation\nRotoscoped Japanese animation abou
+ t a girl and a giant\, lazy cat spirit.\nTickets: https://tiff.net/events
+ /ghost-cat-anzu
+URL:https://tiff.net/events/ghost-cat-anzu
+END:VEVENT
+BEGIN:VEVENT
+UID:20261206T1815-nuisance-bear@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261206T181500
+DTEND;TZID=America/Toronto:20261206T194400
+SUMMARY:Nuisance Bear at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Jack Weisman & Gabriela Osio Vanden\n2026 · 89 m
+ in\nDocumentary following a polar bear through tourists\, wildlife office
+ rs\, and hunters around Churchill\, Manitoba.\nTickets: https://tiff.net/
+ events/nuisance-bear
+URL:https://tiff.net/events/nuisance-bear
+END:VEVENT
+BEGIN:VEVENT
+UID:20261206T1830-man-of-marble@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261206T183000
+DTEND;TZID=America/Toronto:20261206T211500
+SUMMARY:Man of Marble at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrzej Wajda\n1977 · 165 min\nAndrzej Wajda: Ag
+ ainst Oblivion\nA young filmmaker investigates a fallen 1950s labour hero
+ .\nTickets: https://tiff.net/events/man-of-marble
+URL:https://tiff.net/events/man-of-marble
+END:VEVENT
+BEGIN:VEVENT
 UID:20261206T1930-ray-gunn@tiff-calendar
-DTSTAMP:20261116T184504Z
+DTSTAMP:20261129T052719Z
 DTSTART;TZID=America/Toronto:20261206T193000
 DTEND;TZID=America/Toronto:20261206T212900
 SUMMARY:Ray Gunn at TIFF Lightbox
@@ -811,5 +893,433 @@ DESCRIPTION:Directed by Brad Bird\n2026 · 119 min\nBrad Bird’s animate
  d noir about a private eye taking an odd case in a retro-futuristic city.
  \nTickets: https://tiff.net/events/ray-gunn
 URL:https://tiff.net/events/ray-gunn
+END:VEVENT
+BEGIN:VEVENT
+UID:20261206T2230-ray-gunn@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261206T223000
+DTEND;TZID=America/Toronto:20261207T002900
+SUMMARY:Ray Gunn at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Brad Bird\n2026 · 119 min\nBrad Bird’s animate
+ d noir about a private eye taking an odd case in a retro-futuristic city.
+ \nTickets: https://tiff.net/events/ray-gunn
+URL:https://tiff.net/events/ray-gunn
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208T1830-elsewhere-at-night-with-marianne-metivier@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261208T183000
+DTEND;TZID=America/Toronto:20261208T203000
+SUMMARY:Elsewhere at Night at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Marianne Métivier\n2025\nSee the North\nMarianne
+  Métivier’s feature\, with the director in person.\nTickets: https://t
+ iff.net/events/elsewhere-at-night-with-marianne-metivier
+URL:https://tiff.net/events/elsewhere-at-night-with-marianne-metivier
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208T1900-ray-gunn@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261208T190000
+DTEND;TZID=America/Toronto:20261208T205900
+SUMMARY:Ray Gunn at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Brad Bird\n2026 · 119 min\nBrad Bird’s animate
+ d noir about a private eye taking an odd case in a retro-futuristic city.
+ \nTickets: https://tiff.net/events/ray-gunn
+URL:https://tiff.net/events/ray-gunn
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208T2200-ray-gunn@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261208T220000
+DTEND;TZID=America/Toronto:20261208T235900
+SUMMARY:Ray Gunn at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Brad Bird\n2026 · 119 min\nBrad Bird’s animate
+ d noir about a private eye taking an odd case in a retro-futuristic city.
+ \nTickets: https://tiff.net/events/ray-gunn
+URL:https://tiff.net/events/ray-gunn
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209T1545-nuisance-bear@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261209T154500
+DTEND;TZID=America/Toronto:20261209T171400
+SUMMARY:Nuisance Bear at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Jack Weisman & Gabriela Osio Vanden\n2026 · 89 m
+ in\nDocumentary following a polar bear through tourists\, wildlife office
+ rs\, and hunters around Churchill\, Manitoba.\nTickets: https://tiff.net/
+ events/nuisance-bear
+URL:https://tiff.net/events/nuisance-bear
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209T1830-crossings-kaleh-ziyarat-with-rouzbeh-akhbari@tiff-calen
+ dar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261209T183000
+DTEND;TZID=America/Toronto:20261209T203000
+SUMMARY:Crossings: Kaleh Ziyarat at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Rouzbeh Akhbari\nWavelengths\nWavelengths program
+ me with artist Rouzbeh Akhbari in person.\nTickets: https://tiff.net/even
+ ts/crossings-kaleh-ziyarat-with-rouzbeh-akhbari
+URL:https://tiff.net/events/crossings-kaleh-ziyarat-with-rouzbeh-akhbari
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210T1830-the-nightmare-before-christmas@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261210T183000
+DTEND;TZID=America/Toronto:20261210T194600
+SUMMARY:The Nightmare Before Christmas at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Henry Selick\n1993 · 76 min\nDrawn Universes: Vi
+ sions in Animation\nHenry Selick’s stop-motion musical about Halloween 
+ Town’s king hijacking Christmas.\nTickets: https://tiff.net/events/the-
+ nightmare-before-christmas
+URL:https://tiff.net/events/the-nightmare-before-christmas
+END:VEVENT
+BEGIN:VEVENT
+UID:20261210T1930-the-odyssey@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261210T193000
+DTEND;TZID=America/Toronto:20261210T213000
+SUMMARY:The Odyssey at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Christopher Nolan\n2026\nChristopher Nolan’s ad
+ aptation of Homer.\nTickets: https://tiff.net/events/the-odyssey
+URL:https://tiff.net/events/the-odyssey
+END:VEVENT
+BEGIN:VEVENT
+UID:20261211T1830-man-of-iron@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261211T183000
+DTEND;TZID=America/Toronto:20261211T210300
+SUMMARY:Man of Iron at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrzej Wajda\n1981 · 153 min\nAndrzej Wajda: Ag
+ ainst Oblivion\nWajda’s Palme d’Or winner set during the Gdańsk ship
+ yard strikes.\nTickets: https://tiff.net/events/man-of-iron
+URL:https://tiff.net/events/man-of-iron
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212T1300-sing-along-the-sound-of-music@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261212T130000
+DTEND;TZID=America/Toronto:20261212T155400
+SUMMARY:Sing Along: The Sound of Music at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Robert Wise\n1965 · 174 min\nSpecial Programming
+ \nLyrics on screen.\nTickets: https://tiff.net/events/sing-along-the-soun
+ d-of-music
+URL:https://tiff.net/events/sing-along-the-sound-of-music
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212T1645-the-king-and-the-mockingbird-with-recorded-intro-by-mas
+ aaki-yuasa@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261212T164500
+DTEND;TZID=America/Toronto:20261212T181200
+SUMMARY:The King and the Mockingbird at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Paul Grimault\n1980 · 87 min\nDrawn Universes: V
+ isions in Animation\nPaul Grimault’s hand-drawn French classic\, with a
+  recorded introduction by Masaaki Yuasa.\nTickets: https://tiff.net/event
+ s/the-king-and-the-mockingbird-with-recorded-intro-by-masaaki-yuasa
+URL:https://tiff.net/events/the-king-and-the-mockingbird-with-recorded-in
+ tro-by-masaaki-yuasa
+END:VEVENT
+BEGIN:VEVENT
+UID:20261212T1845-rough-treatment-aka-without-anesthesia-with-recorded-in
+ tro-by-agnieszka-holland@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261212T184500
+DTEND;TZID=America/Toronto:20261212T205600
+SUMMARY:Rough Treatment (Without Anesthesia) at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrzej Wajda\n1978 · 131 min\nAndrzej Wajda: Ag
+ ainst Oblivion\nA celebrated journalist’s life comes apart\; recorded i
+ ntro by Agnieszka Holland.\nTickets: https://tiff.net/events/rough-treatm
+ ent-aka-without-anesthesia-with-recorded-intro-by-agnieszka-holland
+URL:https://tiff.net/events/rough-treatment-aka-without-anesthesia-with-r
+ ecorded-intro-by-agnieszka-holland
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213T1400-the-thief-and-the-cobbler-a-moment-in-time@tiff-calenda
+ r
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261213T140000
+DTEND;TZID=America/Toronto:20261213T160000
+SUMMARY:The Thief and the Cobbler: A Moment in Time at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Richard Williams\nDrawn Universes: Visions in Ani
+ mation\nRichard Williams’s own version of his decades-long\, never-fini
+ shed animated epic.\nTickets: https://tiff.net/events/the-thief-and-the-c
+ obbler-a-moment-in-time
+URL:https://tiff.net/events/the-thief-and-the-cobbler-a-moment-in-time
+END:VEVENT
+BEGIN:VEVENT
+UID:20261213T1630-long-way-north@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261213T163000
+DTEND;TZID=America/Toronto:20261213T175100
+SUMMARY:Long Way North at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Rémi Chayé\n2015 · 81 min\nDrawn Universes: Vi
+ sions in Animation\nRémi Chayé’s animated story of a Russian aristocr
+ at’s daughter sailing to the Arctic.\nTickets: https://tiff.net/events/
+ long-way-north
+URL:https://tiff.net/events/long-way-north
+END:VEVENT
+BEGIN:VEVENT
+UID:20261215T1830-afterimage@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261215T183000
+DTEND;TZID=America/Toronto:20261215T200800
+SUMMARY:Afterimage at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Andrzej Wajda\n2016 · 98 min\nAndrzej Wajda: Aga
+ inst Oblivion\nWajda’s last film\, about painter Władysław Strzemińs
+ ki under Stalinism.\nTickets: https://tiff.net/events/afterimage
+URL:https://tiff.net/events/afterimage
+END:VEVENT
+BEGIN:VEVENT
+UID:20261216T1830-dead-poets-society@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261216T183000
+DTEND;TZID=America/Toronto:20261216T203800
+SUMMARY:Dead Poets Society at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Peter Weir\n1989 · 128 min\nTIFF Next Wave\nRobi
+ n Williams as an unorthodox prep-school English teacher.\nTickets: https:
+ //tiff.net/events/dead-poets-society
+URL:https://tiff.net/events/dead-poets-society
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217T1800-sing-along-the-sound-of-music@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261217T180000
+DTEND;TZID=America/Toronto:20261217T205400
+SUMMARY:Sing Along: The Sound of Music at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Robert Wise\n1965 · 174 min\nSpecial Programming
+ \nLyrics on screen.\nTickets: https://tiff.net/events/sing-along-the-soun
+ d-of-music
+URL:https://tiff.net/events/sing-along-the-sound-of-music
+END:VEVENT
+BEGIN:VEVENT
+UID:20261217T1830-gavagai@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261217T183000
+DTEND;TZID=America/Toronto:20261217T203000
+SUMMARY:Gavagai at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Ulrich Köhler\nMDFF Selects\nUlrich Köhler’s 
+ new feature\, from the MDFF Selects series.\nTickets: https://tiff.net/ev
+ ents/gavagai
+URL:https://tiff.net/events/gavagai
+END:VEVENT
+BEGIN:VEVENT
+UID:20261218T1830-ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa
+ @tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261218T183000
+DTEND;TZID=America/Toronto:20261218T195200
+SUMMARY:Ghost in the Shell at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Mamoru Oshii\n1995 · 82 min\nDrawn Universes: Vi
+ sions in Animation\nMamoru Oshii’s cyberpunk anime\, with a recorded in
+ tro by Masaaki Yuasa.\nTickets: https://tiff.net/events/ghost-in-the-shel
+ l-with-recorded-intro-by-masaaki-yuasa
+URL:https://tiff.net/events/ghost-in-the-shell-with-recorded-intro-by-mas
+ aaki-yuasa
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219T1300-sing-along-the-greatest-showman@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261219T130000
+DTEND;TZID=America/Toronto:20261219T144500
+SUMMARY:Sing Along: The Greatest Showman at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Michael Gracey\n2017 · 105 min\nSpecial Programm
+ ing\nLyrics on screen.\nTickets: https://tiff.net/events/sing-along-the-g
+ reatest-showman
+URL:https://tiff.net/events/sing-along-the-greatest-showman
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219T1530-toy-story-3@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261219T153000
+DTEND;TZID=America/Toronto:20261219T171300
+SUMMARY:Toy Story 3 at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Lee Unkrich\n2010 · 103 min\nDrawn Universes: Vi
+ sions in Animation\nWoody\, Buzz\, and the toys face life after Andy.\nTi
+ ckets: https://tiff.net/events/toy-story-3
+URL:https://tiff.net/events/toy-story-3
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219T1830-inside@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261219T183000
+DTEND;TZID=America/Toronto:20261219T195200
+SUMMARY:Inside at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Alexandre Bustillo & Julien Maury\n2007 · 82 min
+ \nMidnight Madness Presents\nFrench home-invasion horror set on Christmas
+  Eve.\nTickets: https://tiff.net/events/inside
+URL:https://tiff.net/events/inside
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220T1400-relaxed-screening-the-nightmare-before-christmas@tiff-c
+ alendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261220T140000
+DTEND;TZID=America/Toronto:20261220T151600
+SUMMARY:Relaxed Screening: The Nightmare Before Christmas at TIFF Lightbo
+ x
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Henry Selick\n1993 · 76 min\nDrawn Universes: Vi
+ sions in Animation\nLights up\, sound down\, and freedom to move around.\
+ nTickets: https://tiff.net/events/relaxed-screening-the-nightmare-before-
+ christmas
+URL:https://tiff.net/events/relaxed-screening-the-nightmare-before-christ
+ mas
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220T1600-anne-of-green-gables-road-to-green-gables@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261220T160000
+DTEND;TZID=America/Toronto:20261220T174000
+SUMMARY:Anne of Green Gables: Road to Green Gables at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Isao Takahata\n2010 · 100 min\nDrawn Universes: 
+ Visions in Animation\nFeature edit of Isao Takahata’s 1979 anime series
+ .\nTickets: https://tiff.net/events/anne-of-green-gables-road-to-green-ga
+ bles
+URL:https://tiff.net/events/anne-of-green-gables-road-to-green-gables
+END:VEVENT
+BEGIN:VEVENT
+UID:20261222T1830-short-films-curated-by-masaaki-yuasa-with-recorded-intr
+ o@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261222T183000
+DTEND;TZID=America/Toronto:20261222T203000
+SUMMARY:Short Films Curated by Masaaki Yuasa at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Drawn Universes: Visions in Animation\nAnimated shorts chosen
+  by Masaaki Yuasa\, with a recorded intro.\nTickets: https://tiff.net/eve
+ nts/short-films-curated-by-masaaki-yuasa-with-recorded-intro
+URL:https://tiff.net/events/short-films-curated-by-masaaki-yuasa-with-rec
+ orded-intro
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223T1830-2001-a-space-odyssey@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261223T183000
+DTEND;TZID=America/Toronto:20261223T205900
+SUMMARY:2001: A Space Odyssey at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Stanley Kubrick\n1968 · 149 min\nTIFF Cinematheq
+ ue Special Screenings\nKubrick’s space epic on a 70mm print.\nTickets: 
+ https://tiff.net/events/2001-a-space-odyssey
+URL:https://tiff.net/events/2001-a-space-odyssey
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224T1830-ghost-in-the-shell-with-recorded-intro-by-masaaki-yuasa
+ @tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261224T183000
+DTEND;TZID=America/Toronto:20261224T195200
+SUMMARY:Ghost in the Shell at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Mamoru Oshii\n1995 · 82 min\nDrawn Universes: Vi
+ sions in Animation\nMamoru Oshii’s cyberpunk anime\, with a recorded in
+ tro by Masaaki Yuasa.\nTickets: https://tiff.net/events/ghost-in-the-shel
+ l-with-recorded-intro-by-masaaki-yuasa
+URL:https://tiff.net/events/ghost-in-the-shell-with-recorded-intro-by-mas
+ aaki-yuasa
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225T1830-its-a-wonderful-life@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261225T183000
+DTEND;TZID=America/Toronto:20261225T204100
+SUMMARY:It’s a Wonderful Life at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Frank Capra\n1946 · 131 min\nTIFF Cinematheque S
+ pecial Screenings\nCapra’s Christmas Eve fable on its 80th anniversary.
+ \nTickets: https://tiff.net/events/its-a-wonderful-life
+URL:https://tiff.net/events/its-a-wonderful-life
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225T1840-coward@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261225T184000
+DTEND;TZID=America/Toronto:20261225T204000
+SUMMARY:Coward at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Lukas Dhont\n2026\nLukas Dhont’s new feature\, 
+ about young soldiers.\nTickets: https://tiff.net/events/coward
+URL:https://tiff.net/events/coward
+END:VEVENT
+BEGIN:VEVENT
+UID:20261225T2130-coward@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261225T213000
+DTEND;TZID=America/Toronto:20261225T233000
+SUMMARY:Coward at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Lukas Dhont\n2026\nLukas Dhont’s new feature\, 
+ about young soldiers.\nTickets: https://tiff.net/events/coward
+URL:https://tiff.net/events/coward
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226T1300-coward@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261226T130000
+DTEND;TZID=America/Toronto:20261226T150000
+SUMMARY:Coward at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Lukas Dhont\n2026\nLukas Dhont’s new feature\, 
+ about young soldiers.\nTickets: https://tiff.net/events/coward
+URL:https://tiff.net/events/coward
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226T1530-its-a-wonderful-life@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261226T153000
+DTEND;TZID=America/Toronto:20261226T174100
+SUMMARY:It’s a Wonderful Life at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Frank Capra\n1946 · 131 min\nTIFF Cinematheque S
+ pecial Screenings\nCapra’s Christmas Eve fable on its 80th anniversary.
+ \nTickets: https://tiff.net/events/its-a-wonderful-life
+URL:https://tiff.net/events/its-a-wonderful-life
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226T1830-2001-a-space-odyssey@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261226T183000
+DTEND;TZID=America/Toronto:20261226T205900
+SUMMARY:2001: A Space Odyssey at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Stanley Kubrick\n1968 · 149 min\nTIFF Cinematheq
+ ue Special Screenings\nKubrick’s space epic on a 70mm print.\nTickets: 
+ https://tiff.net/events/2001-a-space-odyssey
+URL:https://tiff.net/events/2001-a-space-odyssey
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226T1845-coward@tiff-calendar
+DTSTAMP:20261129T052719Z
+DTSTART;TZID=America/Toronto:20261226T184500
+DTEND;TZID=America/Toronto:20261226T204500
+SUMMARY:Coward at TIFF Lightbox
+LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
+DESCRIPTION:Directed by Lukas Dhont\n2026\nLukas Dhont’s new feature\, 
+ about young soldiers.\nTickets: https://tiff.net/events/coward
+URL:https://tiff.net/events/coward
 END:VEVENT
 END:VCALENDAR

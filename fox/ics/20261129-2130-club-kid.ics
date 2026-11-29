@@ -22,14 +22,14 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20261129T2130-club-kid@fox-calendar
-DTSTAMP:20261103T014613Z
+DTSTAMP:20261129T052343Z
 DTSTART;TZID=America/Toronto:20261129T213000
 DTEND;TZID=America/Toronto:20261129T233600
 SUMMARY:Club Kid at the Fox
 LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nJordan Firstman
- ’s debut feature as a hard-partying New York club promoter.\nTickets: h
- ttps://www.foxtheatre.ca/movies/club-kid/
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
+  promoter suddenly becomes the guardian of a ten-year-old son he never kn
+ ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
 URL:https://www.foxtheatre.ca/movies/club-kid/
 END:VEVENT
 END:VCALENDAR

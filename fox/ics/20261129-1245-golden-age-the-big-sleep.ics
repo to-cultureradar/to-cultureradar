@@ -22,14 +22,14 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20261129T1245-golden-age-the-big-sleep@fox-calendar
-DTSTAMP:20261103T014613Z
+DTSTAMP:20261129T052343Z
 DTSTART;TZID=America/Toronto:20261129T124500
 DTEND;TZID=America/Toronto:20261129T144100
 SUMMARY:Golden Age: The Big Sleep at the Fox
 LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Howard Hawks\n1946 · 116 min\nHoward Hawks’s n
- oir with Bogart and Bacall.\nTickets: https://www.foxtheatre.ca/movies/go
- lden-age-the-big-sleep/
+DESCRIPTION:Directed by Howard Hawks\n1946 · 116 min\nHoward Hawks’s C
+ handler adaptation with Bogart and Bacall\, co-scripted by William Faulkn
+ er.\nTickets: https://www.foxtheatre.ca/movies/golden-age-the-big-sleep/
 URL:https://www.foxtheatre.ca/movies/golden-age-the-big-sleep/
 END:VEVENT
 END:VCALENDAR

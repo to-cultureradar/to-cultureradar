@@ -23,7 +23,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:20261204T2130-moulin-rouge-w-live-performance-from-boylesqueto@fox-ca
  lendar
-DTSTAMP:20261129T052343Z
+DTSTAMP:20261130T123545Z
 DTSTART;TZID=America/Toronto:20261204T213000
 DTEND;TZID=America/Toronto:20261204T233800
 SUMMARY:Moulin Rouge! with BoylesqueTO at the Fox

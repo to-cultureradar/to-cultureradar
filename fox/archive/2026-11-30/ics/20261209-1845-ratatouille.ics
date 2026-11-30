@@ -21,15 +21,15 @@ TZNAME:EDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261129T2130-club-kid@fox-calendar
-DTSTAMP:20261129T052343Z
-DTSTART;TZID=America/Toronto:20261129T213000
-DTEND;TZID=America/Toronto:20261129T233600
-SUMMARY:Club Kid at the Fox
+UID:20261209T1845-ratatouille@fox-calendar
+DTSTAMP:20261130T123545Z
+DTSTART;TZID=America/Toronto:20261209T184500
+DTEND;TZID=America/Toronto:20261209T203600
+SUMMARY:Ratatouille at the Fox
 LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
+DESCRIPTION:Directed by Brad Bird\n2007 · 111 min\nPixar’s rat-chef co
+ medy as a themed night with a wine tasting and live accordion before the 
+ film.\nTickets: https://www.foxtheatre.ca/movies/ratatouille/
+URL:https://www.foxtheatre.ca/movies/ratatouille/
 END:VEVENT
 END:VCALENDAR

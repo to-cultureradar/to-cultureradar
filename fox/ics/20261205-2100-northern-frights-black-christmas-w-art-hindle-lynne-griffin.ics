@@ -23,7 +23,7 @@ END:VTIMEZONE
 BEGIN:VEVENT
 UID:20261205T2100-northern-frights-black-christmas-w-art-hindle-lynne-gri
  ffin@fox-calendar
-DTSTAMP:20261129T052343Z
+DTSTAMP:20261130T123545Z
 DTSTART;TZID=America/Toronto:20261205T210000
 DTEND;TZID=America/Toronto:20261205T223800
 SUMMARY:Northern Frights: Black Christmas at the Fox

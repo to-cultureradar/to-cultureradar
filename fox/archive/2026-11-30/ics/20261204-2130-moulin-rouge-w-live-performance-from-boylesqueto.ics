@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fox Theatre Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261204T2130-moulin-rouge-w-live-performance-from-boylesqueto@fox-ca
+ lendar
+DTSTAMP:20261130T123545Z
+DTSTART;TZID=America/Toronto:20261204T213000
+DTEND;TZID=America/Toronto:20261204T233800
+SUMMARY:Moulin Rouge! with BoylesqueTO at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Baz Luhrmann\n2001 · 128 min\nBaz Luhrmann’s m
+ usical paired with a live burlesque set from BoylesqueTO on the Fox stage
+ .\nTickets: https://www.foxtheatre.ca/movies/moulin-rouge-w-live-performa
+ nce-from-boylesqueto/
+URL:https://www.foxtheatre.ca/movies/moulin-rouge-w-live-performance-from
+ -boylesqueto/
+END:VEVENT
+END:VCALENDAR

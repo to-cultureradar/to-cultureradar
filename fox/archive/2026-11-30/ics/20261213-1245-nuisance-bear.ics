@@ -21,15 +21,16 @@ TZNAME:EDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261129T1820-sense-and-sensibility-2026@fox-calendar
-DTSTAMP:20261129T052343Z
-DTSTART;TZID=America/Toronto:20261129T182000
-DTEND;TZID=America/Toronto:20261129T203200
-SUMMARY:Sense and Sensibility at the Fox
+UID:20261213T1245-nuisance-bear@fox-calendar
+DTSTAMP:20261130T123545Z
+DTSTART;TZID=America/Toronto:20261213T124500
+DTEND;TZID=America/Toronto:20261213T141400
+SUMMARY:Nuisance Bear at the Fox
 LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Georgia Oakley\n2026 · 132 min\nDaisy Edgar-Jone
- s and Esmé Creed-Miles as the Dashwood sisters in a new Austen adaptatio
- n.\nTickets: https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/
-URL:https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/
+DESCRIPTION:Directed by Gabriela Osio Vanden & Jack Weisman\n2026 · 89 m
+ in\nSundance-winning documentary following a polar bear through tourists\
+ , wildlife officers\, and hunters around Churchill\, Manitoba.\nTickets: 
+ https://www.foxtheatre.ca/movies/nuisance-bear/
+URL:https://www.foxtheatre.ca/movies/nuisance-bear/
 END:VEVENT
 END:VCALENDAR

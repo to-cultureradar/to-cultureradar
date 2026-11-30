@@ -94,8 +94,8 @@ footer a{color:inherit}
 <div class="wrap">
 <header>
   <p class="home"><a href="/links/">← Culture Index Toronto</a></p>
-  <h1>The Fox <span>Nov 29 – Dec 26</span></h1>
-  <p class="sub">Every screening at the Fox Theatre, 2236 Queen St. E, for the next four weeks. Titles link to the Fox’s page for tickets. Listings as of Nov 29, 2026; check <a href="https://www.foxtheatre.ca/whats-on/now-showing/">foxtheatre.ca</a> for changes.</p>
+  <h1>The Fox <span>Nov 30 – Dec 27</span></h1>
+  <p class="sub">Every screening at the Fox Theatre, 2236 Queen St. E, for the next four weeks. Titles link to the Fox’s page for tickets. Listings as of Nov 30, 2026; check <a href="https://www.foxtheatre.ca/whats-on/now-showing/">foxtheatre.ca</a> for changes.</p>
   <p class="subscribe"><a href="webcal://cultureradar.to/fox/fox.ics">Subscribe to every screening</a> in Apple Calendar; it updates itself each week. Or <a href="fox.ics">download the .ics</a>.</p>
 </header>
 
@@ -124,7 +124,6 @@ footer a{color:inherit}
 
 <script>
 const F={
- "golden-age-the-big-sleep":["Golden Age: The Big Sleep", 1946, 116, "rep", "Howard Hawks’s Chandler adaptation with Bogart and Bacall, co-scripted by William Faulkner.", "Howard Hawks"],
  "club-kid":["Club Kid", 2026, 126, "new", "A New York club promoter suddenly becomes the guardian of a ten-year-old son he never knew about.", "Jordan Firstman"],
  "sense-and-sensibility-2026":["Sense and Sensibility", 2026, 132, "new", "Daisy Edgar-Jones and Esmé Creed-Miles as the Dashwood sisters in a new Austen adaptation.", "Georgia Oakley"],
  "the-piano":["Restoration: The Piano", 1993, 120, "rep", "Jane Campion’s Palme d’Or winner in a new restoration approved by Campion and cinematographer Stuart Dryburgh.", "Jane Campion"],
@@ -155,7 +154,6 @@ const F={
  "tokyo-godfathers":["Drawn In: Tokyo Godfathers", 2003, 92, "rep", "Satoshi Kon’s animated Christmas Eve odyssey across snowy Tokyo. Subtitled.", "Satoshi Kon"]
 };
 const S={
-"2026-11-29":["12:45 golden-age-the-big-sleep", "15:30 club-kid", "18:20 sense-and-sensibility-2026", "21:30 club-kid"],
 "2026-11-30":["14:30 you-can-see-everything", "18:20 the-piano", "21:15 club-kid"],
 "2026-12-01":["15:20 sense-and-sensibility-2026", "18:30 club-kid", "21:30 your-mother-your-mother-your-mother"],
 "2026-12-02":["15:00 sense-and-sensibility-2026", "18:00 club-kid", "21:00 you-can-see-everything"],
@@ -167,12 +165,12 @@ const S={
 "2026-12-08":["15:30 club-kid", "18:20 the-fox", "20:40 you-can-see-everything"],
 "2026-12-09":["15:30 club-kid", "18:45 ratatouille", "21:40 the-devils"],
 "2026-12-10":["16:00 club-kid", "19:00 blast-of-silence", "21:10 club-kid"],
-"2026-12-11":["15:00 josephine", "21:45 the-house-of-the-devil"],
-"2026-12-12":["13:00 its-a-wonderful-life-fundraiser-screening", "16:00 the-nightmare-before-christmas", "22:00 hard-ticket-to-hawaii"],
-"2026-12-13":["12:45 nuisance-bear", "15:10 sing-along-white-christmas", "18:00 josephine"],
+"2026-12-11":["15:00 josephine", "18:00 you-can-see-everything", "21:45 the-house-of-the-devil"],
+"2026-12-12":["13:00 its-a-wonderful-life-fundraiser-screening", "16:00 the-nightmare-before-christmas", "18:15 you-can-see-everything", "22:00 hard-ticket-to-hawaii"],
+"2026-12-13":["12:45 nuisance-bear", "15:10 sing-along-white-christmas", "18:00 josephine", "20:50 you-can-see-everything"],
 "2026-12-15":["16:00 nuisance-bear", "18:30 rocky-50th-anniversary", "21:20 the-house-of-the-devil"],
 "2026-12-16":["15:30 josephine", "18:45 analogue-market-rushmore"],
-"2026-12-17":["18:10 josephine", "21:00 rex-a-dinosaurs-story"],
+"2026-12-17":["14:20 you-can-see-everything", "18:10 josephine", "21:00 rex-a-dinosaurs-story"],
 "2026-12-18":["18:40 wild-horse-nine"],
 "2026-12-19":["12:30 the-muppet-christmas-carol", "15:20 wild-horse-nine", "18:20 minotaur", "21:30 die-hard"],
 "2026-12-20":["15:00 klassic-kidz-home-alone", "17:40 wild-horse-nine", "20:40 tokyo-godfathers"],
@@ -180,7 +178,7 @@ const S={
 "2026-12-22":["12:45 the-muppet-christmas-carol", "15:15 wild-horse-nine", "18:10 minotaur"],
 "2026-12-23":["12:00 klassic-kidz-home-alone", "15:00 minotaur", "18:10 wild-horse-nine", "21:00 die-hard"]
 };
-const WEEK0="2026-11-23";
+const WEEK0="2026-11-30";
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const dOf=k=>{const[y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d)};
 const kOf=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;

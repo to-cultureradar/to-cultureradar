@@ -21,15 +21,15 @@ TZNAME:EDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261129T1530-club-kid@fox-calendar
-DTSTAMP:20261129T052343Z
-DTSTART;TZID=America/Toronto:20261129T153000
-DTEND;TZID=America/Toronto:20261129T173600
-SUMMARY:Club Kid at the Fox
+UID:20261223T1200-klassic-kidz-home-alone@fox-calendar
+DTSTAMP:20261130T123545Z
+DTSTART;TZID=America/Toronto:20261223T120000
+DTEND;TZID=America/Toronto:20261223T134300
+SUMMARY:Klassic Kidz: Home Alone at the Fox
 LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
+DESCRIPTION:Directed by Chris Columbus\n1990 · 103 min\nFamily holiday s
+ creening of the 1990 comedy.\nTickets: https://www.foxtheatre.ca/movies/k
+ lassic-kidz-home-alone/
+URL:https://www.foxtheatre.ca/movies/klassic-kidz-home-alone/
 END:VEVENT
 END:VCALENDAR

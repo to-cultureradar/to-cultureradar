@@ -15,7 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 FONTS = os.path.join(ROOT, "assets", "fonts")
 MON = {m: i for i, m in enumerate(["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], 1)}
 CAT = {"film": "Film", "art": "Art", "music": "Music", "theatre": "Theatre", "talks": "Talks", "outdoors": "Outdoors", "festivals": "Festivals"}
-CORE = ["film", "art", "music", "theatre"]  # the four chips on the cover and preview card
+CORE = ["film", "art", "music", "theatre", "talks", "outdoors"]  # the lane chips on the cover and preview card
 
 def load():
     page = open(os.path.join(ROOT, "index.html"), encoding="utf8").read()
@@ -84,7 +84,7 @@ def cover(month, n):
 <div class='mast mis' style='font-size:300px;color:{PAPER};-webkit-text-stroke:6px {BLACK};--c:{BLACK}'>Radar</div>
 <div class=mast style='font-size:130px;margin-top:22px'><span style='display:inline-block;background:{INK["film"]};border:6px solid {BLACK};padding:14px 22px 2px;transform:rotate(-2deg);box-shadow:9px 9px 0 {BLACK}'>T.O.</span></div>
 <div class=rule style='margin-top:36px'></div>
-<div style='font-size:46px;line-height:1.2;margin-top:22px;max-width:19ch;font-weight:600'>What’s on in {html.escape(mname)}: film, art, music, and theatre.</div>
+<div style='font-size:46px;line-height:1.2;margin-top:22px;max-width:19ch;font-weight:600'>What’s on in {html.escape(mname)}: film, art, music, theatre, talks, and outdoors.</div>
 <div class=foot style='display:flex;gap:14px;flex-wrap:wrap'>{chips}</div>
 <div class='mono' style='margin-top:22px;display:flex;justify-content:space-between'><span>{HANDLE}</span><span>Swipe →</span></div></div>
 <div class='burst mast' style='width:330px;height:330px;right:60px;top:830px;transform:rotate(12deg);--c2:{INK["music"]};font-size:76px;line-height:.85'>{n}<br>picks</div>""",
@@ -129,7 +129,7 @@ def story(rows, start):
     wk = sorted([r for r in rows if in_week(r[1])], key=lambda r: key(r[1], start.year))[:8]
     items = "".join(
         f"<div style='padding:22px 0;border-bottom:3px solid {BLACK};display:grid;grid-template-columns:210px 1fr;gap:24px;align-items:start'>"
-        f"<div class=mast style='background:{INK[r[0]]};border:3px solid {BLACK};padding:10px 12px 4px;font-size:{40 if '–' in r[1] else 56}px;white-space:nowrap;text-align:center'>{html.escape(r[1])}</div>"
+        f"<div class=mast style='background:{INK[r[0]]};border:3px solid {BLACK};padding:10px 12px 4px;font-size:{34 if len(r[1]) > 8 else 40 if '–' in r[1] else 56}px;white-space:nowrap;text-align:center'>{html.escape(r[1])}</div>"
         f"<div><div class=title style='font-size:44px'>{html.escape(r[2])}</div>"
         f"<div class=mono style='font-size:20px;margin-top:10px'>{html.escape(r[3].split(' · ')[0])}{' · <b>Sold out</b>' if 'sold' in r[6] else ''}</div></div></div>"
         for r in wk)

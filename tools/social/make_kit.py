@@ -1,6 +1,6 @@
 """Render the Instagram kit for the current Culture Radar T.O. edition.
 
-    python3 tools/social/make_kit.py OUTDIR [--week-start YYYY-MM-DD] [--og assets/social/og.png]
+    python3 tools/social/make_kit.py OUTDIR [--week-start YYYY-MM-DD] [--og assets/social/og.png] [--cover talks|#hex]
 
 Reads the picks and listings from index.html (the Radar) and writes:
   OUTDIR/feed-00-cover.png … feed-NN-*.png   (1080×1350 carousel: cover, one slide per pick, closing slide)
@@ -75,7 +75,9 @@ def issue_no(month):
     d = dt.datetime.strptime(month, "%B %Y")
     return (d.year - 2026) * 12 + d.month - 10  # Nov 2026 = No. 1
 
-def cover(month, n):
+def cover(month, n, bg=None):
+    bg = bg or INK["art"]
+    burst = INK["art"] if bg != INK["art"] else INK["music"]
     mname = month.split()[0]
     chips = "".join(f"<span class=mono style='background:{INK[k]};padding:10px 16px;border:3px solid {BLACK}'>{CAT[k]}</span>" for k in CORE)
     return shell(1080, 1350, f"""<div class=frame>
@@ -87,8 +89,8 @@ def cover(month, n):
 <div style='font-size:46px;line-height:1.2;margin-top:22px;max-width:19ch;font-weight:600'>What’s on in {html.escape(mname)}: film, art, music, theatre, talks, and outdoors.</div>
 <div class=foot style='display:flex;gap:14px;flex-wrap:wrap'>{chips}</div>
 <div class='mono' style='margin-top:22px;display:flex;justify-content:space-between'><span>{HANDLE}</span><span>Swipe →</span></div></div>
-<div class='burst mast' style='width:330px;height:330px;right:60px;top:830px;transform:rotate(12deg);--c2:{INK["music"]};font-size:76px;line-height:.85'>{n}<br>picks</div>""",
-        bg=INK["art"])
+<div class='burst mast' style='width:330px;height:330px;right:60px;top:830px;transform:rotate(12deg);--c2:{burst};font-size:76px;line-height:.85'>{n}<br>picks</div>""",
+        bg=bg)
 
 def pick(r, i, n, month):
     cat, when, title, where, desc = r[0], r[1], r[2], r[3], r[4]
@@ -177,7 +179,7 @@ def main():
     if "--week-start" in sys.argv:
         ws = dt.date.fromisoformat(sys.argv[sys.argv.index("--week-start") + 1])
     picks = sorted([r for r in rows if "pick" in r[6]], key=lambda r: key(r[1], 0))
-    jobs = [(os.path.join(out, "feed-00-cover.png"), cover(month, len(picks)), 1080, 1350)]
+    jobs = [(os.path.join(out, "feed-00-cover.png"), cover(month, len(picks), INK.get(sys.argv[sys.argv.index("--cover") + 1], sys.argv[sys.argv.index("--cover") + 1]) if "--cover" in sys.argv else None), 1080, 1350)]
     for i, r in enumerate(picks, 1):
         slug = re.sub(r"[^a-z0-9]+", "-", r[2].lower()).strip("-")[:40]
         jobs.append((os.path.join(out, f"feed-{i:02d}-{slug}.png"), pick(r, i, len(picks), month), 1080, 1350))

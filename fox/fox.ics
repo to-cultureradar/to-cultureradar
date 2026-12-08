@@ -25,294 +25,8 @@ TZNAME:EDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261130T1430-you-can-see-everything@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261130T143000
-DTEND;TZID=America/Toronto:20261130T172400
-SUMMARY:You Can See Everything at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Nathan Fielder & Lance Oppenheim\n2026 · 174 min
- \nElizabeth Holmes invites a film crew into her last 34 days before priso
- n.\nTickets: https://www.foxtheatre.ca/movies/you-can-see-everything/
-URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261130T1820-the-piano@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261130T182000
-DTEND;TZID=America/Toronto:20261130T202000
-SUMMARY:Restoration: The Piano at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jane Campion\n1993 · 120 min\nJane Campion’s P
- alme d’Or winner in a new restoration approved by Campion and cinematog
- rapher Stuart Dryburgh.\nTickets: https://www.foxtheatre.ca/movies/the-pi
- ano/
-URL:https://www.foxtheatre.ca/movies/the-piano/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261130T2115-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261130T211500
-DTEND;TZID=America/Toronto:20261130T232100
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261201T1520-sense-and-sensibility-2026@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261201T152000
-DTEND;TZID=America/Toronto:20261201T173200
-SUMMARY:Sense and Sensibility at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Georgia Oakley\n2026 · 132 min\nDaisy Edgar-Jone
- s and Esmé Creed-Miles as the Dashwood sisters in a new Austen adaptatio
- n.\nTickets: https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/
-URL:https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261201T1830-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261201T183000
-DTEND;TZID=America/Toronto:20261201T203600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261201T2130-your-mother-your-mother-your-mother@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261201T213000
-DTEND;TZID=America/Toronto:20261201T232200
-SUMMARY:Your Mother Your Mother Your Mother at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Bassam Tariq\n2026 · 112 min\nMahershala Ali as 
- a devout Houston hitman protecting his children after his wife’s death.
- \nTickets: https://www.foxtheatre.ca/movies/your-mother-your-mother-your-
- mother/
-URL:https://www.foxtheatre.ca/movies/your-mother-your-mother-your-mother/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202T1500-sense-and-sensibility-2026@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261202T150000
-DTEND;TZID=America/Toronto:20261202T171200
-SUMMARY:Sense and Sensibility at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Georgia Oakley\n2026 · 132 min\nDaisy Edgar-Jone
- s and Esmé Creed-Miles as the Dashwood sisters in a new Austen adaptatio
- n.\nTickets: https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/
-URL:https://www.foxtheatre.ca/movies/sense-and-sensibility-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202T1800-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261202T180000
-DTEND;TZID=America/Toronto:20261202T200600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202T2100-you-can-see-everything@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261202T210000
-DTEND;TZID=America/Toronto:20261202T235400
-SUMMARY:You Can See Everything at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Nathan Fielder & Lance Oppenheim\n2026 · 174 min
- \nElizabeth Holmes invites a film crew into her last 34 days before priso
- n.\nTickets: https://www.foxtheatre.ca/movies/you-can-see-everything/
-URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261203T1530-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261203T153000
-DTEND;TZID=America/Toronto:20261203T173600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261203T1840-battle-of-the-sexes-birth@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261203T184000
-DTEND;TZID=America/Toronto:20261203T202000
-SUMMARY:Battle of the Sexes: Birth at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jonathan Glazer\n2004 · 100 min\nNicole Kidman
- ’s widow meets a boy who claims to be her late husband. Hosted by In th
- e Mood Magazine’s Gabrielle Marceau.\nTickets: https://www.foxtheatre.c
- a/movies/battle-of-the-sexes-birth/
-URL:https://www.foxtheatre.ca/movies/battle-of-the-sexes-birth/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261203T2130-your-mother-your-mother-your-mother@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261203T213000
-DTEND;TZID=America/Toronto:20261203T232200
-SUMMARY:Your Mother Your Mother Your Mother at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Bassam Tariq\n2026 · 112 min\nMahershala Ali as 
- a devout Houston hitman protecting his children after his wife’s death.
- \nTickets: https://www.foxtheatre.ca/movies/your-mother-your-mother-your-
- mother/
-URL:https://www.foxtheatre.ca/movies/your-mother-your-mother-your-mother/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261204T1540-the-fox@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261204T154000
-DTEND;TZID=America/Toronto:20261204T171000
-SUMMARY:The Fox at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Dario Russo\n2026 · 90 min\nAustralian black com
- edy with Olivia Colman voicing a fox who offers a jilted man a magic fix.
- \nTickets: https://www.foxtheatre.ca/movies/the-fox/
-URL:https://www.foxtheatre.ca/movies/the-fox/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261204T1800-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261204T180000
-DTEND;TZID=America/Toronto:20261204T200600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261204T2130-moulin-rouge-w-live-performance-from-boylesqueto@fox-ca
- lendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261204T213000
-DTEND;TZID=America/Toronto:20261204T233800
-SUMMARY:Moulin Rouge! with BoylesqueTO at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Baz Luhrmann\n2001 · 128 min\nBaz Luhrmann’s m
- usical paired with a live burlesque set from BoylesqueTO on the Fox stage
- .\nTickets: https://www.foxtheatre.ca/movies/moulin-rouge-w-live-performa
- nce-from-boylesqueto/
-URL:https://www.foxtheatre.ca/movies/moulin-rouge-w-live-performance-from
- -boylesqueto/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205T1200-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261205T120000
-DTEND;TZID=America/Toronto:20261205T140600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205T1800-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261205T180000
-DTEND;TZID=America/Toronto:20261205T200600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205T2100-northern-frights-black-christmas-w-art-hindle-lynne-gri
- ffin@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261205T210000
-DTEND;TZID=America/Toronto:20261205T223800
-SUMMARY:Northern Frights: Black Christmas at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Bob Clark\n1974 · 98 min\nThe Canadian holiday s
- lasher\, with actors Art Hindle and Lynne Griffin in conversation with cu
- rator Sam Clarke.\nTickets: https://www.foxtheatre.ca/movies/northern-fri
- ghts-black-christmas-w-art-hindle-lynne-griffin/
-URL:https://www.foxtheatre.ca/movies/northern-frights-black-christmas-w-a
- rt-hindle-lynne-griffin/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206T1545-the-fox@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261206T154500
-DTEND;TZID=America/Toronto:20261206T171500
-SUMMARY:The Fox at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Dario Russo\n2026 · 90 min\nAustralian black com
- edy with Olivia Colman voicing a fox who offers a jilted man a magic fix.
- \nTickets: https://www.foxtheatre.ca/movies/the-fox/
-URL:https://www.foxtheatre.ca/movies/the-fox/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206T1810-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261206T181000
-DTEND;TZID=America/Toronto:20261206T201600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206T2100-you-can-see-everything@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261206T210000
-DTEND;TZID=America/Toronto:20261206T235400
-SUMMARY:You Can See Everything at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Nathan Fielder & Lance Oppenheim\n2026 · 174 min
- \nElizabeth Holmes invites a film crew into her last 34 days before priso
- n.\nTickets: https://www.foxtheatre.ca/movies/you-can-see-everything/
-URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261207T1800-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261207T180000
-DTEND;TZID=America/Toronto:20261207T200600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261207T2100-the-fox@fox-calendar
-DTSTAMP:20261130T123545Z
-DTSTART;TZID=America/Toronto:20261207T210000
-DTEND;TZID=America/Toronto:20261207T223000
-SUMMARY:The Fox at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Dario Russo\n2026 · 90 min\nAustralian black com
- edy with Olivia Colman voicing a fox who offers a jilted man a magic fix.
- \nTickets: https://www.foxtheatre.ca/movies/the-fox/
-URL:https://www.foxtheatre.ca/movies/the-fox/
-END:VEVENT
-BEGIN:VEVENT
 UID:20261208T1530-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261208T153000
 DTEND;TZID=America/Toronto:20261208T173600
 SUMMARY:Club Kid at the Fox
@@ -324,7 +38,7 @@ URL:https://www.foxtheatre.ca/movies/club-kid/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261208T1820-the-fox@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261208T182000
 DTEND;TZID=America/Toronto:20261208T195000
 SUMMARY:The Fox at the Fox
@@ -336,7 +50,7 @@ URL:https://www.foxtheatre.ca/movies/the-fox/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261208T2040-you-can-see-everything@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261208T204000
 DTEND;TZID=America/Toronto:20261208T233400
 SUMMARY:You Can See Everything at the Fox
@@ -348,7 +62,7 @@ URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261209T1530-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261209T153000
 DTEND;TZID=America/Toronto:20261209T173600
 SUMMARY:Club Kid at the Fox
@@ -360,7 +74,7 @@ URL:https://www.foxtheatre.ca/movies/club-kid/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261209T1845-ratatouille@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261209T184500
 DTEND;TZID=America/Toronto:20261209T203600
 SUMMARY:Ratatouille at the Fox
@@ -372,7 +86,7 @@ URL:https://www.foxtheatre.ca/movies/ratatouille/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261209T2140-the-devils@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261209T214000
 DTEND;TZID=America/Toronto:20261209T233400
 SUMMARY:Restoration: The Devils at the Fox
@@ -385,7 +99,7 @@ URL:https://www.foxtheatre.ca/movies/the-devils/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261210T1600-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261210T160000
 DTEND;TZID=America/Toronto:20261210T180600
 SUMMARY:Club Kid at the Fox
@@ -397,7 +111,7 @@ URL:https://www.foxtheatre.ca/movies/club-kid/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261210T1900-blast-of-silence@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261210T190000
 DTEND;TZID=America/Toronto:20261210T201700
 SUMMARY:Blast of Silence at the Fox
@@ -409,7 +123,7 @@ URL:https://www.foxtheatre.ca/movies/blast-of-silence/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261210T2110-club-kid@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261210T211000
 DTEND;TZID=America/Toronto:20261210T231600
 SUMMARY:Club Kid at the Fox
@@ -421,7 +135,7 @@ URL:https://www.foxtheatre.ca/movies/club-kid/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211T1500-josephine@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261211T150000
 DTEND;TZID=America/Toronto:20261211T165900
 SUMMARY:Josephine at the Fox
@@ -434,7 +148,7 @@ URL:https://www.foxtheatre.ca/movies/josephine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211T1800-you-can-see-everything@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261211T180000
 DTEND;TZID=America/Toronto:20261211T205400
 SUMMARY:You Can See Everything at the Fox
@@ -446,7 +160,7 @@ URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261211T2145-the-house-of-the-devil@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261211T214500
 DTEND;TZID=America/Toronto:20261211T232000
 SUMMARY:The House of the Devil at the Fox
@@ -458,7 +172,7 @@ URL:https://www.foxtheatre.ca/movies/the-house-of-the-devil/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261212T1300-its-a-wonderful-life-fundraiser-screening@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261212T130000
 DTEND;TZID=America/Toronto:20261212T151100
 SUMMARY:It’s a Wonderful Life (fundraiser) at the Fox
@@ -472,7 +186,7 @@ URL:https://www.foxtheatre.ca/movies/its-a-wonderful-life-fundraiser-scre
 END:VEVENT
 BEGIN:VEVENT
 UID:20261212T1600-the-nightmare-before-christmas@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261212T160000
 DTEND;TZID=America/Toronto:20261212T171600
 SUMMARY:The Nightmare Before Christmas at the Fox
@@ -484,7 +198,7 @@ URL:https://www.foxtheatre.ca/movies/the-nightmare-before-christmas/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261212T1815-you-can-see-everything@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261212T181500
 DTEND;TZID=America/Toronto:20261212T210900
 SUMMARY:You Can See Everything at the Fox
@@ -496,7 +210,7 @@ URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261212T2200-hard-ticket-to-hawaii@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261212T220000
 DTEND;TZID=America/Toronto:20261212T233600
 SUMMARY:Hard Ticket to Hawaii at the Fox
@@ -508,7 +222,7 @@ URL:https://www.foxtheatre.ca/movies/hard-ticket-to-hawaii/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261213T1245-nuisance-bear@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261213T124500
 DTEND;TZID=America/Toronto:20261213T141400
 SUMMARY:Nuisance Bear at the Fox
@@ -520,33 +234,32 @@ DESCRIPTION:Directed by Gabriela Osio Vanden & Jack Weisman\n2026 · 89 m
 URL:https://www.foxtheatre.ca/movies/nuisance-bear/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261213T1510-sing-along-white-christmas@fox-calendar
-DTSTAMP:20261130T123545Z
+UID:20261213T1510-sold-out-sing-along-white-christmas@fox-calendar
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261213T151000
 DTEND;TZID=America/Toronto:20261213T171000
 SUMMARY:Sing-Along! White Christmas at the Fox
 LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
 DESCRIPTION:Directed by Michael Curtiz\n1954 · 120 min\nBing Crosby and 
  Danny Kaye with the lyrics on screen.\nTickets: https://www.foxtheatre.ca
- /movies/sing-along-white-christmas/
-URL:https://www.foxtheatre.ca/movies/sing-along-white-christmas/
+ /movies/sold-out-sing-along-white-christmas/
+URL:https://www.foxtheatre.ca/movies/sold-out-sing-along-white-christmas/
 END:VEVENT
 BEGIN:VEVENT
-UID:20261213T1800-josephine@fox-calendar
-DTSTAMP:20261130T123545Z
+UID:20261213T1800-ink@fox-calendar
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261213T180000
-DTEND;TZID=America/Toronto:20261213T195900
-SUMMARY:Josephine at the Fox
+DTEND;TZID=America/Toronto:20261213T195600
+SUMMARY:Ink at the Fox
 LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
- Jury and Audience Prize winner about a girl who witnesses a violent crime
- . Contains depictions of sexual assault.\nTickets: https://www.foxtheatre
- .ca/movies/josephine/
-URL:https://www.foxtheatre.ca/movies/josephine/
+DESCRIPTION:Directed by Danny Boyle\n2026 · 116 min\nJack O’Connell as
+  a young Rupert Murdoch in James Graham’s story of how The Sun was rema
+ de as a tabloid.\nTickets: https://www.foxtheatre.ca/movies/ink/
+URL:https://www.foxtheatre.ca/movies/ink/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261213T2050-you-can-see-everything@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261213T205000
 DTEND;TZID=America/Toronto:20261213T234400
 SUMMARY:You Can See Everything at the Fox
@@ -558,7 +271,7 @@ URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215T1600-nuisance-bear@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261215T160000
 DTEND;TZID=America/Toronto:20261215T172900
 SUMMARY:Nuisance Bear at the Fox
@@ -571,7 +284,7 @@ URL:https://www.foxtheatre.ca/movies/nuisance-bear/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215T1830-rocky-50th-anniversary@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261215T183000
 DTEND;TZID=America/Toronto:20261215T202900
 SUMMARY:Rocky: 50th Anniversary at the Fox
@@ -583,7 +296,7 @@ URL:https://www.foxtheatre.ca/movies/rocky-50th-anniversary/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215T2120-the-house-of-the-devil@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261215T212000
 DTEND;TZID=America/Toronto:20261215T225500
 SUMMARY:The House of the Devil at the Fox
@@ -595,7 +308,7 @@ URL:https://www.foxtheatre.ca/movies/the-house-of-the-devil/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261216T1530-josephine@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261216T153000
 DTEND;TZID=America/Toronto:20261216T172900
 SUMMARY:Josephine at the Fox
@@ -608,7 +321,7 @@ URL:https://www.foxtheatre.ca/movies/josephine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261216T1845-analogue-market-rushmore@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261216T184500
 DTEND;TZID=America/Toronto:20261216T201800
 SUMMARY:Analogue Market: Rushmore at the Fox
@@ -621,7 +334,7 @@ URL:https://www.foxtheatre.ca/movies/analogue-market-rushmore/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261217T1420-you-can-see-everything@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261217T142000
 DTEND;TZID=America/Toronto:20261217T171400
 SUMMARY:You Can See Everything at the Fox
@@ -633,7 +346,7 @@ URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261217T1810-josephine@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261217T181000
 DTEND;TZID=America/Toronto:20261217T200900
 SUMMARY:Josephine at the Fox
@@ -646,7 +359,7 @@ URL:https://www.foxtheatre.ca/movies/josephine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261217T2100-rex-a-dinosaurs-story@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261217T210000
 DTEND;TZID=America/Toronto:20261217T224600
 SUMMARY:Rex: A Dinosaur’s Story at the Fox
@@ -659,7 +372,7 @@ URL:https://www.foxtheatre.ca/movies/rex-a-dinosaurs-story/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261218T1840-wild-horse-nine@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261218T184000
 DTEND;TZID=America/Toronto:20261218T203700
 SUMMARY:Wild Horse Nine at the Fox
@@ -670,8 +383,21 @@ DESCRIPTION:Directed by Martin McDonagh\n2026 · 117 min\nJohn Malkovich
 URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261218T2130-panic-room@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261218T213000
+DTEND;TZID=America/Toronto:20261218T232100
+SUMMARY:Panic Room at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by David Fincher\n2002 · 111 min\nJodie Foster and 
+ Kristen Stewart barricade themselves in a Manhattan brownstone’s safe r
+ oom during a break-in.\nTickets: https://www.foxtheatre.ca/movies/panic-r
+ oom/
+URL:https://www.foxtheatre.ca/movies/panic-room/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261219T1230-the-muppet-christmas-carol@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261219T123000
 DTEND;TZID=America/Toronto:20261219T135500
 SUMMARY:The Muppet Christmas Carol at the Fox
@@ -683,7 +409,7 @@ URL:https://www.foxtheatre.ca/movies/the-muppet-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T1520-wild-horse-nine@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261219T152000
 DTEND;TZID=America/Toronto:20261219T171700
 SUMMARY:Wild Horse Nine at the Fox
@@ -695,7 +421,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T1820-minotaur@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261219T182000
 DTEND;TZID=America/Toronto:20261219T203500
 SUMMARY:Minotaur at the Fox
@@ -708,7 +434,7 @@ URL:https://www.foxtheatre.ca/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T2130-die-hard@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261219T213000
 DTEND;TZID=America/Toronto:20261219T234100
 SUMMARY:Die Hard at the Fox
@@ -720,7 +446,7 @@ URL:https://www.foxtheatre.ca/movies/die-hard/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220T1500-klassic-kidz-home-alone@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261220T150000
 DTEND;TZID=America/Toronto:20261220T164300
 SUMMARY:Klassic Kidz: Home Alone at the Fox
@@ -732,7 +458,7 @@ URL:https://www.foxtheatre.ca/movies/klassic-kidz-home-alone/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220T1740-wild-horse-nine@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261220T174000
 DTEND;TZID=America/Toronto:20261220T193700
 SUMMARY:Wild Horse Nine at the Fox
@@ -744,7 +470,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220T2040-tokyo-godfathers@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261220T204000
 DTEND;TZID=America/Toronto:20261220T221200
 SUMMARY:Drawn In: Tokyo Godfathers at the Fox
@@ -756,7 +482,7 @@ URL:https://www.foxtheatre.ca/movies/tokyo-godfathers/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221T1820-wild-horse-nine@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261221T182000
 DTEND;TZID=America/Toronto:20261221T201700
 SUMMARY:Wild Horse Nine at the Fox
@@ -768,7 +494,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221T2115-tokyo-godfathers@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261221T211500
 DTEND;TZID=America/Toronto:20261221T224700
 SUMMARY:Drawn In: Tokyo Godfathers at the Fox
@@ -780,7 +506,7 @@ URL:https://www.foxtheatre.ca/movies/tokyo-godfathers/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222T1245-the-muppet-christmas-carol@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261222T124500
 DTEND;TZID=America/Toronto:20261222T141000
 SUMMARY:The Muppet Christmas Carol at the Fox
@@ -792,7 +518,7 @@ URL:https://www.foxtheatre.ca/movies/the-muppet-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222T1515-wild-horse-nine@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261222T151500
 DTEND;TZID=America/Toronto:20261222T171200
 SUMMARY:Wild Horse Nine at the Fox
@@ -804,7 +530,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222T1810-minotaur@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261222T181000
 DTEND;TZID=America/Toronto:20261222T202500
 SUMMARY:Minotaur at the Fox
@@ -816,8 +542,21 @@ DESCRIPTION:Directed by Andrey Zvyagintsev\n2026 · 135 min\nAndrey Zvyag
 URL:https://www.foxtheatre.ca/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261222T2130-panic-room@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261222T213000
+DTEND;TZID=America/Toronto:20261222T232100
+SUMMARY:Panic Room at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by David Fincher\n2002 · 111 min\nJodie Foster and 
+ Kristen Stewart barricade themselves in a Manhattan brownstone’s safe r
+ oom during a break-in.\nTickets: https://www.foxtheatre.ca/movies/panic-r
+ oom/
+URL:https://www.foxtheatre.ca/movies/panic-room/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261223T1200-klassic-kidz-home-alone@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261223T120000
 DTEND;TZID=America/Toronto:20261223T134300
 SUMMARY:Klassic Kidz: Home Alone at the Fox
@@ -829,7 +568,7 @@ URL:https://www.foxtheatre.ca/movies/klassic-kidz-home-alone/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223T1500-minotaur@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261223T150000
 DTEND;TZID=America/Toronto:20261223T171500
 SUMMARY:Minotaur at the Fox
@@ -842,7 +581,7 @@ URL:https://www.foxtheatre.ca/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223T1810-wild-horse-nine@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261223T181000
 DTEND;TZID=America/Toronto:20261223T200700
 SUMMARY:Wild Horse Nine at the Fox
@@ -854,7 +593,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223T2100-die-hard@fox-calendar
-DTSTAMP:20261130T123545Z
+DTSTAMP:20261208T203525Z
 DTSTART;TZID=America/Toronto:20261223T210000
 DTEND;TZID=America/Toronto:20261223T231100
 SUMMARY:Die Hard at the Fox
@@ -863,5 +602,148 @@ DESCRIPTION:Directed by John McTiernan\n1988 · 131 min\nBruce Willis aga
  inst Hans Gruber’s crew during a Christmas Eve office party.\nTickets: 
  https://www.foxtheatre.ca/movies/die-hard/
 URL:https://www.foxtheatre.ca/movies/die-hard/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226T1320-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261226T132000
+DTEND;TZID=America/Toronto:20261226T150500
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261226T1845-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261226T184500
+DTEND;TZID=America/Toronto:20261226T203000
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227T1230-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261227T123000
+DTEND;TZID=America/Toronto:20261227T141500
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227T1800-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261227T180000
+DTEND;TZID=America/Toronto:20261227T194500
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228T1550-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261228T155000
+DTEND;TZID=America/Toronto:20261228T173500
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228T2115-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261228T211500
+DTEND;TZID=America/Toronto:20261228T230000
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229T1200-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261229T120000
+DTEND;TZID=America/Toronto:20261229T134500
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229T2115-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261229T211500
+DTEND;TZID=America/Toronto:20261229T230000
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230T1300-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261230T130000
+DTEND;TZID=America/Toronto:20261230T144500
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230T1830-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261230T183000
+DTEND;TZID=America/Toronto:20261230T201500
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231T1620-the-debut@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261231T162000
+DTEND;TZID=America/Toronto:20261231T180500
+SUMMARY:The Debut at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore 
+ as a timid housewife who turns ferocious method actor in a community-thea
+ tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
+ /the-debut/
+URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 END:VCALENDAR

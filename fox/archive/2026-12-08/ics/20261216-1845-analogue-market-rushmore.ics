@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fox Theatre Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261216T1845-analogue-market-rushmore@fox-calendar
+DTSTAMP:20261208T203525Z
+DTSTART;TZID=America/Toronto:20261216T184500
+DTEND;TZID=America/Toronto:20261216T201800
+SUMMARY:Analogue Market: Rushmore at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Wes Anderson\n1998 · 93 min\nA VHS\, poster\, an
+ d collectibles market in the lobby from 6:45 pm\, then Wes Anderson’s s
+ econd feature at 8:15.\nTickets: https://www.foxtheatre.ca/movies/analogu
+ e-market-rushmore/
+URL:https://www.foxtheatre.ca/movies/analogue-market-rushmore/
+END:VEVENT
+END:VCALENDAR

@@ -22,14 +22,14 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20261217T1830-gavagai@tiff-calendar
-DTSTAMP:20261129T052719Z
+DTSTAMP:20261214T210521Z
 DTSTART;TZID=America/Toronto:20261217T183000
-DTEND;TZID=America/Toronto:20261217T203000
+DTEND;TZID=America/Toronto:20261217T200100
 SUMMARY:Gavagai at TIFF Lightbox
 LOCATION:TIFF Lightbox\, 350 King St W\, Toronto\, ON M5V 3X5
-DESCRIPTION:Directed by Ulrich Köhler\nMDFF Selects\nUlrich Köhler’s 
- new feature\, from the MDFF Selects series.\nTickets: https://tiff.net/ev
- ents/gavagai
+DESCRIPTION:Directed by Ulrich Köhler\n2025 · 91 min\nMDFF Selects\nUlr
+ ich Köhler’s new feature\, from the MDFF Selects series.\nTickets: htt
+ ps://tiff.net/events/gavagai
 URL:https://tiff.net/events/gavagai
 END:VEVENT
 END:VCALENDAR

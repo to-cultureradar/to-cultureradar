@@ -25,253 +25,8 @@ TZNAME:EDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261208T1530-club-kid@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261208T153000
-DTEND;TZID=America/Toronto:20261208T173600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261208T1820-the-fox@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261208T182000
-DTEND;TZID=America/Toronto:20261208T195000
-SUMMARY:The Fox at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Dario Russo\n2026 · 90 min\nAustralian black com
- edy with Olivia Colman voicing a fox who offers a jilted man a magic fix.
- \nTickets: https://www.foxtheatre.ca/movies/the-fox/
-URL:https://www.foxtheatre.ca/movies/the-fox/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261208T2040-you-can-see-everything@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261208T204000
-DTEND;TZID=America/Toronto:20261208T233400
-SUMMARY:You Can See Everything at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Nathan Fielder & Lance Oppenheim\n2026 · 174 min
- \nElizabeth Holmes invites a film crew into her last 34 days before priso
- n.\nTickets: https://www.foxtheatre.ca/movies/you-can-see-everything/
-URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209T1530-club-kid@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261209T153000
-DTEND;TZID=America/Toronto:20261209T173600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209T1845-ratatouille@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261209T184500
-DTEND;TZID=America/Toronto:20261209T203600
-SUMMARY:Ratatouille at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Brad Bird\n2007 · 111 min\nPixar’s rat-chef co
- medy as a themed night with a wine tasting and live accordion before the 
- film.\nTickets: https://www.foxtheatre.ca/movies/ratatouille/
-URL:https://www.foxtheatre.ca/movies/ratatouille/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209T2140-the-devils@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261209T214000
-DTEND;TZID=America/Toronto:20261209T233400
-SUMMARY:Restoration: The Devils at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Ken Russell\n1971 · 114 min\nKen Russell’s unc
- ut 4K restoration from the original camera negative\, with Vanessa Redgra
- ve and Oliver Reed.\nTickets: https://www.foxtheatre.ca/movies/the-devils
- /
-URL:https://www.foxtheatre.ca/movies/the-devils/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261210T1600-club-kid@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261210T160000
-DTEND;TZID=America/Toronto:20261210T180600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261210T1900-blast-of-silence@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261210T190000
-DTEND;TZID=America/Toronto:20261210T201700
-SUMMARY:Blast of Silence at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Allen Baron\n1961 · 77 min\nLow-budget New York 
- noir: a hitman works a Manhattan contract over the Christmas season.\nTic
- kets: https://www.foxtheatre.ca/movies/blast-of-silence/
-URL:https://www.foxtheatre.ca/movies/blast-of-silence/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261210T2110-club-kid@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261210T211000
-DTEND;TZID=America/Toronto:20261210T231600
-SUMMARY:Club Kid at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Jordan Firstman\n2026 · 126 min\nA New York club
-  promoter suddenly becomes the guardian of a ten-year-old son he never kn
- ew about.\nTickets: https://www.foxtheatre.ca/movies/club-kid/
-URL:https://www.foxtheatre.ca/movies/club-kid/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261211T1500-josephine@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261211T150000
-DTEND;TZID=America/Toronto:20261211T165900
-SUMMARY:Josephine at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Beth de Araújo\n2026 · 119 min\nSundance Grand 
- Jury and Audience Prize winner about a girl who witnesses a violent crime
- . Contains depictions of sexual assault.\nTickets: https://www.foxtheatre
- .ca/movies/josephine/
-URL:https://www.foxtheatre.ca/movies/josephine/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261211T1800-you-can-see-everything@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261211T180000
-DTEND;TZID=America/Toronto:20261211T205400
-SUMMARY:You Can See Everything at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Nathan Fielder & Lance Oppenheim\n2026 · 174 min
- \nElizabeth Holmes invites a film crew into her last 34 days before priso
- n.\nTickets: https://www.foxtheatre.ca/movies/you-can-see-everything/
-URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261211T2145-the-house-of-the-devil@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261211T214500
-DTEND;TZID=America/Toronto:20261211T232000
-SUMMARY:The House of the Devil at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Ti West\n2009 · 95 min\nTi West’s slow-burn ba
- bysitter horror in period 1980s style\, with Tom Noonan and Mary Woronov.
- \nTickets: https://www.foxtheatre.ca/movies/the-house-of-the-devil/
-URL:https://www.foxtheatre.ca/movies/the-house-of-the-devil/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212T1300-its-a-wonderful-life-fundraiser-screening@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261212T130000
-DTEND;TZID=America/Toronto:20261212T151100
-SUMMARY:It’s a Wonderful Life (fundraiser) at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Frank Capra\n1946 · 131 min\n80th-anniversary pa
- y-what-you-can screening of Capra’s film\; proceeds go to Nourish East 
- End.\nTickets: https://www.foxtheatre.ca/movies/its-a-wonderful-life-fund
- raiser-screening/
-URL:https://www.foxtheatre.ca/movies/its-a-wonderful-life-fundraiser-scre
- ening/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212T1600-the-nightmare-before-christmas@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261212T160000
-DTEND;TZID=America/Toronto:20261212T171600
-SUMMARY:The Nightmare Before Christmas at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Henry Selick\n1993 · 76 min\nHenry Selick’s st
- op-motion musical about Halloween Town’s king hijacking Christmas.\nTic
- kets: https://www.foxtheatre.ca/movies/the-nightmare-before-christmas/
-URL:https://www.foxtheatre.ca/movies/the-nightmare-before-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212T1815-you-can-see-everything@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261212T181500
-DTEND;TZID=America/Toronto:20261212T210900
-SUMMARY:You Can See Everything at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Nathan Fielder & Lance Oppenheim\n2026 · 174 min
- \nElizabeth Holmes invites a film crew into her last 34 days before priso
- n.\nTickets: https://www.foxtheatre.ca/movies/you-can-see-everything/
-URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212T2200-hard-ticket-to-hawaii@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261212T220000
-DTEND;TZID=America/Toronto:20261212T233600
-SUMMARY:Hard Ticket to Hawaii at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Andy Sidaris\n1987 · 96 min\nAndy Sidaris’s cu
- lt action film about agents fighting smugglers on Molokai.\nTickets: http
- s://www.foxtheatre.ca/movies/hard-ticket-to-hawaii/
-URL:https://www.foxtheatre.ca/movies/hard-ticket-to-hawaii/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213T1245-nuisance-bear@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261213T124500
-DTEND;TZID=America/Toronto:20261213T141400
-SUMMARY:Nuisance Bear at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Gabriela Osio Vanden & Jack Weisman\n2026 · 89 m
- in\nSundance-winning documentary following a polar bear through tourists\
- , wildlife officers\, and hunters around Churchill\, Manitoba.\nTickets: 
- https://www.foxtheatre.ca/movies/nuisance-bear/
-URL:https://www.foxtheatre.ca/movies/nuisance-bear/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213T1510-sold-out-sing-along-white-christmas@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261213T151000
-DTEND;TZID=America/Toronto:20261213T171000
-SUMMARY:Sing-Along! White Christmas at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Michael Curtiz\n1954 · 120 min\nBing Crosby and 
- Danny Kaye with the lyrics on screen.\nTickets: https://www.foxtheatre.ca
- /movies/sold-out-sing-along-white-christmas/
-URL:https://www.foxtheatre.ca/movies/sold-out-sing-along-white-christmas/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213T1800-ink@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261213T180000
-DTEND;TZID=America/Toronto:20261213T195600
-SUMMARY:Ink at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Danny Boyle\n2026 · 116 min\nJack O’Connell as
-  a young Rupert Murdoch in James Graham’s story of how The Sun was rema
- de as a tabloid.\nTickets: https://www.foxtheatre.ca/movies/ink/
-URL:https://www.foxtheatre.ca/movies/ink/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213T2050-you-can-see-everything@fox-calendar
-DTSTAMP:20261208T203525Z
-DTSTART;TZID=America/Toronto:20261213T205000
-DTEND;TZID=America/Toronto:20261213T234400
-SUMMARY:You Can See Everything at the Fox
-LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
-DESCRIPTION:Directed by Nathan Fielder & Lance Oppenheim\n2026 · 174 min
- \nElizabeth Holmes invites a film crew into her last 34 days before priso
- n.\nTickets: https://www.foxtheatre.ca/movies/you-can-see-everything/
-URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
-END:VEVENT
-BEGIN:VEVENT
 UID:20261215T1600-nuisance-bear@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261215T160000
 DTEND;TZID=America/Toronto:20261215T172900
 SUMMARY:Nuisance Bear at the Fox
@@ -284,7 +39,7 @@ URL:https://www.foxtheatre.ca/movies/nuisance-bear/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215T1830-rocky-50th-anniversary@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261215T183000
 DTEND;TZID=America/Toronto:20261215T202900
 SUMMARY:Rocky: 50th Anniversary at the Fox
@@ -296,7 +51,7 @@ URL:https://www.foxtheatre.ca/movies/rocky-50th-anniversary/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261215T2120-the-house-of-the-devil@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261215T212000
 DTEND;TZID=America/Toronto:20261215T225500
 SUMMARY:The House of the Devil at the Fox
@@ -308,7 +63,7 @@ URL:https://www.foxtheatre.ca/movies/the-house-of-the-devil/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261216T1530-josephine@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261216T153000
 DTEND;TZID=America/Toronto:20261216T172900
 SUMMARY:Josephine at the Fox
@@ -321,7 +76,7 @@ URL:https://www.foxtheatre.ca/movies/josephine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261216T1845-analogue-market-rushmore@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261216T184500
 DTEND;TZID=America/Toronto:20261216T201800
 SUMMARY:Analogue Market: Rushmore at the Fox
@@ -334,7 +89,7 @@ URL:https://www.foxtheatre.ca/movies/analogue-market-rushmore/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261217T1420-you-can-see-everything@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261217T142000
 DTEND;TZID=America/Toronto:20261217T171400
 SUMMARY:You Can See Everything at the Fox
@@ -346,7 +101,7 @@ URL:https://www.foxtheatre.ca/movies/you-can-see-everything/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261217T1810-josephine@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261217T181000
 DTEND;TZID=America/Toronto:20261217T200900
 SUMMARY:Josephine at the Fox
@@ -359,7 +114,7 @@ URL:https://www.foxtheatre.ca/movies/josephine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261217T2100-rex-a-dinosaurs-story@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261217T210000
 DTEND;TZID=America/Toronto:20261217T224600
 SUMMARY:Rex: A Dinosaur’s Story at the Fox
@@ -371,8 +126,22 @@ DESCRIPTION:Directed by Haruki Kadokawa\n1993 · 106 min\nJapanese family
 URL:https://www.foxtheatre.ca/movies/rex-a-dinosaurs-story/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261218T1615-the-only-living-pickpocket-in-new-york@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261218T161500
+DTEND;TZID=America/Toronto:20261218T174300
+SUMMARY:The Only Living Pickpocket in New York at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Noah Segan\n2026 · 88 min\nJohn Turturro as an o
+ ld-school Manhattan pickpocket who lifts the wrong USB stick in a cashles
+ s city.\nTickets: https://www.foxtheatre.ca/movies/the-only-living-pickpo
+ cket-in-new-york/
+URL:https://www.foxtheatre.ca/movies/the-only-living-pickpocket-in-new-yo
+ rk/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261218T1840-wild-horse-nine@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261218T184000
 DTEND;TZID=America/Toronto:20261218T203700
 SUMMARY:Wild Horse Nine at the Fox
@@ -384,7 +153,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261218T2130-panic-room@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261218T213000
 DTEND;TZID=America/Toronto:20261218T232100
 SUMMARY:Panic Room at the Fox
@@ -397,7 +166,7 @@ URL:https://www.foxtheatre.ca/movies/panic-room/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T1230-the-muppet-christmas-carol@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261219T123000
 DTEND;TZID=America/Toronto:20261219T135500
 SUMMARY:The Muppet Christmas Carol at the Fox
@@ -409,7 +178,7 @@ URL:https://www.foxtheatre.ca/movies/the-muppet-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T1520-wild-horse-nine@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261219T152000
 DTEND;TZID=America/Toronto:20261219T171700
 SUMMARY:Wild Horse Nine at the Fox
@@ -421,7 +190,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T1820-minotaur@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261219T182000
 DTEND;TZID=America/Toronto:20261219T203500
 SUMMARY:Minotaur at the Fox
@@ -434,7 +203,7 @@ URL:https://www.foxtheatre.ca/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T2130-die-hard@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261219T213000
 DTEND;TZID=America/Toronto:20261219T234100
 SUMMARY:Die Hard at the Fox
@@ -445,8 +214,22 @@ DESCRIPTION:Directed by John McTiernan\n1988 · 131 min\nBruce Willis aga
 URL:https://www.foxtheatre.ca/movies/die-hard/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261220T1240-the-only-living-pickpocket-in-new-york@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261220T124000
+DTEND;TZID=America/Toronto:20261220T140800
+SUMMARY:The Only Living Pickpocket in New York at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Noah Segan\n2026 · 88 min\nJohn Turturro as an o
+ ld-school Manhattan pickpocket who lifts the wrong USB stick in a cashles
+ s city.\nTickets: https://www.foxtheatre.ca/movies/the-only-living-pickpo
+ cket-in-new-york/
+URL:https://www.foxtheatre.ca/movies/the-only-living-pickpocket-in-new-yo
+ rk/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261220T1500-klassic-kidz-home-alone@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261220T150000
 DTEND;TZID=America/Toronto:20261220T164300
 SUMMARY:Klassic Kidz: Home Alone at the Fox
@@ -458,7 +241,7 @@ URL:https://www.foxtheatre.ca/movies/klassic-kidz-home-alone/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220T1740-wild-horse-nine@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261220T174000
 DTEND;TZID=America/Toronto:20261220T193700
 SUMMARY:Wild Horse Nine at the Fox
@@ -470,7 +253,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220T2040-tokyo-godfathers@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261220T204000
 DTEND;TZID=America/Toronto:20261220T221200
 SUMMARY:Drawn In: Tokyo Godfathers at the Fox
@@ -481,8 +264,35 @@ DESCRIPTION:Directed by Satoshi Kon\n2003 · 92 min\nSatoshi Kon’s anim
 URL:https://www.foxtheatre.ca/movies/tokyo-godfathers/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261221T1300-wildwood@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261221T130000
+DTEND;TZID=America/Toronto:20261221T151200
+SUMMARY:Wildwood at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Travis Knight\n2026 · 132 min\nLAIKA’s stop-mo
+ tion fantasy about a girl who follows a murder of crows into an enchanted
+  forest to rescue her baby brother.\nTickets: https://www.foxtheatre.ca/m
+ ovies/wildwood/
+URL:https://www.foxtheatre.ca/movies/wildwood/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261221T1600-the-only-living-pickpocket-in-new-york@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261221T160000
+DTEND;TZID=America/Toronto:20261221T172800
+SUMMARY:The Only Living Pickpocket in New York at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Noah Segan\n2026 · 88 min\nJohn Turturro as an o
+ ld-school Manhattan pickpocket who lifts the wrong USB stick in a cashles
+ s city.\nTickets: https://www.foxtheatre.ca/movies/the-only-living-pickpo
+ cket-in-new-york/
+URL:https://www.foxtheatre.ca/movies/the-only-living-pickpocket-in-new-yo
+ rk/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261221T1820-wild-horse-nine@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261221T182000
 DTEND;TZID=America/Toronto:20261221T201700
 SUMMARY:Wild Horse Nine at the Fox
@@ -494,7 +304,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221T2115-tokyo-godfathers@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261221T211500
 DTEND;TZID=America/Toronto:20261221T224700
 SUMMARY:Drawn In: Tokyo Godfathers at the Fox
@@ -506,7 +316,7 @@ URL:https://www.foxtheatre.ca/movies/tokyo-godfathers/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222T1245-the-muppet-christmas-carol@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261222T124500
 DTEND;TZID=America/Toronto:20261222T141000
 SUMMARY:The Muppet Christmas Carol at the Fox
@@ -518,7 +328,7 @@ URL:https://www.foxtheatre.ca/movies/the-muppet-christmas-carol/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222T1515-wild-horse-nine@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261222T151500
 DTEND;TZID=America/Toronto:20261222T171200
 SUMMARY:Wild Horse Nine at the Fox
@@ -530,7 +340,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222T1810-minotaur@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261222T181000
 DTEND;TZID=America/Toronto:20261222T202500
 SUMMARY:Minotaur at the Fox
@@ -543,7 +353,7 @@ URL:https://www.foxtheatre.ca/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222T2130-panic-room@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261222T213000
 DTEND;TZID=America/Toronto:20261222T232100
 SUMMARY:Panic Room at the Fox
@@ -556,7 +366,7 @@ URL:https://www.foxtheatre.ca/movies/panic-room/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223T1200-klassic-kidz-home-alone@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261223T120000
 DTEND;TZID=America/Toronto:20261223T134300
 SUMMARY:Klassic Kidz: Home Alone at the Fox
@@ -568,7 +378,7 @@ URL:https://www.foxtheatre.ca/movies/klassic-kidz-home-alone/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223T1500-minotaur@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261223T150000
 DTEND;TZID=America/Toronto:20261223T171500
 SUMMARY:Minotaur at the Fox
@@ -581,7 +391,7 @@ URL:https://www.foxtheatre.ca/movies/minotaur/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223T1810-wild-horse-nine@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261223T181000
 DTEND;TZID=America/Toronto:20261223T200700
 SUMMARY:Wild Horse Nine at the Fox
@@ -593,7 +403,7 @@ URL:https://www.foxtheatre.ca/movies/wild-horse-nine/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223T2100-die-hard@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261223T210000
 DTEND;TZID=America/Toronto:20261223T231100
 SUMMARY:Die Hard at the Fox
@@ -605,7 +415,7 @@ URL:https://www.foxtheatre.ca/movies/die-hard/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261226T1320-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261226T132000
 DTEND;TZID=America/Toronto:20261226T150500
 SUMMARY:The Debut at the Fox
@@ -617,8 +427,20 @@ DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore
 URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261226T1600-elsinore@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261226T160000
+DTEND;TZID=America/Toronto:20261226T175100
+SUMMARY:Elsinore at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Simon Stone\n2026 · 111 min\nAndrew Scott as Ian
+  Charleson\, playing Hamlet at the National Theatre in 1989 while living 
+ with AIDS.\nTickets: https://www.foxtheatre.ca/movies/elsinore/
+URL:https://www.foxtheatre.ca/movies/elsinore/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261226T1845-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261226T184500
 DTEND;TZID=America/Toronto:20261226T203000
 SUMMARY:The Debut at the Fox
@@ -631,7 +453,7 @@ URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261227T1230-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261227T123000
 DTEND;TZID=America/Toronto:20261227T141500
 SUMMARY:The Debut at the Fox
@@ -643,8 +465,20 @@ DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore
 URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261227T1510-elsinore@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261227T151000
+DTEND;TZID=America/Toronto:20261227T170100
+SUMMARY:Elsinore at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Simon Stone\n2026 · 111 min\nAndrew Scott as Ian
+  Charleson\, playing Hamlet at the National Theatre in 1989 while living 
+ with AIDS.\nTickets: https://www.foxtheatre.ca/movies/elsinore/
+URL:https://www.foxtheatre.ca/movies/elsinore/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261227T1800-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261227T180000
 DTEND;TZID=America/Toronto:20261227T194500
 SUMMARY:The Debut at the Fox
@@ -656,8 +490,21 @@ DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore
 URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261227T2050-sorcerer@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261227T205000
+DTEND;TZID=America/Toronto:20261227T225100
+SUMMARY:Sorcerer at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by William Friedkin\n1977 · 121 min\nWilliam Friedk
+ in’s white-knuckle remake of The Wages of Fear: four fugitives truck ni
+ troglycerin through the jungle\, to a Tangerine Dream score.\nTickets: ht
+ tps://www.foxtheatre.ca/movies/sorcerer/
+URL:https://www.foxtheatre.ca/movies/sorcerer/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261228T1550-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261228T155000
 DTEND;TZID=America/Toronto:20261228T173500
 SUMMARY:The Debut at the Fox
@@ -669,8 +516,20 @@ DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore
 URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261228T1830-elsinore@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261228T183000
+DTEND;TZID=America/Toronto:20261228T202100
+SUMMARY:Elsinore at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Simon Stone\n2026 · 111 min\nAndrew Scott as Ian
+  Charleson\, playing Hamlet at the National Theatre in 1989 while living 
+ with AIDS.\nTickets: https://www.foxtheatre.ca/movies/elsinore/
+URL:https://www.foxtheatre.ca/movies/elsinore/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261228T2115-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261228T211500
 DTEND;TZID=America/Toronto:20261228T230000
 SUMMARY:The Debut at the Fox
@@ -683,7 +542,7 @@ URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261229T1200-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261229T120000
 DTEND;TZID=America/Toronto:20261229T134500
 SUMMARY:The Debut at the Fox
@@ -695,8 +554,32 @@ DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore
 URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261229T1440-the-sound-of-music-sing-along@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261229T144000
+DTEND;TZID=America/Toronto:20261229T173400
+SUMMARY:Sing-Along! The Sound of Music at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Robert Wise\n1965 · 174 min\nJulie Andrews and t
+ he von Trapps with the lyrics on screen.\nTickets: https://www.foxtheatre
+ .ca/movies/the-sound-of-music-sing-along/
+URL:https://www.foxtheatre.ca/movies/the-sound-of-music-sing-along/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229T1830-elsinore@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261229T183000
+DTEND;TZID=America/Toronto:20261229T202100
+SUMMARY:Elsinore at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Simon Stone\n2026 · 111 min\nAndrew Scott as Ian
+  Charleson\, playing Hamlet at the National Theatre in 1989 while living 
+ with AIDS.\nTickets: https://www.foxtheatre.ca/movies/elsinore/
+URL:https://www.foxtheatre.ca/movies/elsinore/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261229T2115-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261229T211500
 DTEND;TZID=America/Toronto:20261229T230000
 SUMMARY:The Debut at the Fox
@@ -709,7 +592,7 @@ URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261230T1300-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261230T130000
 DTEND;TZID=America/Toronto:20261230T144500
 SUMMARY:The Debut at the Fox
@@ -721,8 +604,20 @@ DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore
 URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261230T1545-elsinore@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261230T154500
+DTEND;TZID=America/Toronto:20261230T173600
+SUMMARY:Elsinore at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Simon Stone\n2026 · 111 min\nAndrew Scott as Ian
+  Charleson\, playing Hamlet at the National Theatre in 1989 while living 
+ with AIDS.\nTickets: https://www.foxtheatre.ca/movies/elsinore/
+URL:https://www.foxtheatre.ca/movies/elsinore/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261230T1830-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261230T183000
 DTEND;TZID=America/Toronto:20261230T201500
 SUMMARY:The Debut at the Fox
@@ -734,8 +629,33 @@ DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore
 URL:https://www.foxtheatre.ca/movies/the-debut/
 END:VEVENT
 BEGIN:VEVENT
+UID:20261230T2110-sorcerer@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261230T211000
+DTEND;TZID=America/Toronto:20261230T231100
+SUMMARY:Sorcerer at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by William Friedkin\n1977 · 121 min\nWilliam Friedk
+ in’s white-knuckle remake of The Wages of Fear: four fugitives truck ni
+ troglycerin through the jungle\, to a Tangerine Dream score.\nTickets: ht
+ tps://www.foxtheatre.ca/movies/sorcerer/
+URL:https://www.foxtheatre.ca/movies/sorcerer/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231T1330-elsinore@fox-calendar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261231T133000
+DTEND;TZID=America/Toronto:20261231T152100
+SUMMARY:Elsinore at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Simon Stone\n2026 · 111 min\nAndrew Scott as Ian
+  Charleson\, playing Hamlet at the National Theatre in 1989 while living 
+ with AIDS.\nTickets: https://www.foxtheatre.ca/movies/elsinore/
+URL:https://www.foxtheatre.ca/movies/elsinore/
+END:VEVENT
+BEGIN:VEVENT
 UID:20261231T1620-the-debut@fox-calendar
-DTSTAMP:20261208T203525Z
+DTSTAMP:20261214T210947Z
 DTSTART;TZID=America/Toronto:20261231T162000
 DTEND;TZID=America/Toronto:20261231T180500
 SUMMARY:The Debut at the Fox
@@ -745,5 +665,20 @@ DESCRIPTION:Directed by Jesse Eisenberg\n2026 · 105 min\nJulianne Moore
  tre show run by Paul Giamatti.\nTickets: https://www.foxtheatre.ca/movies
  /the-debut/
 URL:https://www.foxtheatre.ca/movies/the-debut/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231T1900-new-years-eve-at-the-fox-the-poseidon-adventure@fox-cal
+ endar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261231T190000
+DTEND;TZID=America/Toronto:20261231T205700
+SUMMARY:New Year’s Eve at the Fox: The Poseidon Adventure at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Ronald Neame\n1972 · 117 min\nA rare big-screen 
+ ring-in of the disaster classic about an ocean liner capsized mid-party o
+ n New Year’s Eve.\nTickets: https://www.foxtheatre.ca/movies/new-years-
+ eve-at-the-fox-the-poseidon-adventure/
+URL:https://www.foxtheatre.ca/movies/new-years-eve-at-the-fox-the-poseido
+ n-adventure/
 END:VEVENT
 END:VCALENDAR

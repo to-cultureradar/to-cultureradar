@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Fox Theatre Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261231T1900-new-years-eve-at-the-fox-the-poseidon-adventure@fox-cal
+ endar
+DTSTAMP:20261214T210947Z
+DTSTART;TZID=America/Toronto:20261231T190000
+DTEND;TZID=America/Toronto:20261231T205700
+SUMMARY:New Year’s Eve at the Fox: The Poseidon Adventure at the Fox
+LOCATION:Fox Theatre\, 2236 Queen St E\, Toronto\, ON M4E 1G2
+DESCRIPTION:Directed by Ronald Neame\n1972 · 117 min\nA rare big-screen 
+ ring-in of the disaster classic about an ocean liner capsized mid-party o
+ n New Year’s Eve.\nTickets: https://www.foxtheatre.ca/movies/new-years-
+ eve-at-the-fox-the-poseidon-adventure/
+URL:https://www.foxtheatre.ca/movies/new-years-eve-at-the-fox-the-poseido
+ n-adventure/
+END:VEVENT
+END:VCALENDAR

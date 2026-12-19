@@ -22,15 +22,16 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20261222T1845-nirvanna-movie@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261222T184500
-DTEND;TZID=America/Toronto:20261222T204500
+DTEND;TZID=America/Toronto:20261222T202700
 SUMMARY:Nirvanna the Band the Show the Movie at the Revue
 LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Matt Johnson\n2025\nRevue Event\nMatt and Jay’s
-  scheme to book the Rivoli spins into time travel.\nTickets: https://revu
- ecinema.ca/films/national-canadian-film-day-revue-events-nirvanna-the-ban
- d-the-show-the-movie-presented-on-35mm/
+DESCRIPTION:Directed by Matt Johnson\n2026 · 102 min\nRevue Event\nMatt 
+ and Jay’s scheme to book the Rivoli spins into time travel. Dec 22 on 3
+ 5mm with a holiday preshow.\nTickets: https://revuecinema.ca/films/nation
+ al-canadian-film-day-revue-events-nirvanna-the-band-the-show-the-movie-pr
+ esented-on-35mm/
 URL:https://revuecinema.ca/films/national-canadian-film-day-revue-events-
  nirvanna-the-band-the-show-the-movie-presented-on-35mm/
 END:VEVENT

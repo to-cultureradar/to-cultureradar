@@ -25,582 +25,8 @@ TZNAME:EDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:20261129T1600-he-who-gets-slapped@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261129T160000
-DTEND;TZID=America/Toronto:20261129T171200
-SUMMARY:He Who Gets Slapped at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Victor Sjöström\n1924 · 72 min\nSilent Revue\n
- Lon Chaney as a scientist turned circus clown\, with live piano by Marily
- n Lerner.\nTickets: https://revuecinema.ca/films/silent-revue-he-who-gets
- -slapped-1924/
-URL:https://revuecinema.ca/films/silent-revue-he-who-gets-slapped-1924/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261130T1815-heated-rivalry@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261130T181500
-DTEND;TZID=America/Toronto:20261130T233700
-SUMMARY:Heated Rivalry marathon at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Jacob Tierney\n2025 · 322 min\nRevue Event\nAll 
- six episodes of the hockey romance series in one evening\, with an interm
- ission.\nTickets: https://revuecinema.ca/films/revue-event-heated-rivalry
- -marathon/
-URL:https://revuecinema.ca/films/revue-event-heated-rivalry-marathon/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261201T1830-the-fin@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261201T183000
-DTEND;TZID=America/Toronto:20261201T195400
-SUMMARY:The Fin at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Park Sye-young\n2026 · 84 min\nRevue Event\nA ci
- vil servant in a ruined future Korea shelters a mutant outcast\; director
-  Park Sye-young attends.\nTickets: https://revuecinema.ca/films/revue-eve
- nt-the-fin-2026-toronto-theatrical-premiere-with-director-park-sye-young-
- in-attendance/
-URL:https://revuecinema.ca/films/revue-event-the-fin-2026-toronto-theatri
- cal-premiere-with-director-park-sye-young-in-attendance/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261201T2130-rapture@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261201T213000
-DTEND;TZID=America/Toronto:20261201T231000
-SUMMARY:The Rapture at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Michael Tolkin\n1991 · 100 min\n35 on 35\nA tele
- phone operator’s life of empty thrills gives way to religious conversio
- n and a test of faith.\nTickets: https://revuecinema.ca/films/35-on-35-th
- e-rapture-1991-presented-on-35mm/
-URL:https://revuecinema.ca/films/35-on-35-the-rapture-1991-presented-on-3
- 5mm/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202T1845-gremlins@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261202T184500
-DTEND;TZID=America/Toronto:20261202T203100
-SUMMARY:Gremlins at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Joe Dante\n1984 · 106 min\nX-Mas Horror Classics
- \nA Christmas pet comes with three rules\; breaking them unleashes chaos 
- on a small town.\nTickets: https://revuecinema.ca/films/x-mas-horror-clas
- sics-gremlins-40th-anniversary-screening/
-URL:https://revuecinema.ca/films/x-mas-horror-classics-gremlins-40th-anni
- versary-screening/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261202T2130-black-christmas@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261202T213000
-DTEND;TZID=America/Toronto:20261202T230800
-SUMMARY:Black Christmas at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Bob Clark\n1974 · 98 min\nX-Mas Horror Classics\
- nSorority sisters are stalked by an anonymous caller over the holidays\; 
- a new print.\nTickets: https://revuecinema.ca/films/x-mas-horror-classics
- -black-christmas-presented-on-35mm/
-URL:https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-pr
- esented-on-35mm/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261203T1845-great-canadian-comedy@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261203T184500
-DTEND;TZID=America/Toronto:20261203T204500
-SUMMARY:The Great Canadian Comedy Film Festival at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Rental Event\nThree nights of Canadian comedy shorts and feat
- ures.\nTickets: https://revuecinema.ca/films/rental-event-the-great-canad
- ian-comedy-film-festival/
-URL:https://revuecinema.ca/films/rental-event-the-great-canadian-comedy-f
- ilm-festival/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261203T2130-night-of-the-comet@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261203T213000
-DTEND;TZID=America/Toronto:20261203T230500
-SUMMARY:Night of the Comet at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Thom Eberhardt\n1984 · 95 min\nX-Mas Horror Clas
- sics\nTwo Valley sisters outlast a comet that turned most of Los Angeles 
- to dust or zombies.\nTickets: https://revuecinema.ca/films/night-of-the-c
- omet/
-URL:https://revuecinema.ca/films/night-of-the-comet/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261204T1500-godzilla-minus-zero@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261204T150000
-DTEND;TZID=America/Toronto:20261204T171500
-SUMMARY:Godzilla Minus Zero at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Takashi Yamazaki\n2026 · 135 min\nJapan rebuilds
-  after war and a Godzilla attack\, until a new threat surfaces.\nTickets:
-  https://revuecinema.ca/films/godzilla-minus-zero/
-URL:https://revuecinema.ca/films/godzilla-minus-zero/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261204T1845-great-canadian-comedy@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261204T184500
-DTEND;TZID=America/Toronto:20261204T204500
-SUMMARY:The Great Canadian Comedy Film Festival at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Rental Event\nThree nights of Canadian comedy shorts and feat
- ures.\nTickets: https://revuecinema.ca/films/rental-event-the-great-canad
- ian-comedy-film-festival/
-URL:https://revuecinema.ca/films/rental-event-the-great-canadian-comedy-f
- ilm-festival/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261204T2130-die-hard@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261204T213000
-DTEND;TZID=America/Toronto:20261204T234100
-SUMMARY:Die Hard at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by John McTiernan\n1988 · 131 min\nDrunken Cinema\n
- The Nakatomi Plaza siege as an interactive drinking-game screening with a
-  holiday pre-show.\nTickets: https://revuecinema.ca/films/drunken-cinema-
- die-hard-1988/
-URL:https://revuecinema.ca/films/drunken-cinema-die-hard-1988/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205T1230-home-alone@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261205T123000
-DTEND;TZID=America/Toronto:20261205T141300
-SUMMARY:Home Alone at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Chris Columbus\n1990 · 103 min\nChristmas Classi
- cs\nA boy left behind at Christmas defends the family house from two burg
- lars.\nTickets: https://revuecinema.ca/films/christmas-classics-home-alon
- e-1990/
-URL:https://revuecinema.ca/films/christmas-classics-home-alone-1990/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205T1530-black-christmas@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261205T153000
-DTEND;TZID=America/Toronto:20261205T170800
-SUMMARY:Black Christmas at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Bob Clark\n1974 · 98 min\nX-Mas Horror Classics\
- nSorority sisters are stalked by an anonymous caller over the holidays\; 
- a new print.\nTickets: https://revuecinema.ca/films/x-mas-horror-classics
- -black-christmas-presented-on-35mm/
-URL:https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-pr
- esented-on-35mm/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205T1845-great-canadian-comedy@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261205T184500
-DTEND;TZID=America/Toronto:20261205T204500
-SUMMARY:The Great Canadian Comedy Film Festival at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Rental Event\nThree nights of Canadian comedy shorts and feat
- ures.\nTickets: https://revuecinema.ca/films/rental-event-the-great-canad
- ian-comedy-film-festival/
-URL:https://revuecinema.ca/films/rental-event-the-great-canadian-comedy-f
- ilm-festival/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261205T2130-die-hard@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261205T213000
-DTEND;TZID=America/Toronto:20261205T234100
-SUMMARY:Die Hard at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by John McTiernan\n1988 · 131 min\nDrunken Cinema\n
- The Nakatomi Plaza siege as an interactive drinking-game screening with a
-  holiday pre-show.\nTickets: https://revuecinema.ca/films/drunken-cinema-
- die-hard-1988/
-URL:https://revuecinema.ca/films/drunken-cinema-die-hard-1988/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206T1500-48-hour@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261206T150000
-DTEND;TZID=America/Toronto:20261206T170000
-SUMMARY:48 Hour Film Project – Toronto at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:120 min\n48 Hour Film Project\nLocal teams premiere short fil
- ms made in 48 hours\, one group per screening.\nTickets: https://revuecin
- ema.ca/films/the-48-hour-science-fiction-film-project-toronto/
-URL:https://revuecinema.ca/films/the-48-hour-science-fiction-film-project
- -toronto/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206T1900-black-christmas@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261206T190000
-DTEND;TZID=America/Toronto:20261206T203800
-SUMMARY:Black Christmas at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Bob Clark\n1974 · 98 min\nX-Mas Horror Classics\
- nSorority sisters are stalked by an anonymous caller over the holidays\; 
- a new print.\nTickets: https://revuecinema.ca/films/x-mas-horror-classics
- -black-christmas-presented-on-35mm/
-URL:https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-pr
- esented-on-35mm/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261206T2130-godzilla-minus-zero@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261206T213000
-DTEND;TZID=America/Toronto:20261206T234500
-SUMMARY:Godzilla Minus Zero at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Takashi Yamazaki\n2026 · 135 min\nJapan rebuilds
-  after war and a Godzilla attack\, until a new threat surfaces.\nTickets:
-  https://revuecinema.ca/films/godzilla-minus-zero/
-URL:https://revuecinema.ca/films/godzilla-minus-zero/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261207T1530-godzilla-minus-zero@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261207T153000
-DTEND;TZID=America/Toronto:20261207T174500
-SUMMARY:Godzilla Minus Zero at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Takashi Yamazaki\n2026 · 135 min\nJapan rebuilds
-  after war and a Godzilla attack\, until a new threat surfaces.\nTickets:
-  https://revuecinema.ca/films/godzilla-minus-zero/
-URL:https://revuecinema.ca/films/godzilla-minus-zero/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261207T1900-tokyo-godfathers@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261207T190000
-DTEND;TZID=America/Toronto:20261207T203200
-SUMMARY:Tokyo Godfathers at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Satoshi Kon\n2003 · 92 min\nAnime at the Revue\n
- Satoshi Kon’s Christmas Eve story of three homeless Tokyoites who find 
- an abandoned baby.\nTickets: https://revuecinema.ca/films/anime-at-the-re
- vue-tokyo-godfathers-2003/
-URL:https://revuecinema.ca/films/anime-at-the-revue-tokyo-godfathers-2003
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:20261207T2130-welcome-space-brothers@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261207T213000
-DTEND;TZID=America/Toronto:20261207T231100
-SUMMARY:Welcome Space Brothers at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Jodi Wille\n2026 · 101 min\nStompbox\nDocumentar
- y on the Unarius Academy of Science\, the El Cajon UFO school whose publi
- c-access space epics doubled as therapy.\nTickets: https://revuecinema.ca
- /films/stompbox-welcome-space-brothers-toronto-theatrical-premiere-2/
-URL:https://revuecinema.ca/films/stompbox-welcome-space-brothers-toronto-
- theatrical-premiere-2/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261208T1815-godzilla-minus-zero@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261208T181500
-DTEND;TZID=America/Toronto:20261208T203000
-SUMMARY:Godzilla Minus Zero at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Takashi Yamazaki\n2026 · 135 min\nJapan rebuilds
-  after war and a Godzilla attack\, until a new threat surfaces.\nTickets:
-  https://revuecinema.ca/films/godzilla-minus-zero/
-URL:https://revuecinema.ca/films/godzilla-minus-zero/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261208T2130-tokyo-godfathers@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261208T213000
-DTEND;TZID=America/Toronto:20261208T230200
-SUMMARY:Tokyo Godfathers at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Satoshi Kon\n2003 · 92 min\nAnime at the Revue\n
- Satoshi Kon’s Christmas Eve story of three homeless Tokyoites who find 
- an abandoned baby.\nTickets: https://revuecinema.ca/films/anime-at-the-re
- vue-tokyo-godfathers-2003/
-URL:https://revuecinema.ca/films/anime-at-the-revue-tokyo-godfathers-2003
- /
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209T1845-elf@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261209T184500
-DTEND;TZID=America/Toronto:20261209T202200
-SUMMARY:Elf at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Jon Favreau\n2003 · 97 min\nFundraiser\nHoliday 
- fundraiser screening for St. Joseph’s Health Centre.\nTickets: https://
- revuecinema.ca/films/st-josephs-health-centre-holiday-fundraiser-screenin
- g-elf-2003/
-URL:https://revuecinema.ca/films/st-josephs-health-centre-holiday-fundrai
- ser-screening-elf-2003/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261209T2130-revenant@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261209T213000
-DTEND;TZID=America/Toronto:20261210T000600
-SUMMARY:The Revenant at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Alejandro G. Iñárritu\n2015 · 156 min\nWhen An
- imals Attack\nLeonardo DiCaprio as a fur trapper left for dead after a be
- ar attack.\nTickets: https://revuecinema.ca/films/when-animals-attacks-th
- e-revenant-2015/
-URL:https://revuecinema.ca/films/when-animals-attacks-the-revenant-2015/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261210T1830-in-bruges@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261210T183000
-DTEND;TZID=America/Toronto:20261210T201700
-SUMMARY:In Bruges at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Martin McDonagh\n2008 · 107 min\nDesigning the M
- ovies\nTwo hitmen lie low in a medieval Belgian city.\nTickets: https://r
- evuecinema.ca/films/designing-the-movies-in-bruges-2008/
-URL:https://revuecinema.ca/films/designing-the-movies-in-bruges-2008/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261210T2130-to-all-a-goodnight@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261210T213000
-DTEND;TZID=America/Toronto:20261210T225700
-SUMMARY:To All a Goodnight at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by David Hess\n1980 · 87 min\nX-Mas Horror Classics
- \nA killer in a Santa suit stalks a girls’ finishing school over the ho
- lidays.\nTickets: https://revuecinema.ca/films/x-mas-horror-classics-to-a
- ll-a-goodnight-1980/
-URL:https://revuecinema.ca/films/x-mas-horror-classics-to-all-a-goodnight
- -1980/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261211T1900-ernest@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261211T190000
-DTEND;TZID=America/Toronto:20261211T203100
-SUMMARY:Ernest Saves Christmas at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by John R. Cherry III\n1988 · 91 min\nChristmas Cla
- ssics\nJim Varney’s Ernest helps Santa find his successor.\nTickets: ht
- tps://revuecinema.ca/films/christmas-classics-ernest-saves-christmas-1988
- -presented-on-35mm/
-URL:https://revuecinema.ca/films/christmas-classics-ernest-saves-christma
- s-1988-presented-on-35mm/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261211T2130-michael-clayton@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261211T213000
-DTEND;TZID=America/Toronto:20261211T232900
-SUMMARY:Michael Clayton at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Tony Gilroy\n2007 · 119 min\nNeon Dreams\nGeorge
-  Clooney as a law-firm fixer facing a cover-up.\nTickets: https://revueci
- nema.ca/films/neon-dreams-michael-clayton-2007/
-URL:https://revuecinema.ca/films/neon-dreams-michael-clayton-2007/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212T1000-cereal-party@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261212T100000
-DTEND;TZID=America/Toronto:20261212T120000
-SUMMARY:Saturday Morning Cereal Cartoon Party (Christmas Edition) at the 
- Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Stompbox\nAll-you-can-eat cereal and a programme of holiday c
- artoons.\nTickets: https://revuecinema.ca/films/stompbox-the-saturday-mor
- ning-all-you-can-eat-cereal-cartoon-party-christmas-edition/
-URL:https://revuecinema.ca/films/stompbox-the-saturday-morning-all-you-ca
- n-eat-cereal-cartoon-party-christmas-edition/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212T1500-hook@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261212T150000
-DTEND;TZID=America/Toronto:20261212T172200
-SUMMARY:Hook at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Steven Spielberg\n1991 · 142 min\nThrowback Cine
- ma\nRobin Williams as a grown-up Peter Pan\, in a 4K restoration.\nTicket
- s: https://revuecinema.ca/films/throwback-cinema-hook-1991-4k-restoration
- /
-URL:https://revuecinema.ca/films/throwback-cinema-hook-1991-4k-restoratio
- n/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212T1900-the-fox@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261212T190000
-DTEND;TZID=America/Toronto:20261212T203000
-SUMMARY:The Fox at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Dario Russo\n2026 · 90 min\nAustralian black com
- edy with Olivia Colman voicing a fox who offers a jilted man a magic fix.
- \nTickets: https://revuecinema.ca/films/the-fox-2026/
-URL:https://revuecinema.ca/films/the-fox-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261212T2130-les-mis@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261212T213000
-DTEND;TZID=America/Toronto:20261213T000800
-SUMMARY:Les Misérables Singalong and Open Stage at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Tom Hooper\n2012 · 158 min\nDumpster Raccoon\nSi
- ngalong screening plus an open stage for holiday performances.\nTickets: 
- https://revuecinema.ca/films/dumpster-raccoon-les-miserables-singalong-an
- d-open-stage-holiday-spectacular/
-URL:https://revuecinema.ca/films/dumpster-raccoon-les-miserables-singalon
- g-and-open-stage-holiday-spectacular/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213T1230-home-alone-2@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261213T123000
-DTEND;TZID=America/Toronto:20261213T143000
-SUMMARY:Home Alone 2: Lost in New York at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Chris Columbus\n1992 · 120 min\n(Not-So) Terribl
- e Twos\nKevin McCallister loose in Manhattan at Christmas.\nTickets: http
- s://revuecinema.ca/films/not-so-terrible-twos-home-alone-2-lost-in-new-yo
- rk-1992/
-URL:https://revuecinema.ca/films/not-so-terrible-twos-home-alone-2-lost-i
- n-new-york-1992/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213T1600-student-of-prague@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261213T160000
-DTEND;TZID=America/Toronto:20261213T173100
-SUMMARY:The Student of Prague at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Henrik Galeen\n1926 · 91 min\nSilent Revue\nHenr
- ik Galeen’s silent Faustian thriller with Conrad Veidt\, on its 100th a
- nniversary.\nTickets: https://revuecinema.ca/films/silent-revue-the-stude
- nt-of-prague-100th-anniversary-screening/
-URL:https://revuecinema.ca/films/silent-revue-the-student-of-prague-100th
- -anniversary-screening/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261213T1900-dirty-pretty-things@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261213T190000
-DTEND;TZID=America/Toronto:20261213T203700
-SUMMARY:Dirty Pretty Things at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Stephen Frears\n2002 · 97 min\nDon’t Be So Pol
- itical\nChiwetel Ejiofor as a London night porter who uncovers an organ-t
- rafficking ring.\nTickets: https://revuecinema.ca/films/dont-be-so-politi
- cal-dirty-pretty-things-2002/
-URL:https://revuecinema.ca/films/dont-be-so-political-dirty-pretty-things
- -2002/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261215T1845-strangers-on-a-train@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261215T184500
-DTEND;TZID=America/Toronto:20261215T202600
-SUMMARY:Strangers on a Train at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Alfred Hitchcock\n1951 · 101 min\nRevue Film Soc
- iety\nHitchcock’s swapped-murders thriller on its 75th anniversary.\nTi
- ckets: https://revuecinema.ca/films/revue-film-society-strangers-on-a-tra
- in-75th-anniversary-screening/
-URL:https://revuecinema.ca/films/revue-film-society-strangers-on-a-train-
- 75th-anniversary-screening/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261216T1830-color-of-money@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261216T183000
-DTEND;TZID=America/Toronto:20261216T202900
-SUMMARY:The Color of Money at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Martin Scorsese\n1986 · 119 min\nPaid in Sweat\n
- Paul Newman and Tom Cruise as pool hustlers\, 40 years on.\nTickets: http
- s://revuecinema.ca/films/paid-in-sweat-the-color-of-money-40th-anniversar
- y-screening/
-URL:https://revuecinema.ca/films/paid-in-sweat-the-color-of-money-40th-an
- niversary-screening/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261216T2130-night-before@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261216T213000
-DTEND;TZID=America/Toronto:20261216T231100
-SUMMARY:The Night Before at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Jonathan Levine\n2015 · 101 min\nPsych-Out Cinem
- a\nThree friends’ last Christmas Eve bender in New York.\nTickets: http
- s://revuecinema.ca/films/the-naughty-list-the-night-before-10th-anniversa
- ry-screening/
-URL:https://revuecinema.ca/films/the-naughty-list-the-night-before-10th-a
- nniversary-screening/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261217T1845-lady-bird@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261217T184500
-DTEND;TZID=America/Toronto:20261217T201900
-SUMMARY:Lady Bird at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Greta Gerwig\n2017 · 94 min\nWe Really Like Her\
- nSaoirse Ronan’s Sacramento senior year.\nTickets: https://revuecinema.
- ca/films/we-really-like-her-lady-bird-2017/
-URL:https://revuecinema.ca/films/we-really-like-her-lady-bird-2017/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261217T2130-day-of-the-beast@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261217T213000
-DTEND;TZID=America/Toronto:20261217T231300
-SUMMARY:The Day of the Beast at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Álex de la Iglesia\n1995 · 103 min\nNightmare A
- lley\nA priest tries to stop the Antichrist’s birth in Madrid\, in a 4K
-  restoration.\nTickets: https://revuecinema.ca/films/nightmare-alley-the-
- day-of-the-beast-1995-4k-restoration/
-URL:https://revuecinema.ca/films/nightmare-alley-the-day-of-the-beast-199
- 5-4k-restoration/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261218T1845-family-stone@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261218T184500
-DTEND;TZID=America/Toronto:20261218T202800
-SUMMARY:The Family Stone at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Thomas Bezucha\n2005 · 103 min\nAll I Want for C
- hristmas Is You\nA tense family Christmas in New England.\nTickets: https
- ://revuecinema.ca/films/all-i-want-for-christmas-is-you-the-family-stone-
- 2005-presented-on-35mm/
-URL:https://revuecinema.ca/films/all-i-want-for-christmas-is-you-the-fami
- ly-stone-2005-presented-on-35mm/
-END:VEVENT
-BEGIN:VEVENT
-UID:20261218T2130-i-play-rocky@revue-calendar
-DTSTAMP:20261129T052533Z
-DTSTART;TZID=America/Toronto:20261218T213000
-DTEND;TZID=America/Toronto:20261218T233000
-SUMMARY:I Play Rocky at the Revue
-LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Peter Farrelly\n2026\nDrama about Sylvester Stall
- one fighting to make and star in Rocky.\nTickets: https://revuecinema.ca/
- films/i-play-rocky/
-URL:https://revuecinema.ca/films/i-play-rocky/
-END:VEVENT
-BEGIN:VEVENT
 UID:20261219T1000-cereal-party@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261219T100000
 DTEND;TZID=America/Toronto:20261219T120000
 SUMMARY:Saturday Morning Cereal Cartoon Party (Christmas Edition) at the 
@@ -614,7 +40,7 @@ URL:https://revuecinema.ca/films/stompbox-the-saturday-morning-all-you-ca
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T1500-love-actually@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261219T150000
 DTEND;TZID=America/Toronto:20261219T171500
 SUMMARY:Love Actually at the Revue
@@ -626,7 +52,7 @@ URL:https://revuecinema.ca/films/love-actually/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T1845-christmas-story@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261219T184500
 DTEND;TZID=America/Toronto:20261219T201900
 SUMMARY:A Christmas Story at the Revue
@@ -640,7 +66,7 @@ URL:https://revuecinema.ca/films/christmas-classics-a-christmas-story-198
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T2130-above-the-law@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261219T213000
 DTEND;TZID=America/Toronto:20261219T230900
 SUMMARY:Above the Law at the Revue
@@ -653,7 +79,7 @@ URL:https://revuecinema.ca/films/black-belt-cinema-above-the-law-1988-pre
 END:VEVENT
 BEGIN:VEVENT
 UID:20261219T2359-christine@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261219T235900
 DTEND;TZID=America/Toronto:20261220T014900
 SUMMARY:Christine at the Revue
@@ -666,7 +92,7 @@ URL:https://revuecinema.ca/films/the-midnight-revue-christine-1983/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220T1200-polar-express@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261220T120000
 DTEND;TZID=America/Toronto:20261220T134000
 SUMMARY:The Polar Express at the Revue
@@ -680,7 +106,7 @@ URL:https://revuecinema.ca/films/free-community-holiday-fundraiser-screen
 END:VEVENT
 BEGIN:VEVENT
 UID:20261220T1500-happiest-season@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261220T150000
 DTEND;TZID=America/Toronto:20261220T164200
 SUMMARY:Happiest Season at the Revue
@@ -694,7 +120,7 @@ URL:https://revuecinema.ca/films/all-i-want-for-christmas-is-you-happiest
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221T1830-preachers-wife@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261221T183000
 DTEND;TZID=America/Toronto:20261221T203400
 SUMMARY:The Preacher’s Wife at the Revue
@@ -708,57 +134,58 @@ URL:https://revuecinema.ca/films/all-i-want-for-christmas-is-you-the-prea
 END:VEVENT
 BEGIN:VEVENT
 UID:20261221T2130-i-play-rocky@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261221T213000
-DTEND;TZID=America/Toronto:20261221T233000
+DTEND;TZID=America/Toronto:20261221T233800
 SUMMARY:I Play Rocky at the Revue
 LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Peter Farrelly\n2026\nDrama about Sylvester Stall
- one fighting to make and star in Rocky.\nTickets: https://revuecinema.ca/
- films/i-play-rocky/
+DESCRIPTION:Directed by Peter Farrelly\n2026 · 128 min\nDrama about Sylv
+ ester Stallone fighting to make and star in Rocky.\nTickets: https://revu
+ ecinema.ca/films/i-play-rocky/
 URL:https://revuecinema.ca/films/i-play-rocky/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222T1845-nirvanna-movie@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261222T184500
-DTEND;TZID=America/Toronto:20261222T204500
+DTEND;TZID=America/Toronto:20261222T202700
 SUMMARY:Nirvanna the Band the Show the Movie at the Revue
 LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Matt Johnson\n2025\nRevue Event\nMatt and Jay’s
-  scheme to book the Rivoli spins into time travel.\nTickets: https://revu
- ecinema.ca/films/national-canadian-film-day-revue-events-nirvanna-the-ban
- d-the-show-the-movie-presented-on-35mm/
+DESCRIPTION:Directed by Matt Johnson\n2026 · 102 min\nRevue Event\nMatt 
+ and Jay’s scheme to book the Rivoli spins into time travel. Dec 22 on 3
+ 5mm with a holiday preshow.\nTickets: https://revuecinema.ca/films/nation
+ al-canadian-film-day-revue-events-nirvanna-the-band-the-show-the-movie-pr
+ esented-on-35mm/
 URL:https://revuecinema.ca/films/national-canadian-film-day-revue-events-
  nirvanna-the-band-the-show-the-movie-presented-on-35mm/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261222T2130-i-play-rocky@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261222T213000
-DTEND;TZID=America/Toronto:20261222T233000
+DTEND;TZID=America/Toronto:20261222T233800
 SUMMARY:I Play Rocky at the Revue
 LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Peter Farrelly\n2026\nDrama about Sylvester Stall
- one fighting to make and star in Rocky.\nTickets: https://revuecinema.ca/
- films/i-play-rocky/
+DESCRIPTION:Directed by Peter Farrelly\n2026 · 128 min\nDrama about Sylv
+ ester Stallone fighting to make and star in Rocky.\nTickets: https://revu
+ ecinema.ca/films/i-play-rocky/
 URL:https://revuecinema.ca/films/i-play-rocky/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223T1600-i-play-rocky@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261223T160000
-DTEND;TZID=America/Toronto:20261223T180000
+DTEND;TZID=America/Toronto:20261223T180800
 SUMMARY:I Play Rocky at the Revue
 LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Peter Farrelly\n2026\nDrama about Sylvester Stall
- one fighting to make and star in Rocky.\nTickets: https://revuecinema.ca/
- films/i-play-rocky/
+DESCRIPTION:Directed by Peter Farrelly\n2026 · 128 min\nDrama about Sylv
+ ester Stallone fighting to make and star in Rocky.\nTickets: https://revu
+ ecinema.ca/films/i-play-rocky/
 URL:https://revuecinema.ca/films/i-play-rocky/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223T1900-christmas-carol-1938@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261223T190000
 DTEND;TZID=America/Toronto:20261223T200900
 SUMMARY:A Christmas Carol at the Revue
@@ -770,7 +197,7 @@ URL:https://revuecinema.ca/films/scrooge-night-a-christmas-carol-1938/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261223T2130-scrooged@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261223T213000
 DTEND;TZID=America/Toronto:20261223T231100
 SUMMARY:Scrooged at the Revue
@@ -782,19 +209,19 @@ URL:https://revuecinema.ca/films/scrooge-night-scrooged-1988/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261224T1300-i-play-rocky@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261224T130000
-DTEND;TZID=America/Toronto:20261224T150000
+DTEND;TZID=America/Toronto:20261224T150800
 SUMMARY:I Play Rocky at the Revue
 LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Peter Farrelly\n2026\nDrama about Sylvester Stall
- one fighting to make and star in Rocky.\nTickets: https://revuecinema.ca/
- films/i-play-rocky/
+DESCRIPTION:Directed by Peter Farrelly\n2026 · 128 min\nDrama about Sylv
+ ester Stallone fighting to make and star in Rocky.\nTickets: https://revu
+ ecinema.ca/films/i-play-rocky/
 URL:https://revuecinema.ca/films/i-play-rocky/
 END:VEVENT
 BEGIN:VEVENT
 UID:20261224T1600-wonderful-life@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261224T160000
 DTEND;TZID=America/Toronto:20261224T181100
 SUMMARY:It’s a Wonderful Life at the Revue
@@ -804,5 +231,728 @@ DESCRIPTION:Directed by Frank Capra\n1946 · 131 min\nThe Perfect Date\nC
  evuecinema.ca/films/the-perfect-date-its-a-wonderful-life-4k-restoration/
 URL:https://revuecinema.ca/films/the-perfect-date-its-a-wonderful-life-4k
  -restoration/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227T1200-you-can-see-everything@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261227T120000
+DTEND;TZID=America/Toronto:20261227T145400
+SUMMARY:You Can See Everything at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Lance Oppenheim\n2026 · 174 min\nElizabeth Holme
+ s lets a film crew follow her in the weeks before she reports to prison.\
+ nTickets: https://revuecinema.ca/films/you-can-see-everything/
+URL:https://revuecinema.ca/films/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227T1600-bennys-video@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261227T160000
+DTEND;TZID=America/Toronto:20261227T175000
+SUMMARY:Benny’s Video at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Michael Haneke\n1992 · 110 min\nApparatus Theory
+ \nA 14-year-old fixated on violent videotapes commits a killing\; the mid
+ dle film of Haneke’s Glaciation Trilogy.\nTickets: https://revuecinema.
+ ca/films/apparatus-theory-bennys-video/
+URL:https://revuecinema.ca/films/apparatus-theory-bennys-video/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261227T1900-the-box@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261227T190000
+DTEND;TZID=America/Toronto:20261227T205500
+SUMMARY:The Box at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Richard Kelly\n2009 · 115 min\nStaff Pick of the
+  Month\nA couple is offered a fortune to press a button that will kill a 
+ stranger. A staff pick for Boxing Week.\nTickets: https://revuecinema.ca/
+ films/the-staff-pick-of-the-month-the-box-2009/
+URL:https://revuecinema.ca/films/the-staff-pick-of-the-month-the-box-2009
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228T1200-kikis-delivery-service@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261228T120000
+DTEND;TZID=America/Toronto:20261228T134300
+SUMMARY:Kiki’s Delivery Service at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Hayao Miyazaki\n1989 · 103 min\nToon Holiday\nA 
+ young witch sets up an air courier service in a seaside town. English-dub
+ bed version.\nTickets: https://revuecinema.ca/films/toon-holiday-kikis-de
+ livery-service-1989/
+URL:https://revuecinema.ca/films/toon-holiday-kikis-delivery-service-1989
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228T1445-you-can-see-everything@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261228T144500
+DTEND;TZID=America/Toronto:20261228T173900
+SUMMARY:You Can See Everything at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Lance Oppenheim\n2026 · 174 min\nElizabeth Holme
+ s lets a film crew follow her in the weeks before she reports to prison.\
+ nTickets: https://revuecinema.ca/films/you-can-see-everything/
+URL:https://revuecinema.ca/films/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228T1830-twilight-eclipse@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261228T183000
+DTEND;TZID=America/Toronto:20261228T203400
+SUMMARY:The Twilight Saga: Eclipse at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by David Slade\n2010 · 124 min\nRevue Event\nThe th
+ ird Twilight film\, part of the Revue’s run through the whole series.\n
+ Tickets: https://revuecinema.ca/films/special-event-the-twilight-saga-ecl
+ ipse/
+URL:https://revuecinema.ca/films/special-event-the-twilight-saga-eclipse/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261228T2130-fire-and-ice@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261228T213000
+DTEND;TZID=America/Toronto:20261228T225200
+SUMMARY:Fire and Ice at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Ralph Bakshi\n1983 · 82 min\nToon Holiday After 
+ Dark\nRalph Bakshi’s rotoscoped sword-and-sorcery feature\, designed wi
+ th Frank Frazetta\, in a new 4K restoration.\nTickets: https://revuecinem
+ a.ca/films/toon-holiday-after-dark-fire-and-ice-1983-new-4k-restoration/
+URL:https://revuecinema.ca/films/toon-holiday-after-dark-fire-and-ice-198
+ 3-new-4k-restoration/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229T1200-howls-moving-castle@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261229T120000
+DTEND;TZID=America/Toronto:20261229T135900
+SUMMARY:Howl’s Moving Castle at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Hayao Miyazaki\n2004 · 119 min\nToon Holiday\nA 
+ young hatmaker cursed into old age falls in with a wizard who refuses to 
+ fight in the king’s war.\nTickets: https://revuecinema.ca/films/toon-ho
+ liday-howls-moving-castle-2004/
+URL:https://revuecinema.ca/films/toon-holiday-howls-moving-castle-2004/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229T1445-you-can-see-everything@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261229T144500
+DTEND;TZID=America/Toronto:20261229T173900
+SUMMARY:You Can See Everything at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Lance Oppenheim\n2026 · 174 min\nElizabeth Holme
+ s lets a film crew follow her in the weeks before she reports to prison.\
+ nTickets: https://revuecinema.ca/films/you-can-see-everything/
+URL:https://revuecinema.ca/films/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229T1830-george-michael-faith-tour@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261229T183000
+DTEND;TZID=America/Toronto:20261229T202300
+SUMMARY:George Michael: The Faith Tour at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by David Austin\n2026 · 113 min\nThe 1988 Faith Tou
+ r in Paris\, assembled from a 14-camera shoot on 35mm.\nTickets: https://
+ revuecinema.ca/films/george-michael-the-faith-tour/
+URL:https://revuecinema.ca/films/george-michael-the-faith-tour/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261229T2130-felidae@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261229T213000
+DTEND;TZID=America/Toronto:20261229T225200
+SUMMARY:Felidae at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Michael Schaack\n1994 · 82 min\nToon Holiday Aft
+ er Dark\nGerman animated noir: a house cat investigates a string of cat m
+ urders. New 4K restoration.\nTickets: https://revuecinema.ca/films/toon-h
+ oliday-after-dark-felidae-1994-new-4k-restoration/
+URL:https://revuecinema.ca/films/toon-holiday-after-dark-felidae-1994-new
+ -4k-restoration/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230T1130-you-can-see-everything@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261230T113000
+DTEND;TZID=America/Toronto:20261230T142400
+SUMMARY:You Can See Everything at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Lance Oppenheim\n2026 · 174 min\nElizabeth Holme
+ s lets a film crew follow her in the weeks before she reports to prison.\
+ nTickets: https://revuecinema.ca/films/you-can-see-everything/
+URL:https://revuecinema.ca/films/you-can-see-everything/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230T1530-kikis-delivery-service@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261230T153000
+DTEND;TZID=America/Toronto:20261230T171300
+SUMMARY:Kiki’s Delivery Service at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Hayao Miyazaki\n1989 · 103 min\nToon Holiday\nA 
+ young witch sets up an air courier service in a seaside town. English-dub
+ bed version.\nTickets: https://revuecinema.ca/films/toon-holiday-kikis-de
+ livery-service-1989/
+URL:https://revuecinema.ca/films/toon-holiday-kikis-delivery-service-1989
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230T1845-ice-princess@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261230T184500
+DTEND;TZID=America/Toronto:20261230T202300
+SUMMARY:Ice Princess at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Tim Fywell\n2005 · 98 min\nHold Up!\nA physics s
+ tudent applies her equations to figure skating\, with Michelle Trachtenbe
+ rg and Hayden Panettiere.\nTickets: https://revuecinema.ca/films/hold-up-
+ ice-princess-2005/
+URL:https://revuecinema.ca/films/hold-up-ice-princess-2005/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261230T2130-jim-queen@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261230T213000
+DTEND;TZID=America/Toronto:20261230T225500
+SUMMARY:Jim Queen at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Marco Nguyen\n2026 · 85 min\nToon Holiday After 
+ Dark\nFrench animated comedy: a virus that turns gay men straight sweeps 
+ through Paris.\nTickets: https://revuecinema.ca/films/toon-holiday-after-
+ dark-jim-queen-2026/
+URL:https://revuecinema.ca/films/toon-holiday-after-dark-jim-queen-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231T1230-wildwood@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261231T123000
+DTEND;TZID=America/Toronto:20261231T144200
+SUMMARY:Wildwood at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Travis Knight\n2026 · 132 min\nToon Holiday\nLai
+ ka’s stop-motion adaptation of the Colin Meloy novel about a girl searc
+ hing an enchanted forest for her brother.\nTickets: https://revuecinema.c
+ a/films/toon-holiday-wildwood-2026/
+URL:https://revuecinema.ca/films/toon-holiday-wildwood-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231T1600-when-harry-met-sally@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261231T160000
+DTEND;TZID=America/Toronto:20261231T173600
+SUMMARY:When Harry Met Sally at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Rob Reiner\n1989 · 96 min\nThe Perfect Date\nEle
+ ven years of arguing about whether men and women can be friends\, ending 
+ on New Year’s Eve. 4K restoration.\nTickets: https://revuecinema.ca/fil
+ ms/the-perfect-date-when-harry-met-sally/
+URL:https://revuecinema.ca/films/the-perfect-date-when-harry-met-sally/
+END:VEVENT
+BEGIN:VEVENT
+UID:20261231T1845-200-cigarettes@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261231T184500
+DTEND;TZID=America/Toronto:20261231T202600
+SUMMARY:200 Cigarettes at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Risa Bramon Garcia\n1999 · 101 min\nThe Perfect 
+ Date\nTwentysomethings drift around the East Village on New Year’s Eve\
+ , 1981. The Revue’s annual NYE film.\nTickets: https://revuecinema.ca/f
+ ilms/the-perfect-date-200-cigarettes-25th-anniversary-screening/
+URL:https://revuecinema.ca/films/the-perfect-date-200-cigarettes-25th-ann
+ iversary-screening/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101T1330-club-kid@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270101T133000
+DTEND;TZID=America/Toronto:20270101T153200
+SUMMARY:Club Kid at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nA New York club
+  promoter meets the 10-year-old son he didn’t know he had.\nTickets: ht
+ tps://revuecinema.ca/films/club-kid-presented-on-35mm/
+URL:https://revuecinema.ca/films/club-kid-presented-on-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101T1630-alice-in-wonderland@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270101T163000
+DTEND;TZID=America/Toronto:20270101T174500
+SUMMARY:Alice in Wonderland at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Clyde Geronimi\, Wilfred Jackson & Hamilton Luske
+ \n1951 · 75 min\nToon Holiday\nDisney’s Carroll adaptation on a Techni
+ color 35mm print.\nTickets: https://revuecinema.ca/films/the-perfect-date
+ -alice-in-wonderland-1951/
+URL:https://revuecinema.ca/films/the-perfect-date-alice-in-wonderland-195
+ 1/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101T1900-simpsons-movie@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270101T190000
+DTEND;TZID=America/Toronto:20270101T202700
+SUMMARY:The Simpsons Movie at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by David Silverman\n2007 · 87 min\nToon Holiday Aft
+ er Dark\nSpringfield is sealed under a dome after Homer pollutes the lake
+ . 20th anniversary.\nTickets: https://revuecinema.ca/films/toon-holiday-a
+ fter-dark-the-simpsons-movie-20th-anniversary-screening/
+URL:https://revuecinema.ca/films/toon-holiday-after-dark-the-simpsons-mov
+ ie-20th-anniversary-screening/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270101T2130-george-michael-faith-tour@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270101T213000
+DTEND;TZID=America/Toronto:20270101T232300
+SUMMARY:George Michael: The Faith Tour at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by David Austin\n2026 · 113 min\nThe 1988 Faith Tou
+ r in Paris\, assembled from a 14-camera shoot on 35mm.\nTickets: https://
+ revuecinema.ca/films/george-michael-the-faith-tour/
+URL:https://revuecinema.ca/films/george-michael-the-faith-tour/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102T1100-wildwood@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270102T110000
+DTEND;TZID=America/Toronto:20270102T131200
+SUMMARY:Wildwood at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Travis Knight\n2026 · 132 min\nToon Holiday\nLai
+ ka’s stop-motion adaptation of the Colin Meloy novel about a girl searc
+ hing an enchanted forest for her brother.\nTickets: https://revuecinema.c
+ a/films/toon-holiday-wildwood-2026/
+URL:https://revuecinema.ca/films/toon-holiday-wildwood-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102T1415-blade-runner@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270102T141500
+DTEND;TZID=America/Toronto:20270102T161300
+SUMMARY:Blade Runner: The Final Cut at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Ridley Scott\n1982 · 118 min\nRevue Event\nRidle
+ y Scott’s definitive 2007 version of his Los Angeles noir\, on 35mm.\nT
+ ickets: https://revuecinema.ca/films/revue-event-blade-runner-the-final-c
+ ut-presented-on-35mm/
+URL:https://revuecinema.ca/films/revue-event-blade-runner-the-final-cut-p
+ resented-on-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102T1730-blade-runner-2049@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270102T173000
+DTEND;TZID=America/Toronto:20270102T201400
+SUMMARY:Blade Runner 2049 at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Denis Villeneuve\n2017 · 164 min\n(Not-So) Terri
+ ble Twos\nThe sequel\, 10 years on\, picked by audience vote.\nTickets: h
+ ttps://revuecinema.ca/films/not-so-terrible-twos-blade-runner-2049-2017/
+URL:https://revuecinema.ca/films/not-so-terrible-twos-blade-runner-2049-2
+ 017/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102T2130-club-kid@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270102T213000
+DTEND;TZID=America/Toronto:20270102T233200
+SUMMARY:Club Kid at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nA New York club
+  promoter meets the 10-year-old son he didn’t know he had.\nTickets: ht
+ tps://revuecinema.ca/films/club-kid-presented-on-35mm/
+URL:https://revuecinema.ca/films/club-kid-presented-on-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103T1300-wildwood@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270103T130000
+DTEND;TZID=America/Toronto:20270103T151200
+SUMMARY:Wildwood at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Travis Knight\n2026 · 132 min\nToon Holiday\nLai
+ ka’s stop-motion adaptation of the Colin Meloy novel about a girl searc
+ hing an enchanted forest for her brother.\nTickets: https://revuecinema.c
+ a/films/toon-holiday-wildwood-2026/
+URL:https://revuecinema.ca/films/toon-holiday-wildwood-2026/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103T1600-dr-no@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270103T160000
+DTEND;TZID=America/Toronto:20270103T175000
+SUMMARY:Dr. No at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Terence Young\n1962 · 110 min\n007 Sunday\nThe f
+ irst Bond film\, opening a monthly run through the series in 4K restorati
+ ons.\nTickets: https://revuecinema.ca/films/007-sunday-dr-no-1962-new-4k-
+ restoration/
+URL:https://revuecinema.ca/films/007-sunday-dr-no-1962-new-4k-restoration
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103T1900-shoplifters@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270103T190000
+DTEND;TZID=America/Toronto:20270103T210000
+SUMMARY:Shoplifters at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Hirokazu Kore-eda\n2018 · 120 min\nDon’t Be So
+  Political\nA Tokyo family of petty thieves takes in a neglected girl. Pr
+ eceded by an expert Q&A.\nTickets: https://revuecinema.ca/films/dont-be-s
+ o-political-shoplifters-2018/
+URL:https://revuecinema.ca/films/dont-be-so-political-shoplifters-2018/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270104T2130-club-kid@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270104T213000
+DTEND;TZID=America/Toronto:20270104T233200
+SUMMARY:Club Kid at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nA New York club
+  promoter meets the 10-year-old son he didn’t know he had.\nTickets: ht
+ tps://revuecinema.ca/films/club-kid-presented-on-35mm/
+URL:https://revuecinema.ca/films/club-kid-presented-on-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105T1845-funny-face@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270105T184500
+DTEND;TZID=America/Toronto:20270105T202800
+SUMMARY:Funny Face at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Stanley Donen\n1957 · 103 min\nHollywood Suite
+ ’s Movie Madness\nAudrey Hepburn as a Greenwich Village bookseller turn
+ ed model\, with Fred Astaire. 70th anniversary.\nTickets: https://revueci
+ nema.ca/films/hollywood-suites-movie-madness-funny-face-70th-anniversary-
+ screening/
+URL:https://revuecinema.ca/films/hollywood-suites-movie-madness-funny-fac
+ e-70th-anniversary-screening/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270105T2130-club-kid@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270105T213000
+DTEND;TZID=America/Toronto:20270105T233200
+SUMMARY:Club Kid at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nA New York club
+  promoter meets the 10-year-old son he didn’t know he had.\nTickets: ht
+ tps://revuecinema.ca/films/club-kid-presented-on-35mm/
+URL:https://revuecinema.ca/films/club-kid-presented-on-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106T1830-club-kid@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270106T183000
+DTEND;TZID=America/Toronto:20270106T203200
+SUMMARY:Club Kid at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nA New York club
+  promoter meets the 10-year-old son he didn’t know he had.\nTickets: ht
+ tps://revuecinema.ca/films/club-kid-presented-on-35mm/
+URL:https://revuecinema.ca/films/club-kid-presented-on-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270106T2130-lost-highway@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270106T213000
+DTEND;TZID=America/Toronto:20270106T234400
+SUMMARY:Lost Highway at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by David Lynch\n1997 · 134 min\nRevue Event\nA jazz
+  musician’s life splits into a second identity. David Lynch tribute nig
+ ht\, in 4K.\nTickets: https://revuecinema.ca/films/david-lynch-tribute-ni
+ ght-lost-highway-1997-4k-restoration/
+URL:https://revuecinema.ca/films/david-lynch-tribute-night-lost-highway-1
+ 997-4k-restoration/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107T1830-withnail@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270107T183000
+DTEND;TZID=America/Toronto:20270107T201800
+SUMMARY:Withnail & I at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Bruce Robinson\n1987 · 108 min\nDesigning the Mo
+ vies\nTwo out-of-work actors flee Camden for a wet country cottage. The R
+ evue’s annual January screening\, in 4K.\nTickets: https://revuecinema.
+ ca/films/designing-the-movies-withnail-i-1987/
+URL:https://revuecinema.ca/films/designing-the-movies-withnail-i-1987/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107T2130-club-kid@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270107T213000
+DTEND;TZID=America/Toronto:20270107T233200
+SUMMARY:Club Kid at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Jordan Firstman\n2026 · 122 min\nA New York club
+  promoter meets the 10-year-old son he didn’t know he had.\nTickets: ht
+ tps://revuecinema.ca/films/club-kid-presented-on-35mm/
+URL:https://revuecinema.ca/films/club-kid-presented-on-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108T1845-ziggy-stardust@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270108T184500
+DTEND;TZID=America/Toronto:20270108T201500
+SUMMARY:Ziggy Stardust and the Spiders from Mars at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by D. A. Pennebaker\n1983 · 90 min\nStompbox\nBowie
+ ’s last Ziggy show at the Hammersmith Odeon\, 1973\, filmed by Pennebak
+ er. New 4K restoration\, on Bowie’s birthday.\nTickets: https://revueci
+ nema.ca/films/stompbox-ziggy-stardust-and-the-spiders-from-mars-bowies-bi
+ rthday/
+URL:https://revuecinema.ca/films/stompbox-ziggy-stardust-and-the-spiders-
+ from-mars-bowies-birthday/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270108T2130-heathers@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270108T213000
+DTEND;TZID=America/Toronto:20270108T231300
+SUMMARY:Heathers at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Michael Lehmann\n1989 · 103 min\nDrunken Cinema\
+ nInteractive quote-along screening of the high-school black comedy. 19+.\
+ nTickets: https://revuecinema.ca/films/drunken-cinema-heathers-1989/
+URL:https://revuecinema.ca/films/drunken-cinema-heathers-1989/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270109T1230-2001@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270109T123000
+DTEND;TZID=America/Toronto:20270109T145900
+SUMMARY:2001: A Space Odyssey at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Stanley Kubrick\n1968 · 149 min\nTo 70 and Beyon
+ d\nKubrick’s space epic on 70mm\, part of the To 70 and Beyond series.\
+ nTickets: https://revuecinema.ca/films/2001/
+URL:https://revuecinema.ca/films/2001/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270109T1600-fairfield-fest@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270109T160000
+DTEND;TZID=America/Toronto:20270109T190000
+SUMMARY:Fairfield Independent Film Festival at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:2027 · 180 min\nRental Event\nA three-hour programme from an
+  independent film festival.\nTickets: https://revuecinema.ca/films/rental
+ -event-fairfield-independent-film-festival/
+URL:https://revuecinema.ca/films/rental-event-fairfield-independent-film-
+ festival/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270109T2000-2001@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270109T200000
+DTEND;TZID=America/Toronto:20270109T222900
+SUMMARY:2001: A Space Odyssey at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Stanley Kubrick\n1968 · 149 min\nTo 70 and Beyon
+ d\nKubrick’s space epic on 70mm\, part of the To 70 and Beyond series.\
+ nTickets: https://revuecinema.ca/films/2001/
+URL:https://revuecinema.ca/films/2001/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270109T2359-nirvanna-movie@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270109T235900
+DTEND;TZID=America/Toronto:20270110T014100
+SUMMARY:Nirvanna the Band the Show the Movie at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Matt Johnson\n2026 · 102 min\nRevue Event\nMatt 
+ and Jay’s scheme to book the Rivoli spins into time travel. Dec 22 on 3
+ 5mm with a holiday preshow.\nTickets: https://revuecinema.ca/films/nation
+ al-canadian-film-day-revue-events-nirvanna-the-band-the-show-the-movie-pr
+ esented-on-35mm/
+URL:https://revuecinema.ca/films/national-canadian-film-day-revue-events-
+ nirvanna-the-band-the-show-the-movie-presented-on-35mm/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270110T1230-2001@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270110T123000
+DTEND;TZID=America/Toronto:20270110T145900
+SUMMARY:2001: A Space Odyssey at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Stanley Kubrick\n1968 · 149 min\nTo 70 and Beyon
+ d\nKubrick’s space epic on 70mm\, part of the To 70 and Beyond series.\
+ nTickets: https://revuecinema.ca/films/2001/
+URL:https://revuecinema.ca/films/2001/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270110T1900-2001@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270110T190000
+DTEND;TZID=America/Toronto:20270110T212900
+SUMMARY:2001: A Space Odyssey at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Stanley Kubrick\n1968 · 149 min\nTo 70 and Beyon
+ d\nKubrick’s space epic on 70mm\, part of the To 70 and Beyond series.\
+ nTickets: https://revuecinema.ca/films/2001/
+URL:https://revuecinema.ca/films/2001/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111T1830-twilight-breaking-dawn-1@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270111T183000
+DTEND;TZID=America/Toronto:20270111T202700
+SUMMARY:The Twilight Saga: Breaking Dawn – Part 1 at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Bill Condon\n2011 · 117 min\nRevue Event\nBella 
+ and Edward’s wedding and its aftermath\, continuing the Revue’s Twili
+ ght run.\nTickets: https://revuecinema.ca/films/special-event-the-twiligh
+ t-saga-breaking-dawn-part-1/
+URL:https://revuecinema.ca/films/special-event-the-twilight-saga-breaking
+ -dawn-part-1/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270111T2130-nirvanna-commentary@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270111T213000
+DTEND;TZID=America/Toronto:20270111T231000
+SUMMARY:Nirvanna the Band the Show the Movie: The Commentary Track at the
+  Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Matt Johnson\n2026 · 100 min\nRevue Event\nThe f
+ ilm screened with a new commentary track by Matt Johnson and Jay McCarrol
+ .\nTickets: https://revuecinema.ca/films/revue-event-nirvanna-the-band-th
+ e-movie-the-commentary-track/
+URL:https://revuecinema.ca/films/revue-event-nirvanna-the-band-the-movie-
+ the-commentary-track/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112T1815-2001@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270112T181500
+DTEND;TZID=America/Toronto:20270112T204400
+SUMMARY:2001: A Space Odyssey at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Stanley Kubrick\n1968 · 149 min\nTo 70 and Beyon
+ d\nKubrick’s space epic on 70mm\, part of the To 70 and Beyond series.\
+ nTickets: https://revuecinema.ca/films/2001/
+URL:https://revuecinema.ca/films/2001/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270112T2130-nirvanna-commentary@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270112T213000
+DTEND;TZID=America/Toronto:20270112T231000
+SUMMARY:Nirvanna the Band the Show the Movie: The Commentary Track at the
+  Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Matt Johnson\n2026 · 100 min\nRevue Event\nThe f
+ ilm screened with a new commentary track by Matt Johnson and Jay McCarrol
+ .\nTickets: https://revuecinema.ca/films/revue-event-nirvanna-the-band-th
+ e-movie-the-commentary-track/
+URL:https://revuecinema.ca/films/revue-event-nirvanna-the-band-the-movie-
+ the-commentary-track/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113T1845-nirvanna-commentary@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270113T184500
+DTEND;TZID=America/Toronto:20270113T202500
+SUMMARY:Nirvanna the Band the Show the Movie: The Commentary Track at the
+  Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Matt Johnson\n2026 · 100 min\nRevue Event\nThe f
+ ilm screened with a new commentary track by Matt Johnson and Jay McCarrol
+ .\nTickets: https://revuecinema.ca/films/revue-event-nirvanna-the-band-th
+ e-movie-the-commentary-track/
+URL:https://revuecinema.ca/films/revue-event-nirvanna-the-band-the-movie-
+ the-commentary-track/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113T2130-midsommar@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270113T213000
+DTEND;TZID=America/Toronto:20270114T002100
+SUMMARY:Midsommar at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Ari Aster\n2019 · 171 min\nPsych-Out Cinema\nAn 
+ American couple at a Swedish midsummer festival\, in the theatrical cut.\
+ nTickets: https://revuecinema.ca/films/psych-out-cinema-midsommar/
+URL:https://revuecinema.ca/films/psych-out-cinema-midsommar/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114T1845-nirvanna-commentary@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270114T184500
+DTEND;TZID=America/Toronto:20270114T202500
+SUMMARY:Nirvanna the Band the Show the Movie: The Commentary Track at the
+  Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Matt Johnson\n2026 · 100 min\nRevue Event\nThe f
+ ilm screened with a new commentary track by Matt Johnson and Jay McCarrol
+ .\nTickets: https://revuecinema.ca/films/revue-event-nirvanna-the-band-th
+ e-movie-the-commentary-track/
+URL:https://revuecinema.ca/films/revue-event-nirvanna-the-band-the-movie-
+ the-commentary-track/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114T2130-gozu@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270114T213000
+DTEND;TZID=America/Toronto:20270114T234000
+SUMMARY:Gozu at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Takashi Miike\n2003 · 130 min\nNightmare Alley\n
+ A yakuza road trip that turns surreal when a colleague vanishes on the wa
+ y to his execution.\nTickets: https://revuecinema.ca/films/nightmare-alle
+ y-gozu-2003/
+URL:https://revuecinema.ca/films/nightmare-alley-gozu-2003/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115T1615-fatherland@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270115T161500
+DTEND;TZID=America/Toronto:20270115T173700
+SUMMARY:Fatherland at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Paweł Pawlikowski\n2026 · 82 min\nThomas Mann a
+ nd his daughter Erika drive across occupied Germany in 1949. With Sandra 
+ Hüller.\nTickets: https://revuecinema.ca/films/fatherland/
+URL:https://revuecinema.ca/films/fatherland/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115T1845-gimme-truth@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270115T184500
+DTEND;TZID=America/Toronto:20270115T201400
+SUMMARY:Gimme Truth at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Brad Abrahams & Simon Ennis\n2026 · 89 min\nRevu
+ e Event\nDocumentary on conspiracy culture and the people who leave it. D
+ irectors in attendance.\nTickets: https://revuecinema.ca/films/revue-even
+ t-gimme-truth-2026-with-directors-in-attendance/
+URL:https://revuecinema.ca/films/revue-event-gimme-truth-2026-with-direct
+ ors-in-attendance/
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115T2130-call-the-office@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270115T213000
+DTEND;TZID=America/Toronto:20270115T233800
+SUMMARY:Call the Office at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Sean Stanley\n2026 · 128 min\nRevue Event\nDocum
+ entary on the London\, Ontario rock club that hosted Radiohead\, the Hip 
+ and Bad Brains. Toronto premiere.\nTickets: https://revuecinema.ca/films/
+ revue-event-call-the-office-a-documentary-toronto-theatrical-premiere/
+URL:https://revuecinema.ca/films/revue-event-call-the-office-a-documentar
+ y-toronto-theatrical-premiere/
 END:VEVENT
 END:VCALENDAR

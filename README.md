@@ -19,9 +19,15 @@ A small static site, published with GitHub Pages at https://cultureradar.to/
 - `tools/social/make_kit.py` — renders the Instagram kit (carousel, weekly story, caption) from the Radar, plus the link-preview image every page uses (`assets/social/og.png`): `python3 tools/social/make_kit.py OUTDIR --week-start YYYY-MM-DD --og assets/social/og.png`
 - `tools/social/make_fox_og.py` — renders the Fox page’s evergreen link-preview image (`assets/social/og-fox.png`); only needs re-running if the design changes.
 - `tools/make_ics.py` — rebuilds the iCal files: `python3 tools/make_ics.py fox/index.html fox/ics fox/fox.ics YEAR MONTH` (add `tiff` or `revue` as a sixth argument for those pages)
+- `tools/social/make_weekend.py` — renders the weekend Instagram carousel.
 - `tools/social/make_tiff_og.py` — the TIFF page’s evergreen link-preview image (`assets/social/og-tiff.png`).
 - `tools/social/make_revue_og.py` — the Revue page’s evergreen link-preview image (`assets/social/og-revue.png`).
 
-Both pages are refreshed by scheduled Claude tasks: the Fox page every Monday, the Radar on the 1st of each month.
+Scheduled Claude tasks keep the site current:
+- Every Monday: the Fox, TIFF Lightbox (Chrome on Dan’s computer, with a CinemaClock cloud fallback later that day) and Revue pages are refreshed, and a ticket check updates Sold out tags on the Radar.
+- On the 26th: the monthly scan drafts next month’s Radar on a `draft-YYYY-MM` branch for review; Dan chooses the picks.
+- On the 1st: if the new edition isn’t live yet, a fallback publishes the draft with suggested picks and makes the Instagram kit.
+
+Revue data: the calendar page (https://revuecinema.ca/calendar/) embeds every screening as JSON objects of the form `{"title":…,"start":"YYYY-MM-DD HH:MM:SS","url":"https://revuecinema.ca/films/<slug>/"}`, which is the quickest complete source; film pages give runtime, year, director and notes. Both load with plain HTTP from an environment that allows revuecinema.ca.
 
 All internal links are root-relative (`/...`). The site is served from the custom domain in `CNAME` (cultureradar.to).

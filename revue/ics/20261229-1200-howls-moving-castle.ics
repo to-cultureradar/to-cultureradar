@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Revue Cinema Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261229T1200-howls-moving-castle@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261229T120000
+DTEND;TZID=America/Toronto:20261229T135900
+SUMMARY:Howl’s Moving Castle at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Hayao Miyazaki\n2004 · 119 min\nToon Holiday\nA 
+ young hatmaker cursed into old age falls in with a wizard who refuses to 
+ fight in the king’s war.\nTickets: https://revuecinema.ca/films/toon-ho
+ liday-howls-moving-castle-2004/
+URL:https://revuecinema.ca/films/toon-holiday-howls-moving-castle-2004/
+END:VEVENT
+END:VCALENDAR

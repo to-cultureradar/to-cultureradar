@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Revue Cinema Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261227T1900-the-box@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261227T190000
+DTEND;TZID=America/Toronto:20261227T205500
+SUMMARY:The Box at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Richard Kelly\n2009 · 115 min\nStaff Pick of the
+  Month\nA couple is offered a fortune to press a button that will kill a 
+ stranger. A staff pick for Boxing Week.\nTickets: https://revuecinema.ca/
+ films/the-staff-pick-of-the-month-the-box-2009/
+URL:https://revuecinema.ca/films/the-staff-pick-of-the-month-the-box-2009
+ /
+END:VEVENT
+END:VCALENDAR

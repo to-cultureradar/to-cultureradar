@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Revue Cinema Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270111T1830-twilight-breaking-dawn-1@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270111T183000
+DTEND;TZID=America/Toronto:20270111T202700
+SUMMARY:The Twilight Saga: Breaking Dawn – Part 1 at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Bill Condon\n2011 · 117 min\nRevue Event\nBella 
+ and Edward’s wedding and its aftermath\, continuing the Revue’s Twili
+ ght run.\nTickets: https://revuecinema.ca/films/special-event-the-twiligh
+ t-saga-breaking-dawn-part-1/
+URL:https://revuecinema.ca/films/special-event-the-twilight-saga-breaking
+ -dawn-part-1/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Revue Cinema Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270108T1845-ziggy-stardust@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270108T184500
+DTEND;TZID=America/Toronto:20270108T201500
+SUMMARY:Ziggy Stardust and the Spiders from Mars at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by D. A. Pennebaker\n1983 · 90 min\nStompbox\nBowie
+ ’s last Ziggy show at the Hammersmith Odeon\, 1973\, filmed by Pennebak
+ er. New 4K restoration\, on Bowie’s birthday.\nTickets: https://revueci
+ nema.ca/films/stompbox-ziggy-stardust-and-the-spiders-from-mars-bowies-bi
+ rthday/
+URL:https://revuecinema.ca/films/stompbox-ziggy-stardust-and-the-spiders-
+ from-mars-bowies-birthday/
+END:VEVENT
+END:VCALENDAR

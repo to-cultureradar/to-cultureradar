@@ -22,14 +22,14 @@ END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:20261223T1600-i-play-rocky@revue-calendar
-DTSTAMP:20261129T052533Z
+DTSTAMP:20261219T010401Z
 DTSTART;TZID=America/Toronto:20261223T160000
-DTEND;TZID=America/Toronto:20261223T180000
+DTEND;TZID=America/Toronto:20261223T180800
 SUMMARY:I Play Rocky at the Revue
 LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
-DESCRIPTION:Directed by Peter Farrelly\n2026\nDrama about Sylvester Stall
- one fighting to make and star in Rocky.\nTickets: https://revuecinema.ca/
- films/i-play-rocky/
+DESCRIPTION:Directed by Peter Farrelly\n2026 · 128 min\nDrama about Sylv
+ ester Stallone fighting to make and star in Rocky.\nTickets: https://revu
+ ecinema.ca/films/i-play-rocky/
 URL:https://revuecinema.ca/films/i-play-rocky/
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Revue Cinema Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270105T1845-funny-face@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270105T184500
+DTEND;TZID=America/Toronto:20270105T202800
+SUMMARY:Funny Face at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Stanley Donen\n1957 · 103 min\nHollywood Suite
+ ’s Movie Madness\nAudrey Hepburn as a Greenwich Village bookseller turn
+ ed model\, with Fred Astaire. 70th anniversary.\nTickets: https://revueci
+ nema.ca/films/hollywood-suites-movie-madness-funny-face-70th-anniversary-
+ screening/
+URL:https://revuecinema.ca/films/hollywood-suites-movie-madness-funny-fac
+ e-70th-anniversary-screening/
+END:VEVENT
+END:VCALENDAR

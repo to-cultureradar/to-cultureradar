@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Revue Cinema Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270107T1830-withnail@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270107T183000
+DTEND;TZID=America/Toronto:20270107T201800
+SUMMARY:Withnail & I at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Bruce Robinson\n1987 · 108 min\nDesigning the Mo
+ vies\nTwo out-of-work actors flee Camden for a wet country cottage. The R
+ evue’s annual January screening\, in 4K.\nTickets: https://revuecinema.
+ ca/films/designing-the-movies-withnail-i-1987/
+URL:https://revuecinema.ca/films/designing-the-movies-withnail-i-1987/
+END:VEVENT
+END:VCALENDAR

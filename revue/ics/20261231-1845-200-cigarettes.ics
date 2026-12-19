@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Revue Cinema Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20261231T1845-200-cigarettes@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20261231T184500
+DTEND;TZID=America/Toronto:20261231T202600
+SUMMARY:200 Cigarettes at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by Risa Bramon Garcia\n1999 · 101 min\nThe Perfect 
+ Date\nTwentysomethings drift around the East Village on New Year’s Eve\
+ , 1981. The Revue’s annual NYE film.\nTickets: https://revuecinema.ca/f
+ ilms/the-perfect-date-200-cigarettes-25th-anniversary-screening/
+URL:https://revuecinema.ca/films/the-perfect-date-200-cigarettes-25th-ann
+ iversary-screening/
+END:VEVENT
+END:VCALENDAR

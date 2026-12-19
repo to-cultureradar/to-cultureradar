@@ -97,8 +97,8 @@ footer a{color:inherit}
 <div class="wrap">
 <header>
   <p class="home"><a href="/links/">← Culture Index Toronto</a></p>
-  <h1>The Revue <span>Nov 29 – Dec 26</span></h1>
-  <p class="sub">Every screening at the Revue Cinema, 400 Roncesvalles Ave., for the next four weeks: repertory series, new films, guest events, and festivals. Titles link to the page for tickets. Listings as of Nov 29, 2026; check <a href="https://revuecinema.ca/films/">revuecinema.ca</a> for changes.</p>
+  <h1>The Revue <span>Dec 19 – Jan 15</span></h1>
+  <p class="sub">Every screening at the Revue Cinema, 400 Roncesvalles Ave., for the next four weeks: repertory series, new films, guest events, and festivals. Titles link to the page for tickets. Listings as of Dec 19, 2026; check <a href="https://revuecinema.ca/films/">revuecinema.ca</a> for changes.</p>
   <p class="subscribe"><a href="webcal://cultureradar.to/revue/revue.ics">Subscribe to every screening</a> in Apple Calendar; it updates itself each week. Or <a href="revue.ics">download the .ics</a>.</p>
 </header>
 
@@ -130,40 +130,8 @@ footer a{color:inherit}
 <script>
 // F: slug → [title, year, runtime, kind (new|cin (repertory/series)|special (guests)|partner (festivals/rentals)), blurb, director, series, url, format]
 const F={
- "he-who-gets-slapped":["He Who Gets Slapped", 1924, 72, "special", "Lon Chaney as a scientist turned circus clown, with live piano by Marilyn Lerner.", "Victor Sjöström", "Silent Revue", "https://revuecinema.ca/films/silent-revue-he-who-gets-slapped-1924/", ""],
- "heated-rivalry":["Heated Rivalry marathon", 2025, 322, "new", "All six episodes of the hockey romance series in one evening, with an intermission.", "Jacob Tierney", "Revue Event", "https://revuecinema.ca/films/revue-event-heated-rivalry-marathon/", ""],
- "the-fin":["The Fin", 2026, 84, "special", "A civil servant in a ruined future Korea shelters a mutant outcast; director Park Sye-young attends.", "Park Sye-young", "Revue Event", "https://revuecinema.ca/films/revue-event-the-fin-2026-toronto-theatrical-premiere-with-director-park-sye-young-in-attendance/", ""],
- "rapture":["The Rapture", 1991, 100, "cin", "A telephone operator’s life of empty thrills gives way to religious conversion and a test of faith.", "Michael Tolkin", "35 on 35", "https://revuecinema.ca/films/35-on-35-the-rapture-1991-presented-on-35mm/", "35mm"],
- "gremlins":["Gremlins", 1984, 106, "cin", "A Christmas pet comes with three rules; breaking them unleashes chaos on a small town.", "Joe Dante", "X-Mas Horror Classics", "https://revuecinema.ca/films/x-mas-horror-classics-gremlins-40th-anniversary-screening/", ""],
- "black-christmas":["Black Christmas", 1974, 98, "cin", "Sorority sisters are stalked by an anonymous caller over the holidays; a new print.", "Bob Clark", "X-Mas Horror Classics", "https://revuecinema.ca/films/x-mas-horror-classics-black-christmas-presented-on-35mm/", "35mm"],
- "night-of-the-comet":["Night of the Comet", 1984, 95, "cin", "Two Valley sisters outlast a comet that turned most of Los Angeles to dust or zombies.", "Thom Eberhardt", "X-Mas Horror Classics", "https://revuecinema.ca/films/night-of-the-comet/", "35mm"],
- "godzilla-minus-zero":["Godzilla Minus Zero", 2026, 135, "new", "Japan rebuilds after war and a Godzilla attack, until a new threat surfaces.", "Takashi Yamazaki", "", "https://revuecinema.ca/films/godzilla-minus-zero/", ""],
- "die-hard":["Die Hard", 1988, 131, "cin", "The Nakatomi Plaza siege as an interactive drinking-game screening with a holiday pre-show.", "John McTiernan", "Drunken Cinema", "https://revuecinema.ca/films/drunken-cinema-die-hard-1988/", "35mm"],
- "home-alone":["Home Alone", 1990, 103, "cin", "A boy left behind at Christmas defends the family house from two burglars.", "Chris Columbus", "Christmas Classics", "https://revuecinema.ca/films/christmas-classics-home-alone-1990/", ""],
- "48-hour":["48 Hour Film Project – Toronto", null, 120, "partner", "Local teams premiere short films made in 48 hours, one group per screening.", "", "48 Hour Film Project", "https://revuecinema.ca/films/the-48-hour-science-fiction-film-project-toronto/", ""],
- "student-of-prague":["The Student of Prague", 1926, 91, "special", "Henrik Galeen’s silent Faustian thriller with Conrad Veidt, on its 100th anniversary.", "Henrik Galeen", "Silent Revue", "https://revuecinema.ca/films/silent-revue-the-student-of-prague-100th-anniversary-screening/", ""],
- "great-canadian-comedy":["The Great Canadian Comedy Film Festival", null, null, "partner", "Three nights of Canadian comedy shorts and features.", "", "Rental Event", "https://revuecinema.ca/films/rental-event-the-great-canadian-comedy-film-festival/", ""],
- "welcome-space-brothers":["Welcome Space Brothers", 2026, 101, "new", "Documentary on the Unarius Academy of Science, the El Cajon UFO school whose public-access space epics doubled as therapy.", "Jodi Wille", "Stompbox", "https://revuecinema.ca/films/stompbox-welcome-space-brothers-toronto-theatrical-premiere-2/", ""],
- "tokyo-godfathers":["Tokyo Godfathers", 2003, 92, "cin", "Satoshi Kon’s Christmas Eve story of three homeless Tokyoites who find an abandoned baby.", "Satoshi Kon", "Anime at the Revue", "https://revuecinema.ca/films/anime-at-the-revue-tokyo-godfathers-2003/", ""],
- "elf":["Elf", 2003, 97, "special", "Holiday fundraiser screening for St. Joseph’s Health Centre.", "Jon Favreau", "Fundraiser", "https://revuecinema.ca/films/st-josephs-health-centre-holiday-fundraiser-screening-elf-2003/", ""],
- "revenant":["The Revenant", 2015, 156, "cin", "Leonardo DiCaprio as a fur trapper left for dead after a bear attack.", "Alejandro G. Iñárritu", "When Animals Attack", "https://revuecinema.ca/films/when-animals-attacks-the-revenant-2015/", ""],
- "in-bruges":["In Bruges", 2008, 107, "cin", "Two hitmen lie low in a medieval Belgian city.", "Martin McDonagh", "Designing the Movies", "https://revuecinema.ca/films/designing-the-movies-in-bruges-2008/", ""],
- "to-all-a-goodnight":["To All a Goodnight", 1980, 87, "cin", "A killer in a Santa suit stalks a girls’ finishing school over the holidays.", "David Hess", "X-Mas Horror Classics", "https://revuecinema.ca/films/x-mas-horror-classics-to-all-a-goodnight-1980/", ""],
- "ernest":["Ernest Saves Christmas", 1988, 91, "cin", "Jim Varney’s Ernest helps Santa find his successor.", "John R. Cherry III", "Christmas Classics", "https://revuecinema.ca/films/christmas-classics-ernest-saves-christmas-1988-presented-on-35mm/", "35mm"],
- "michael-clayton":["Michael Clayton", 2007, 119, "cin", "George Clooney as a law-firm fixer facing a cover-up.", "Tony Gilroy", "Neon Dreams", "https://revuecinema.ca/films/neon-dreams-michael-clayton-2007/", ""],
  "cereal-party":["Saturday Morning Cereal Cartoon Party (Christmas Edition)", null, null, "special", "All-you-can-eat cereal and a programme of holiday cartoons.", "", "Stompbox", "https://revuecinema.ca/films/stompbox-the-saturday-morning-all-you-can-eat-cereal-cartoon-party-christmas-edition/", ""],
- "hook":["Hook", 1991, 142, "cin", "Robin Williams as a grown-up Peter Pan, in a 4K restoration.", "Steven Spielberg", "Throwback Cinema", "https://revuecinema.ca/films/throwback-cinema-hook-1991-4k-restoration/", "4K"],
- "the-fox":["The Fox", 2026, 90, "new", "Australian black comedy with Olivia Colman voicing a fox who offers a jilted man a magic fix.", "Dario Russo", "", "https://revuecinema.ca/films/the-fox-2026/", ""],
- "les-mis":["Les Misérables Singalong and Open Stage", 2012, 158, "special", "Singalong screening plus an open stage for holiday performances.", "Tom Hooper", "Dumpster Raccoon", "https://revuecinema.ca/films/dumpster-raccoon-les-miserables-singalong-and-open-stage-holiday-spectacular/", ""],
- "home-alone-2":["Home Alone 2: Lost in New York", 1992, 120, "cin", "Kevin McCallister loose in Manhattan at Christmas.", "Chris Columbus", "(Not-So) Terrible Twos", "https://revuecinema.ca/films/not-so-terrible-twos-home-alone-2-lost-in-new-york-1992/", ""],
- "dirty-pretty-things":["Dirty Pretty Things", 2002, 97, "cin", "Chiwetel Ejiofor as a London night porter who uncovers an organ-trafficking ring.", "Stephen Frears", "Don’t Be So Political", "https://revuecinema.ca/films/dont-be-so-political-dirty-pretty-things-2002/", ""],
- "strangers-on-a-train":["Strangers on a Train", 1951, 101, "cin", "Hitchcock’s swapped-murders thriller on its 75th anniversary.", "Alfred Hitchcock", "Revue Film Society", "https://revuecinema.ca/films/revue-film-society-strangers-on-a-train-75th-anniversary-screening/", ""],
- "color-of-money":["The Color of Money", 1986, 119, "cin", "Paul Newman and Tom Cruise as pool hustlers, 40 years on.", "Martin Scorsese", "Paid in Sweat", "https://revuecinema.ca/films/paid-in-sweat-the-color-of-money-40th-anniversary-screening/", ""],
- "night-before":["The Night Before", 2015, 101, "cin", "Three friends’ last Christmas Eve bender in New York.", "Jonathan Levine", "Psych-Out Cinema", "https://revuecinema.ca/films/the-naughty-list-the-night-before-10th-anniversary-screening/", ""],
- "lady-bird":["Lady Bird", 2017, 94, "cin", "Saoirse Ronan’s Sacramento senior year.", "Greta Gerwig", "We Really Like Her", "https://revuecinema.ca/films/we-really-like-her-lady-bird-2017/", ""],
- "day-of-the-beast":["The Day of the Beast", 1995, 103, "cin", "A priest tries to stop the Antichrist’s birth in Madrid, in a 4K restoration.", "Álex de la Iglesia", "Nightmare Alley", "https://revuecinema.ca/films/nightmare-alley-the-day-of-the-beast-1995-4k-restoration/", "4K"],
- "family-stone":["The Family Stone", 2005, 103, "cin", "A tense family Christmas in New England.", "Thomas Bezucha", "All I Want for Christmas Is You", "https://revuecinema.ca/films/all-i-want-for-christmas-is-you-the-family-stone-2005-presented-on-35mm/", "35mm"],
- "i-play-rocky":["I Play Rocky", 2026, null, "new", "Drama about Sylvester Stallone fighting to make and star in Rocky.", "Peter Farrelly", "", "https://revuecinema.ca/films/i-play-rocky/", "35mm"],
+ "i-play-rocky":["I Play Rocky", 2026, 128, "new", "Drama about Sylvester Stallone fighting to make and star in Rocky.", "Peter Farrelly", "", "https://revuecinema.ca/films/i-play-rocky/", "35mm"],
  "love-actually":["Love Actually", 2003, 135, "cin", "Interlinked London love stories in the weeks before Christmas.", "Richard Curtis", "All I Want for Christmas Is You", "https://revuecinema.ca/films/love-actually/", ""],
  "christmas-story":["A Christmas Story", 1983, 94, "cin", "Ralphie’s campaign for a Red Ryder BB gun, in a new 4K restoration.", "Bob Clark", "Christmas Classics", "https://revuecinema.ca/films/christmas-classics-a-christmas-story-1983/", "4K"],
  "above-the-law":["Above the Law", 1988, 99, "cin", "Steven Seagal’s debut as a Chicago cop.", "Andrew Davis", "Black Belt Cinema", "https://revuecinema.ca/films/black-belt-cinema-above-the-law-1988-presented-on-35mm/", "35mm"],
@@ -171,41 +139,77 @@ const F={
  "polar-express":["The Polar Express", 2004, 100, "special", "Free community holiday screening raising money for a local cause.", "Robert Zemeckis", "Fundraiser", "https://revuecinema.ca/films/free-community-holiday-fundraiser-screening-the-polar-express-2004/", ""],
  "happiest-season":["Happiest Season", 2020, 102, "cin", "Kristen Stewart meets her girlfriend’s family, who don’t know they’re a couple.", "Clea DuVall", "All I Want for Christmas Is You", "https://revuecinema.ca/films/all-i-want-for-christmas-is-you-happiest-season-2020/", ""],
  "preachers-wife":["The Preacher’s Wife", 1996, 124, "cin", "Denzel Washington as an angel and Whitney Houston as a pastor’s wife.", "Penny Marshall", "All I Want for Christmas Is You", "https://revuecinema.ca/films/all-i-want-for-christmas-is-you-the-preachers-wife-1996-presented-on-35mm/", "35mm"],
- "nirvanna-movie":["Nirvanna the Band the Show the Movie", 2025, null, "cin", "Matt and Jay’s scheme to book the Rivoli spins into time travel.", "Matt Johnson", "Revue Event", "https://revuecinema.ca/films/national-canadian-film-day-revue-events-nirvanna-the-band-the-show-the-movie-presented-on-35mm/", ""],
+ "nirvanna-movie":["Nirvanna the Band the Show the Movie", 2026, 102, "cin", "Matt and Jay’s scheme to book the Rivoli spins into time travel. Dec 22 on 35mm with a holiday preshow.", "Matt Johnson", "Revue Event", "https://revuecinema.ca/films/national-canadian-film-day-revue-events-nirvanna-the-band-the-show-the-movie-presented-on-35mm/", ""],
  "christmas-carol-1938":["A Christmas Carol", 1938, 69, "cin", "MGM’s Dickens adaptation with Reginald Owen as Scrooge.", "Edwin L. Marin", "Scrooge Night", "https://revuecinema.ca/films/scrooge-night-a-christmas-carol-1938/", ""],
  "scrooged":["Scrooged", 1988, 101, "cin", "Bill Murray as a TV executive visited by three ghosts.", "Richard Donner", "Scrooge Night", "https://revuecinema.ca/films/scrooge-night-scrooged-1988/", ""],
- "wonderful-life":["It’s a Wonderful Life", 1946, 131, "cin", "Capra’s Christmas Eve fable on its 80th anniversary.", "Frank Capra", "The Perfect Date", "https://revuecinema.ca/films/the-perfect-date-its-a-wonderful-life-4k-restoration/", ""]
+ "wonderful-life":["It’s a Wonderful Life", 1946, 131, "cin", "Capra’s Christmas Eve fable on its 80th anniversary.", "Frank Capra", "The Perfect Date", "https://revuecinema.ca/films/the-perfect-date-its-a-wonderful-life-4k-restoration/", "4K"],
+ "you-can-see-everything":["You Can See Everything", 2026, 174, "new", "Elizabeth Holmes lets a film crew follow her in the weeks before she reports to prison.", "Lance Oppenheim", "", "https://revuecinema.ca/films/you-can-see-everything/", ""],
+ "bennys-video":["Benny’s Video", 1992, 110, "cin", "A 14-year-old fixated on violent videotapes commits a killing; the middle film of Haneke’s Glaciation Trilogy.", "Michael Haneke", "Apparatus Theory", "https://revuecinema.ca/films/apparatus-theory-bennys-video/", ""],
+ "the-box":["The Box", 2009, 115, "cin", "A couple is offered a fortune to press a button that will kill a stranger. A staff pick for Boxing Week.", "Richard Kelly", "Staff Pick of the Month", "https://revuecinema.ca/films/the-staff-pick-of-the-month-the-box-2009/", ""],
+ "kikis-delivery-service":["Kiki’s Delivery Service", 1989, 103, "cin", "A young witch sets up an air courier service in a seaside town. English-dubbed version.", "Hayao Miyazaki", "Toon Holiday", "https://revuecinema.ca/films/toon-holiday-kikis-delivery-service-1989/", ""],
+ "twilight-eclipse":["The Twilight Saga: Eclipse", 2010, 124, "cin", "The third Twilight film, part of the Revue’s run through the whole series.", "David Slade", "Revue Event", "https://revuecinema.ca/films/special-event-the-twilight-saga-eclipse/", ""],
+ "fire-and-ice":["Fire and Ice", 1983, 82, "cin", "Ralph Bakshi’s rotoscoped sword-and-sorcery feature, designed with Frank Frazetta, in a new 4K restoration.", "Ralph Bakshi", "Toon Holiday After Dark", "https://revuecinema.ca/films/toon-holiday-after-dark-fire-and-ice-1983-new-4k-restoration/", "4K"],
+ "howls-moving-castle":["Howl’s Moving Castle", 2004, 119, "cin", "A young hatmaker cursed into old age falls in with a wizard who refuses to fight in the king’s war.", "Hayao Miyazaki", "Toon Holiday", "https://revuecinema.ca/films/toon-holiday-howls-moving-castle-2004/", ""],
+ "george-michael-faith-tour":["George Michael: The Faith Tour", 2026, 113, "new", "The 1988 Faith Tour in Paris, assembled from a 14-camera shoot on 35mm.", "David Austin", "", "https://revuecinema.ca/films/george-michael-the-faith-tour/", ""],
+ "felidae":["Felidae", 1994, 82, "cin", "German animated noir: a house cat investigates a string of cat murders. New 4K restoration.", "Michael Schaack", "Toon Holiday After Dark", "https://revuecinema.ca/films/toon-holiday-after-dark-felidae-1994-new-4k-restoration/", "4K"],
+ "ice-princess":["Ice Princess", 2005, 98, "cin", "A physics student applies her equations to figure skating, with Michelle Trachtenberg and Hayden Panettiere.", "Tim Fywell", "Hold Up!", "https://revuecinema.ca/films/hold-up-ice-princess-2005/", ""],
+ "jim-queen":["Jim Queen", 2026, 85, "new", "French animated comedy: a virus that turns gay men straight sweeps through Paris.", "Marco Nguyen", "Toon Holiday After Dark", "https://revuecinema.ca/films/toon-holiday-after-dark-jim-queen-2026/", ""],
+ "wildwood":["Wildwood", 2026, 132, "new", "Laika’s stop-motion adaptation of the Colin Meloy novel about a girl searching an enchanted forest for her brother.", "Travis Knight", "Toon Holiday", "https://revuecinema.ca/films/toon-holiday-wildwood-2026/", ""],
+ "when-harry-met-sally":["When Harry Met Sally", 1989, 96, "cin", "Eleven years of arguing about whether men and women can be friends, ending on New Year’s Eve. 4K restoration.", "Rob Reiner", "The Perfect Date", "https://revuecinema.ca/films/the-perfect-date-when-harry-met-sally/", "4K"],
+ "200-cigarettes":["200 Cigarettes", 1999, 101, "cin", "Twentysomethings drift around the East Village on New Year’s Eve, 1981. The Revue’s annual NYE film.", "Risa Bramon Garcia", "The Perfect Date", "https://revuecinema.ca/films/the-perfect-date-200-cigarettes-25th-anniversary-screening/", ""],
+ "club-kid":["Club Kid", 2026, 122, "new", "A New York club promoter meets the 10-year-old son he didn’t know he had.", "Jordan Firstman", "", "https://revuecinema.ca/films/club-kid-presented-on-35mm/", "35mm"],
+ "alice-in-wonderland":["Alice in Wonderland", 1951, 75, "cin", "Disney’s Carroll adaptation on a Technicolor 35mm print.", "Clyde Geronimi, Wilfred Jackson & Hamilton Luske", "Toon Holiday", "https://revuecinema.ca/films/the-perfect-date-alice-in-wonderland-1951/", "35mm"],
+ "simpsons-movie":["The Simpsons Movie", 2007, 87, "cin", "Springfield is sealed under a dome after Homer pollutes the lake. 20th anniversary.", "David Silverman", "Toon Holiday After Dark", "https://revuecinema.ca/films/toon-holiday-after-dark-the-simpsons-movie-20th-anniversary-screening/", ""],
+ "blade-runner":["Blade Runner: The Final Cut", 1982, 118, "cin", "Ridley Scott’s definitive 2007 version of his Los Angeles noir, on 35mm.", "Ridley Scott", "Revue Event", "https://revuecinema.ca/films/revue-event-blade-runner-the-final-cut-presented-on-35mm/", "35mm"],
+ "blade-runner-2049":["Blade Runner 2049", 2017, 164, "cin", "The sequel, 10 years on, picked by audience vote.", "Denis Villeneuve", "(Not-So) Terrible Twos", "https://revuecinema.ca/films/not-so-terrible-twos-blade-runner-2049-2017/", ""],
+ "dr-no":["Dr. No", 1962, 110, "cin", "The first Bond film, opening a monthly run through the series in 4K restorations.", "Terence Young", "007 Sunday", "https://revuecinema.ca/films/007-sunday-dr-no-1962-new-4k-restoration/", "4K"],
+ "shoplifters":["Shoplifters", 2018, 120, "special", "A Tokyo family of petty thieves takes in a neglected girl. Preceded by an expert Q&A.", "Hirokazu Kore-eda", "Don’t Be So Political", "https://revuecinema.ca/films/dont-be-so-political-shoplifters-2018/", ""],
+ "funny-face":["Funny Face", 1957, 103, "cin", "Audrey Hepburn as a Greenwich Village bookseller turned model, with Fred Astaire. 70th anniversary.", "Stanley Donen", "Hollywood Suite’s Movie Madness", "https://revuecinema.ca/films/hollywood-suites-movie-madness-funny-face-70th-anniversary-screening/", ""],
+ "lost-highway":["Lost Highway", 1997, 134, "cin", "A jazz musician’s life splits into a second identity. David Lynch tribute night, in 4K.", "David Lynch", "Revue Event", "https://revuecinema.ca/films/david-lynch-tribute-night-lost-highway-1997-4k-restoration/", "4K"],
+ "withnail":["Withnail & I", 1987, 108, "cin", "Two out-of-work actors flee Camden for a wet country cottage. The Revue’s annual January screening, in 4K.", "Bruce Robinson", "Designing the Movies", "https://revuecinema.ca/films/designing-the-movies-withnail-i-1987/", "4K"],
+ "ziggy-stardust":["Ziggy Stardust and the Spiders from Mars", 1983, 90, "cin", "Bowie’s last Ziggy show at the Hammersmith Odeon, 1973, filmed by Pennebaker. New 4K restoration, on Bowie’s birthday.", "D. A. Pennebaker", "Stompbox", "https://revuecinema.ca/films/stompbox-ziggy-stardust-and-the-spiders-from-mars-bowies-birthday/", "4K"],
+ "heathers":["Heathers", 1989, 103, "cin", "Interactive quote-along screening of the high-school black comedy. 19+.", "Michael Lehmann", "Drunken Cinema", "https://revuecinema.ca/films/drunken-cinema-heathers-1989/", ""],
+ "2001":["2001: A Space Odyssey", 1968, 149, "cin", "Kubrick’s space epic on 70mm, part of the To 70 and Beyond series.", "Stanley Kubrick", "To 70 and Beyond", "https://revuecinema.ca/films/2001/", "70mm"],
+ "fairfield-fest":["Fairfield Independent Film Festival", 2027, 180, "partner", "A three-hour programme from an independent film festival.", "", "Rental Event", "https://revuecinema.ca/films/rental-event-fairfield-independent-film-festival/", ""],
+ "twilight-breaking-dawn-1":["The Twilight Saga: Breaking Dawn – Part 1", 2011, 117, "cin", "Bella and Edward’s wedding and its aftermath, continuing the Revue’s Twilight run.", "Bill Condon", "Revue Event", "https://revuecinema.ca/films/special-event-the-twilight-saga-breaking-dawn-part-1/", ""],
+ "nirvanna-commentary":["Nirvanna the Band the Show the Movie: The Commentary Track", 2026, 100, "special", "The film screened with a new commentary track by Matt Johnson and Jay McCarrol.", "Matt Johnson", "Revue Event", "https://revuecinema.ca/films/revue-event-nirvanna-the-band-the-movie-the-commentary-track/", ""],
+ "midsommar":["Midsommar", 2019, 171, "cin", "An American couple at a Swedish midsummer festival, in the theatrical cut.", "Ari Aster", "Psych-Out Cinema", "https://revuecinema.ca/films/psych-out-cinema-midsommar/", ""],
+ "gozu":["Gozu", 2003, 130, "cin", "A yakuza road trip that turns surreal when a colleague vanishes on the way to his execution.", "Takashi Miike", "Nightmare Alley", "https://revuecinema.ca/films/nightmare-alley-gozu-2003/", "35mm"],
+ "fatherland":["Fatherland", 2026, 82, "new", "Thomas Mann and his daughter Erika drive across occupied Germany in 1949. With Sandra Hüller.", "Paweł Pawlikowski", "", "https://revuecinema.ca/films/fatherland/", ""],
+ "gimme-truth":["Gimme Truth", 2026, 89, "special", "Documentary on conspiracy culture and the people who leave it. Directors in attendance.", "Brad Abrahams & Simon Ennis", "Revue Event", "https://revuecinema.ca/films/revue-event-gimme-truth-2026-with-directors-in-attendance/", ""],
+ "call-the-office":["Call the Office", 2026, 128, "new", "Documentary on the London, Ontario rock club that hosted Radiohead, the Hip and Bad Brains. Toronto premiere.", "Sean Stanley", "Revue Event", "https://revuecinema.ca/films/revue-event-call-the-office-a-documentary-toronto-theatrical-premiere/", ""]
 };
 // S: "YYYY-MM-DD" → ["HH:MM slug", …] (" !" after the slug marks sold out)
 // WEEK0: the Monday that starts the four-week window (update it with the listings date)
 const S={
-"2026-11-29":["16:00 he-who-gets-slapped"],
-"2026-11-30":["18:15 heated-rivalry"],
-"2026-12-01":["18:30 the-fin", "21:30 rapture"],
-"2026-12-02":["18:45 gremlins", "21:30 black-christmas"],
-"2026-12-03":["18:45 great-canadian-comedy", "21:30 night-of-the-comet"],
-"2026-12-04":["15:00 godzilla-minus-zero", "18:45 great-canadian-comedy", "21:30 die-hard"],
-"2026-12-05":["12:30 home-alone", "15:30 black-christmas", "18:45 great-canadian-comedy", "21:30 die-hard"],
-"2026-12-06":["15:00 48-hour", "19:00 black-christmas", "21:30 godzilla-minus-zero"],
-"2026-12-07":["15:30 godzilla-minus-zero", "19:00 tokyo-godfathers", "21:30 welcome-space-brothers"],
-"2026-12-08":["18:15 godzilla-minus-zero", "21:30 tokyo-godfathers"],
-"2026-12-09":["18:45 elf", "21:30 revenant"],
-"2026-12-10":["18:30 in-bruges", "21:30 to-all-a-goodnight"],
-"2026-12-11":["19:00 ernest", "21:30 michael-clayton"],
-"2026-12-12":["10:00 cereal-party", "15:00 hook", "19:00 the-fox", "21:30 les-mis"],
-"2026-12-13":["12:30 home-alone-2", "16:00 student-of-prague", "19:00 dirty-pretty-things"],
-"2026-12-15":["18:45 strangers-on-a-train"],
-"2026-12-16":["18:30 color-of-money", "21:30 night-before"],
-"2026-12-17":["18:45 lady-bird", "21:30 day-of-the-beast"],
-"2026-12-18":["18:45 family-stone", "21:30 i-play-rocky"],
 "2026-12-19":["10:00 cereal-party", "15:00 love-actually", "18:45 christmas-story", "21:30 above-the-law", "23:59 christine"],
 "2026-12-20":["12:00 polar-express", "15:00 happiest-season"],
 "2026-12-21":["18:30 preachers-wife", "21:30 i-play-rocky"],
 "2026-12-22":["18:45 nirvanna-movie", "21:30 i-play-rocky"],
 "2026-12-23":["16:00 i-play-rocky", "19:00 christmas-carol-1938", "21:30 scrooged"],
-"2026-12-24":["13:00 i-play-rocky", "16:00 wonderful-life"]
+"2026-12-24":["13:00 i-play-rocky", "16:00 wonderful-life"],
+"2026-12-27":["12:00 you-can-see-everything", "16:00 bennys-video", "19:00 the-box"],
+"2026-12-28":["12:00 kikis-delivery-service", "14:45 you-can-see-everything", "18:30 twilight-eclipse", "21:30 fire-and-ice"],
+"2026-12-29":["12:00 howls-moving-castle", "14:45 you-can-see-everything", "18:30 george-michael-faith-tour", "21:30 felidae"],
+"2026-12-30":["11:30 you-can-see-everything", "15:30 kikis-delivery-service", "18:45 ice-princess", "21:30 jim-queen"],
+"2026-12-31":["12:30 wildwood", "16:00 when-harry-met-sally", "18:45 200-cigarettes"],
+"2027-01-01":["13:30 club-kid", "16:30 alice-in-wonderland", "19:00 simpsons-movie", "21:30 george-michael-faith-tour"],
+"2027-01-02":["11:00 wildwood", "14:15 blade-runner", "17:30 blade-runner-2049", "21:30 club-kid"],
+"2027-01-03":["13:00 wildwood", "16:00 dr-no", "19:00 shoplifters"],
+"2027-01-04":["21:30 club-kid"],
+"2027-01-05":["18:45 funny-face", "21:30 club-kid"],
+"2027-01-06":["18:30 club-kid", "21:30 lost-highway"],
+"2027-01-07":["18:30 withnail", "21:30 club-kid"],
+"2027-01-08":["18:45 ziggy-stardust", "21:30 heathers"],
+"2027-01-09":["12:30 2001", "16:00 fairfield-fest", "20:00 2001", "23:59 nirvanna-movie"],
+"2027-01-10":["12:30 2001", "19:00 2001"],
+"2027-01-11":["18:30 twilight-breaking-dawn-1", "21:30 nirvanna-commentary"],
+"2027-01-12":["18:15 2001", "21:30 nirvanna-commentary"],
+"2027-01-13":["18:45 nirvanna-commentary", "21:30 midsommar"],
+"2027-01-14":["18:45 nirvanna-commentary", "21:30 gozu"],
+"2027-01-15":["16:15 fatherland", "18:45 gimme-truth", "21:30 call-the-office"]
 };
-const WEEK0="2026-11-23";
+const WEEK0="2026-12-14";
 const MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
 const dOf=k=>{const[y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d)};
 const kOf=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;

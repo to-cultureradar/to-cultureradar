@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Revue Cinema Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VTIMEZONE
+TZID:America/Toronto
+BEGIN:STANDARD
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+TZNAME:EST
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+TZNAME:EDT
+END:DAYLIGHT
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:20270106T2130-lost-highway@revue-calendar
+DTSTAMP:20261219T010401Z
+DTSTART;TZID=America/Toronto:20270106T213000
+DTEND;TZID=America/Toronto:20270106T234400
+SUMMARY:Lost Highway at the Revue
+LOCATION:Revue Cinema\, 400 Roncesvalles Ave\, Toronto\, ON M6R 2M9
+DESCRIPTION:Directed by David Lynch\n1997 · 134 min\nRevue Event\nA jazz
+  musician’s life splits into a second identity. David Lynch tribute nig
+ ht\, in 4K.\nTickets: https://revuecinema.ca/films/david-lynch-tribute-ni
+ ght-lost-highway-1997-4k-restoration/
+URL:https://revuecinema.ca/films/david-lynch-tribute-night-lost-highway-1
+ 997-4k-restoration/
+END:VEVENT
+END:VCALENDAR

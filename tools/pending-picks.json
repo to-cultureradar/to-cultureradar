@@ -1,0 +1,13 @@
+{
+  "edition": "2027-01",
+  "note": "Suggested picks, strongest first, for the Jan 1 fallback if no pick tags are set. Titles match the E entries on draft-2027-01.",
+  "picks": [
+    {"when": "Jan 14", "title": "Sharon Lockhart: EVENTIDE + Goshogaoka (16mm)"},
+    {"when": "Jan 15 & 23", "title": "Symbiopsychotaxiplasm: Take One (35mm)"},
+    {"when": "Jan 9, 10 & 12", "title": "2001: A Space Odyssey (70mm)"},
+    {"when": "Jan 24", "title": "Blackout: Haas, in vain"},
+    {"when": "Jan 31", "title": "Silent Revue: Sunrise"},
+    {"when": "Jan 28", "title": "Andy Stott (live) + Debit"},
+    {"when": "Jan 19", "title": "El Valley Centro (16mm)"}
+  ]
+}
